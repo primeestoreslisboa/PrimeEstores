@@ -48,9 +48,9 @@ export const servicosMatriz: ServicoMatriz[] = [
     serviceHref: '/servicos/reparacao-estores',
     h1: z => `Reparação de Estores em ${z}`,
     title: z => `Reparação de Estores em ${z} — Técnicos`,
-    description: z => `Reparação de estores elétricos e manuais em ${z}. Estore encravado, motor avariado, fita ou corda partida. Diagnóstico gratuito e intervenção rápida ao domicílio.`,
+    description: z => `Reparação de estores elétricos e manuais em ${z}. Estore encravado, motor avariado, fita partida. Diagnóstico gratuito e intervenção rápida ao domicílio.`,
     keywords: z => `reparação estores ${z}, reparar estore ${z}, técnico estores ${z}, arranjar estore ${z}, estore avariado ${z}, estore encravado ${z}, trocar motor estore ${z}`,
-    intro: z => `O seu estore avariou em ${z.nome}? A Prime Estores repara estores elétricos e manuais em ${z.nome} — estore encravado, motor avariado, fita ou corda partida, telecomando sem resposta. Diagnóstico gratuito e intervenção rápida.`,
+    intro: z => `O seu estore avariou em ${z.nome}? A Prime Estores repara estores elétricos e manuais em ${z.nome} — estore encravado, motor avariado, fita partida, telecomando sem resposta. Diagnóstico gratuito e intervenção rápida.`,
     detail: z => `Deslocamo-nos a ${z.nome} e arredores, muitas vezes no próprio dia, com stock das peças mais comuns. ${z.detail}`,
   },
   {

@@ -48,9 +48,9 @@ const t = useTranslations(lang);
           <h2 class="text-2xl font-black text-[#1A1A1A] mb-4 mt-8">Что мы ремонтируем</h2>
           <div class="grid sm:grid-cols-2 gap-4 mb-8">
             {[
-              { title: 'Сгоревший или заклинивший мотор', desc: 'Замена и настройка моторов любого типа' },
-              { title: 'Порванная или соскочившая лента', desc: 'Замена ленты и ремонт механизма подъёма' },
-              { title: 'Повреждённые направляющие и ламели', desc: 'Замена ламелей, направляющих и осей' },
+              { title: 'Сгоревший или заклинивший мотор', desc: 'Замена и настройка моторов любого типа', href: '/ru/services/blind-motor-replacement/' },
+              { title: 'Порванная или изношенная лента', desc: 'Замена ленты и ремонт механизма подъёма', href: '/ru/services/blind-strap-replacement/' },
+              { title: 'Повреждённые направляющие', desc: 'Замена направляющих и осей' },
               { title: 'Пульт и выключатели', desc: 'Настройка или замена управления и приёмников' },
               { title: 'Шум и заедание', desc: 'Смазка, регулировка и устранение люфта' },
               { title: 'Срочный ремонт', desc: 'Приоритетная запись, часто в тот же день' },
@@ -60,7 +60,9 @@ const t = useTranslations(lang);
                   <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
                 </svg>
                 <div>
-                  <div class="font-semibold text-[#1A1A1A] text-sm">{item.title}</div>
+                  {item.href
+                    ? <a href={item.href} class="font-semibold text-[#8B1A1A] text-sm hover:underline">{item.title}</a>
+                    : <div class="font-semibold text-[#1A1A1A] text-sm">{item.title}</div>}
                   <div class="text-gray-500 text-xs mt-0.5">{item.desc}</div>
                 </div>
               </div>

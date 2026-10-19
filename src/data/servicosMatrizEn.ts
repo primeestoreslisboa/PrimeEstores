@@ -49,9 +49,9 @@ export const servicosMatrizEn: ServicoMatrizEn[] = [
     serviceHref: '/en/services/blind-repair',
     h1: z => `Blind Repair in ${z}`,
     title: z => `Blind Repair in ${z} — Technicians`,
-    description: z => `Repair of electric and manual blinds in ${z}. Jammed blind, faulty motor, broken strap or cord. Free diagnosis and fast home repair visits.`,
+    description: z => `Repair of electric and manual blinds in ${z}. Jammed blind, faulty motor, broken strap. Free diagnosis and fast home repair visits.`,
     keywords: z => `blind repair ${z}, repair blind ${z}, blind technician ${z}, fix blind ${z}, faulty blind ${z}, jammed blind ${z}, replace blind motor ${z}`,
-    intro: z => `Has your blind broken down in ${z.nome}? Prime Estores repairs electric and manual blinds in ${z.nome} — jammed blind, faulty motor, broken strap or cord, unresponsive remote. Free diagnosis and fast intervention.`,
+    intro: z => `Has your blind broken down in ${z.nome}? Prime Estores repairs electric and manual blinds in ${z.nome} — jammed blind, faulty motor, broken strap, unresponsive remote. Free diagnosis and fast intervention.`,
     detail: z => `We travel to ${z.nome} and surrounding areas, often on the same day, with the most common parts in stock. ${z.detail}`,
   },
   {
