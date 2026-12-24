@@ -14,7 +14,7 @@ export const zonas: ZonaData[] = [
   {
     nome: 'Lisboa',
     slug: 'lisboa',
-    title: 'Instalação e Reparação de Estores em Lisboa | Prime Estores',
+    title: 'Estores em Lisboa: Todos os Bairros | Prime Estores',
     description: 'Especialistas em estores elétricos e manuais em Lisboa. Instalação profissional em todos os bairros da capital, reparação urgente e orçamento gratuito. Ligue já.',
     keywords: 'estores Lisboa, estores elétricos Lisboa, reparação estores Lisboa, instalação estores Lisboa, estores motorizados Lisboa, estore Alfama, estore Belém',
     intro: 'A Prime Estores é a empresa de referência para instalação e reparação de estores elétricos e manuais em Lisboa. Com anos de experiência na capital, a nossa equipa conhece as especificidades de cada bairro — das janelas centenárias de Alfama às varandas modernas do Parque das Nações.',

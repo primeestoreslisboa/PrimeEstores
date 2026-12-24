@@ -92,26 +92,6 @@ const labels = {
 const l = labels[lang] ?? labels['pt'];
 ---
 
-<!-- Schema.org AggregateRating for SEO -->
-<script type="application/ld+json" set:html={JSON.stringify({
-  "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": "Prime Estores",
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Lisboa",
-    "addressRegion": "Lisboa",
-    "addressCountry": "PT"
-  },
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": rating.toFixed(1),
-    "reviewCount": reviewCount,
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-})} />
-
 <section class="py-16 lg:py-24 bg-white" aria-labelledby="reviews-heading">
   <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
 
