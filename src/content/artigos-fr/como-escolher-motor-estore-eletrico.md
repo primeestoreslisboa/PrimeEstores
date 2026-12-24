@@ -1,7 +1,8 @@
 ﻿---
-title: "Comment choisir le bon moteur pour stores électriques : guide 2025"
+title: "Comment choisir le bon moteur pour stores électriques : guide complet"
 description: "Guide complet pour choisir le moteur de store électrique idéal : type de moteur, protocole, compatibilité domotique, silence et questions à poser à l'installateur."
 pubDate: 2026-04-07
+updatedDate: 2026-12-24
 keywords: "meilleur moteur store électrique, moteur tubulaire store, store électrique domotique, moteur store silencieux, choisir moteur store"
 readingTime: 6
 image: /og-image.jpg

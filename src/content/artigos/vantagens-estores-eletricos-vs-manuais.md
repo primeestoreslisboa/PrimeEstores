@@ -1,7 +1,8 @@
 ﻿---
 title: "Estores Elétricos vs. Manuais: Qual Escolher para a Sua Casa?"
-description: "Comparação completa entre estores elétricos e manuais: conforto, custo, durabilidade e quando compensa motorizar. Guia para quem está a decidir em 2025."
+description: "Comparação completa entre estores elétricos e manuais: conforto, custo, durabilidade e quando compensa motorizar. Guia para ajudar a decidir."
 pubDate: 2026-01-12
+updatedDate: 2026-12-24
 keywords: "estores elétricos vs manuais, diferença estore elétrico manual, vale a pena estore elétrico, motorizar estore manual, estore motorizado Lisboa"
 readingTime: 5
 ---
@@ -40,12 +41,12 @@ O conforto é a vantagem mais óbvia dos estores elétricos. Um toque no telecom
 ### Custo inicial
 **Elétrico ★★ | Manual ★★★★★**
 
-Um estore manual de qualidade custa entre 40€ e 120€ instalado. Um estore elétrico de qualidade parte dos 150€ por unidade. Para uma casa com 8 vãos, a diferença pode ser de 800€ a 1.500€.
+Um estore manual de qualidade custa entre 40€ e 120€ instalado. Um estore elétrico de qualidade parte dos 250€ por unidade. Para uma casa com 8 vãos, a diferença ultrapassa normalmente os 1.000€.
 
 ### Custo a longo prazo
 **Elétrico ★★★★ | Manual ★★★**
 
-Os estores manuais têm partes mecânicas simples (corda, mola, roldana) que se desgastam e partem. Uma reparação típica custa 30€ a 80€. Um motor elétrico de qualidade pode durar 15 a 20 anos sem necessidade de manutenção.
+Os estores manuais têm partes mecânicas simples (corda, mola, roldana) que se desgastam e partem. Uma reparação custa desde 80€ e a troca de fita desde 100€. Um motor elétrico de qualidade pode durar 15 a 20 anos sem necessidade de manutenção.
 
 ### Eficiência energética
 **Elétrico ★★★★★ | Manual ★★★**
@@ -87,7 +88,7 @@ Para idosos, pessoas com artrite ou qualquer limitação de mobilidade nos membr
 
 ## Vale a pena motorizar estores manuais existentes?
 
-Sim, em muitos casos. Se o estore manual está em bom estado, a motorização posterior é possível e custa tipicamente **120€ a 200€ por unidade** — mais económico do que substituir o estore completo.
+Sim, em muitos casos. Se o estore manual está em bom estado, a motorização posterior é possível e custa **desde 280€ por unidade**, mantendo o estore que já tem.
 
 Os requisitos para motorização:
 - Eixo com diâmetro mínimo de 40mm

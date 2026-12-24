@@ -1,14 +1,15 @@
 ﻿---
-title: "Quanto Custa Instalar Estores Elétricos em Lisboa? Preços 2025"
+title: "Quanto Custa Instalar Estores Elétricos em Lisboa? Preços Desde 250€"
 description: "Guia completo de preços para instalação de estores elétricos em Lisboa. Saiba quanto custa um motor elétrico e o que influencia o preço final."
 pubDate: 2026-02-24
+updatedDate: 2026-12-24
 keywords: "quanto custa estore elétrico Lisboa, preço instalação estore elétrico, custo motor estore Lisboa, orçamento estore motorizado"
 readingTime: 6
 ---
 
 Se está a pensar instalar estores elétricos em Lisboa, a primeira pergunta que surge é inevitável: **quanto é que isto vai custar?**
 
-A resposta honesta é: depende. Mas neste artigo vamos dar-lhe os intervalos de preço reais praticados no mercado de Lisboa em 2025, para que chegue a um orçamento já com expectativas bem definidas.
+A resposta honesta é: depende. Mas neste artigo vamos dar-lhe os nossos preços de partida em Lisboa, para que chegue a um orçamento já com expectativas bem definidas.
 
 ## O que influencia o preço de um estore elétrico?
 
@@ -20,17 +21,19 @@ O custo final de uma instalação de estore elétrico depende de vários factore
 - **Tipo de estore** — veneziana, rolo, ecrã solar, blackout ou exterior têm mecanismos diferentes
 - **Compatibilidade com domótica** — motores bidirectionais com hub têm custo adicional
 
-## Preços médios de instalação em Lisboa (2025)
+## Preços de instalação em Lisboa
 
-### Motor de estore (por unidade, incluindo mão de obra)
+### Preços de partida (por unidade)
 
-| Solução | Preço médio |
+| Serviço | Preço |
 |---|---|
-| Motor básico (entrada de gama) | 100€ – 160€ |
-| Motor de gama média | 150€ – 250€ |
-| Motor com bateria de backup | 200€ – 320€ |
-| Motor bidirecional (domótica avançada) | 250€ – 400€ |
-| Motor tubular para estore exterior | 280€ – 450€ |
+| Instalação de estore elétrico | desde 250€ |
+| Motorização de estore existente | desde 280€ |
+| Troca de motor | desde 250€ |
+| Reparação de estore | desde 80€ |
+| Troca de fita | desde 100€ |
+
+*O preço final depende das dimensões, do motor e do estado do estore. O orçamento é gratuito.*
 
 ### Trabalhos adicionais
 
@@ -45,9 +48,9 @@ O custo final de uma instalação de estore elétrico depende de vários factore
 
 Um apartamento em Lisboa com **4 janelas** para motorizar, sem cablagem existente:
 
-- 4 motores de gama média: 4 × 200€ = **800€**
+- Motorização de 4 estores: 4 × 280€ = **1.120€**
 - Cablagem para 4 vãos: 4 × 60€ = **240€**
-- **Total estimado: 1.040€ a 1.200€**
+- **Total estimado: desde 1.360€**
 
 Com sistema de domótica integrado, acrescentar entre 100€ a 200€ para o hub e configuração.
 
@@ -55,19 +58,19 @@ Com sistema de domótica integrado, acrescentar entre 100€ a 200€ para o hub
 
 Em Lisboa, existe uma grande disparidade de preços no mercado de instalação de estores. Encontrará orçamentos desde 80€ por unidade até 500€. O que distingue estas propostas?
 
-**Preços muito baixos (menos de 120€/unidade)** geralmente indicam:
+**Preços muito baixos (muito abaixo de 250€/unidade)** geralmente indicam:
 - Motores de marcas desconhecidas sem garantia de peças
 - Instalação sem garantia de trabalho
 - Cablagem improvisada ou não certificada
 
-**Preços no intervalo correto (150€–300€/unidade)** incluem:
+**Uma instalação de qualidade (desde 250€/unidade)** inclui:
 - Motor de qualidade com garantia de peças assegurada
 - Garantia mínima de 1 ano no trabalho e no motor
 - Instalação por técnicos com formação certificada
 
 ## Vale a pena motorizar estores existentes?
 
-Sim, desde que o estore existente esteja em bom estado. A motorização de um estore manual existente custa tipicamente entre **120€ e 200€ por unidade**, poupando no custo do estore em si.
+Sim, desde que o estore existente esteja em bom estado. A motorização de um estore manual existente custa **desde 280€ por unidade**, e mantém o estore que já tem.
 
 No entanto, nem todos os estores são compatíveis com motorização posterior. Os factores que determinam a viabilidade são:
 - O eixo do estore tem de ter pelo menos 40mm de diâmetro
@@ -84,6 +87,6 @@ A Prime Estores desloca-se gratuitamente a qualquer local na Grande Lisboa para 
 
 ## Conclusão
 
-Para uma instalação de qualidade em Lisboa, conte com **150€ a 300€ por unidade** incluindo motor de marca, mão de obra e garantia. Para instalações com necessidade de cablagem nova, acrescente 40€ a 80€ por vão.
+Para uma instalação de qualidade em Lisboa, conte com um preço **desde 250€ por unidade**, incluindo motor de marca, mão de obra e garantia. Para instalações com necessidade de cablagem nova, acrescente 40€ a 80€ por vão.
 
-Desconfie de preços muito abaixo deste intervalo — na maioria dos casos, o "barato" sai mais caro quando o motor avaria ou quando a instalação não está conforme as normas eléctricas.
+Desconfie de preços muito abaixo deste valor — na maioria dos casos, o "barato" sai mais caro quando o motor avaria ou quando a instalação não está conforme as normas eléctricas.

@@ -2,6 +2,7 @@
 title: "Installer des stores électriques en appartement : tout ce que vous devez savoir"
 description: "Guide complet pour installer des stores électriques en appartement : autorisation de copropriété, câblage, types de moteur et ce que vous devez attendre de l'installation. Lisbonne et Grand Lisbonne."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "installer store électrique appartement, store électrique copropriété, store motorisé appartement, autorisation store appartement"
 readingTime: 6
 image: /og-image.jpg
@@ -72,7 +73,7 @@ Dans de nombreux appartements avec des stores enrouleurs manuels, la motorisatio
 - Caisson de store de dimension suffisante pour le moteur (à confirmer sur place)
 - Mécanisme d'enroulement en bon état
 
-Si ces conditions sont remplies, la motorisation d'un store existant coûte **120€ à 200€** — bien moins qu'un store neuf complet.
+Si ces conditions sont remplies, la motorisation d'un store existant coûte **à partir de 280€**, et vous gardez votre store.
 
 ## Peut-on utiliser la même télécommande pour tous les stores ?
 
@@ -84,9 +85,9 @@ Avec un hub domotique, vous allez plus loin : vous contrôlez tous les stores vi
 
 | Appartement | Nbre de stores | Estimation totale |
 |---|---|---|
-| T1/T2 avec câblage existant | 3–4 | 500€ – 800€ |
-| T2/T3 sans câblage | 5–6 | 900€ – 1.400€ |
-| T3/T4 avec domotique | 7–8 | 1.500€ – 2.500€ |
+| T1/T2 avec câblage existant | 3–4 | à partir de 750€ |
+| T2/T3 sans câblage | 5–6 | à partir de 1.450€ |
+| T3/T4 avec domotique | 7–8 | à partir de 1.830€ |
 
 *Valeurs indicatives, sujettes à évaluation sur place. Comprennent moteur, installation et main-d'œuvre.*
 

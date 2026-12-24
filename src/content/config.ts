@@ -4,6 +4,7 @@ const artigoSchema = z.object({
   title: z.string(),
   description: z.string(),
   pubDate: z.date(),
+  updatedDate: z.date().optional(),
   keywords: z.string().optional(),
   image: z.string().default('/og-image.jpg'),
   readingTime: z.number().optional(),

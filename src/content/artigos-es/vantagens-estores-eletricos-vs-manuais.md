@@ -1,7 +1,8 @@
 ﻿---
 title: "Persianas eléctricas vs. manuales: ¿cuál elegir para su casa?"
-description: "Comparativa completa entre persianas eléctricas y manuales: comodidad, coste, durabilidad y cuándo compensa motorizar. Guía para quien está decidiendo en 2025."
+description: "Comparativa completa entre persianas eléctricas y manuales: comodidad, coste, durabilidad y cuándo compensa motorizar. Guía para ayudarle a decidir."
 pubDate: 2026-01-12
+updatedDate: 2026-12-24
 keywords: "persianas eléctricas vs manuales, diferencia persiana eléctrica manual, vale la pena persiana eléctrica, motorizar persiana manual, persiana motorizada Lisboa"
 readingTime: 5
 image: /og-image.jpg
@@ -41,12 +42,12 @@ La comodidad es la ventaja más obvia de las persianas eléctricas. Un toque en 
 ### Coste inicial
 **Eléctrica ★★ | Manual ★★★★★**
 
-Una persiana manual de calidad cuesta entre 40€ y 120€ instalada. Una persiana eléctrica de calidad parte desde los 150€ por unidad. Para una casa con 8 vanos, la diferencia puede ser de 800€ a 1.500€.
+Una persiana manual de calidad cuesta entre 40€ y 120€ instalada. Una persiana eléctrica de calidad parte desde los 250€ por unidad. Para una casa con 8 vanos, la diferencia suele superar los 1.000€.
 
 ### Coste a largo plazo
 **Eléctrica ★★★★ | Manual ★★★**
 
-Las persianas manuales tienen piezas mecánicas simples (cuerda, muelle, polea) que se desgastan y rompen. Una reparación típica cuesta 30€ a 80€. Un motor eléctrico de calidad puede durar 15 a 20 años sin necesidad de mantenimiento.
+Las persianas manuales tienen piezas mecánicas simples (cuerda, muelle, polea) que se desgastan y rompen. Una reparación cuesta desde 80€ y el cambio de cinta desde 100€. Un motor eléctrico de calidad puede durar 15 a 20 años sin necesidad de mantenimiento.
 
 ### Eficiencia energética
 **Eléctrica ★★★★★ | Manual ★★★**
@@ -88,7 +89,7 @@ Para personas mayores, personas con artritis o cualquier limitación de movilida
 
 ## ¿Vale la pena motorizar persianas manuales existentes?
 
-Sí, en muchos casos. Si la persiana manual está en buen estado, la motorización posterior es posible y cuesta típicamente **120€ a 200€ por unidad** — más económico que sustituir la persiana completa.
+Sí, en muchos casos. Si la persiana manual está en buen estado, la motorización posterior es posible y cuesta **desde 280€ por unidad**, conservando la persiana que ya tiene.
 
 Los requisitos para motorización:
 - Eje con diámetro mínimo de 40mm

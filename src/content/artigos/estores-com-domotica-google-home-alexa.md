@@ -1,7 +1,8 @@
 ﻿---
 title: "Estores Elétricos com Domótica: Google Home, Alexa e Apple HomeKit"
-description: "Como integrar estores elétricos com Google Home, Amazon Alexa e Apple HomeKit. Guia prático de compatibilidade, protocolos e equipamentos necessários em 2025."
+description: "Como integrar estores elétricos com Google Home, Amazon Alexa e Apple HomeKit. Guia prático de compatibilidade, protocolos e equipamentos necessários."
 pubDate: 2026-03-24
+updatedDate: 2026-12-24
 keywords: "estores elétricos domótica, estore Google Home, estore Alexa, estore Apple HomeKit, estores casa inteligente Lisboa"
 readingTime: 7
 ---
@@ -92,10 +93,9 @@ Para um apartamento com 4 estores em Lisboa:
 
 | Componente | Custo estimado |
 |---|---|
-| 4 motores de gama média | 600€ – 1.000€ |
+| 4 estores elétricos com instalação | desde 1.000€ |
 | Hub de domótica | 80€ – 200€ |
-| Instalação e cablagem | 200€ – 400€ |
-| **Total** | **880€ – 1.600€** |
+| **Total** | **desde 1.080€** |
 
 O investimento pode parecer alto, mas um sistema completo de domótica para estores tem uma vida útil de 15 a 20 anos e contribui significativamente para o conforto e eficiência energética da habitação.
 

@@ -2,6 +2,7 @@
 title: "Installing Electric Blinds in a Flat: Everything You Need to Know"
 description: "A complete guide to installing electric blinds in a flat: residents' association approval, cabling, types of motor."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "install electric blind flat, electric blind residents association, motorised blind flat Lisbon"
 readingTime: 6
 image: /og-image.jpg
@@ -99,9 +100,9 @@ Cable runs typically require small holes in plasterboard or masonry. A good inst
 
 | Scenario | Estimated cost |
 |---|---|
-| 2-bed flat, 4 windows, cabling present | €600 – €900 |
-| 2-bed flat, 4 windows, new cabling needed | €800 – €1,200 |
-| 3-bed flat, 6 windows, new cabling + smart home hub | €1,300 – €1,800 |
+| 2-bed flat, 4 windows, cabling present | from €1,000 |
+| 2-bed flat, 4 windows, new cabling needed | from €1,160 |
+| 3-bed flat, 6 windows, new cabling + smart home hub | from €1,820 |
 
 These are estimates. An accurate price requires a site visit.
 

@@ -2,6 +2,7 @@
 title: "Installare tende elettriche in appartamento: tutto quello che devi sapere"
 description: "Guida completa per installare tende elettriche in appartamento: autorizzazione del condominio, cablaggio, tipi di motore e cosa aspettarsi dall'installazione. Lisbona e Grande Lisbona."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "installare tenda elettrica appartamento, tenda elettrica condominio, tenda motorizzata appartamento, autorizzazione tenda appartamento"
 readingTime: 6
 image: /og-image.jpg
@@ -72,7 +73,7 @@ In molti appartamenti con tende a rullo manuali, la motorizzazione successiva è
 - Cassonetto con dimensione sufficiente per il motore (da confermare in loco)
 - Meccanismo di avvolgimento in buono stato
 
-Se queste condizioni sono soddisfatte, la motorizzazione di una tenda esistente costa **120€ a 200€** — significativamente meno di una tenda nuova completa.
+Se queste condizioni sono soddisfatte, la motorizzazione di una tenda esistente costa **da 280€**, e mantieni la tenda che hai già.
 
 ## Posso usare lo stesso telecomando per tutte le tende?
 
@@ -84,9 +85,9 @@ Con un hub domotica, si va oltre: si controllano tutte le tende tramite app dell
 
 | Appartamento | N. tende | Stima totale |
 |---|---|---|
-| T1/T2 con cablaggio esistente | 3–4 | 500€ – 800€ |
-| T2/T3 senza cablaggio | 5–6 | 900€ – 1.400€ |
-| T3/T4 con domotica | 7–8 | 1.500€ – 2.500€ |
+| T1/T2 con cablaggio esistente | 3–4 | da 750€ |
+| T2/T3 senza cablaggio | 5–6 | da 1.450€ |
+| T3/T4 con domotica | 7–8 | da 1.830€ |
 
 *Valori indicativi, soggetti a valutazione in loco. Includono motore, installazione e manodopera.*
 

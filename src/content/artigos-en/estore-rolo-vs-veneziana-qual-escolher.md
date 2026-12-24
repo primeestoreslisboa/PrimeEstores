@@ -2,6 +2,7 @@
 title: "Roller Blind vs. Venetian Blind: Which to Choose for Each Room?"
 description: "A complete comparison of roller blinds and venetian blinds: privacy, light control, cleaning, and price."
 pubDate: 2026-02-10
+updatedDate: 2026-12-24
 keywords: "roller blind vs venetian blind, difference roller blind venetian blind, best blind bedroom"
 readingTime: 5
 image: /og-image.jpg
@@ -73,8 +74,8 @@ In kitchens and high-humidity environments, aluminium venetian slats are resista
 
 | Type | Manual (per unit, installed) | Electric (per unit, installed) |
 |---|---|---|
-| Roller blind | €60 – €150 | €180 – €320 |
-| Venetian blind (aluminium) | €80 – €180 | €220 – €380 |
+| Roller blind | €60 – €150 | from €250 |
+| Venetian blind (aluminium) | €80 – €180 | from €250 |
 | Venetian blind (wood) | €120 – €250 | €280 – €450 |
 
 Venetian blinds are generally more expensive due to the more complex mechanism, particularly for motorised versions where the motor must control both the raise/lower and the slat-tilt functions.

@@ -2,6 +2,7 @@
 title: "Instalar persianas eléctricas en un apartamento: todo lo que necesita saber"
 description: "Guía completa para instalar persianas eléctricas en apartamento: autorización de comunidad, cableado, tipos de motor y qué esperar de la instalación. Lisboa y Gran Lisboa."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "instalar persiana eléctrica apartamento, persiana eléctrica comunidad, persiana motorizada apartamento, licencia persiana apartamento"
 readingTime: 6
 image: /og-image.jpg
@@ -72,7 +73,7 @@ En muchos apartamentos con persianas de rodillo manuales, la motorización poste
 - Caja de persiana con dimensión suficiente para el motor (confirmar en el lugar)
 - Mecanismo de enrollado en buen estado
 
-Si estas condiciones se cumplen, la motorización de una persiana existente cuesta **120€ a 200€** — significativamente menos que una persiana nueva completa.
+Si estas condiciones se cumplen, la motorización de una persiana existente cuesta **desde 280€**, y aprovecha la persiana que ya tiene.
 
 ## ¿Puedo usar el mismo mando a distancia para todas las persianas?
 
@@ -84,9 +85,9 @@ Con un hub de domótica, va más lejos: controla todas las persianas desde la ap
 
 | Apartamento | Nº persianas | Estimación total |
 |---|---|---|
-| T1/T2 con cableado existente | 3–4 | 500€ – 800€ |
-| T2/T3 sin cableado | 5–6 | 900€ – 1.400€ |
-| T3/T4 con domótica | 7–8 | 1.500€ – 2.500€ |
+| T1/T2 con cableado existente | 3–4 | desde 750€ |
+| T2/T3 sin cableado | 5–6 | desde 1.450€ |
+| T3/T4 con domótica | 7–8 | desde 1.830€ |
 
 *Valores orientativos, sujetos a evaluación en el lugar. Incluyen motor, instalación y mano de obra.*
 

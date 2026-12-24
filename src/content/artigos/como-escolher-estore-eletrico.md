@@ -1,7 +1,8 @@
 ﻿---
-title: "Como Escolher um Estore Elétrico: Guia Completo 2025"
+title: "Como Escolher um Estore Elétrico: Guia Completo"
 description: "Tudo o que precisa de saber para escolher o estore elétrico certo: tipo de motor, protocolo, tecido, compatibilidade com domótica e o que perguntar ao instalador."
 pubDate: 2026-03-10
+updatedDate: 2026-12-24
 keywords: "como escolher estore elétrico, melhor estore motorizado, guia estore elétrico, estore rolo elétrico, estore veneziana motorizado"
 readingTime: 7
 ---

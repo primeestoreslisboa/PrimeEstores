@@ -1,7 +1,8 @@
 ﻿---
-title: "Den richtigen Motor für elektrische Rollos wählen: Ratgeber 2025"
+title: "Den richtigen Motor für elektrische Rollos wählen: der komplette Ratgeber"
 description: "Vollständiger Leitfaden zur Wahl des idealen Rollomotors: Motortyp, Protokoll, Smart-Home-Kompatibilität, Geräuschpegel und Fragen an den Installateur."
 pubDate: 2026-04-07
+updatedDate: 2026-12-24
 keywords: "bester Motor elektrisches Rollo, Rohrmotor Rollo, elektrisches Rollo Smart Home, leiser Rollomotor, Rollomotor wählen"
 readingTime: 6
 image: /og-image.jpg

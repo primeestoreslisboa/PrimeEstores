@@ -1,7 +1,8 @@
 ﻿---
-title: "Como Escolher o Motor Certo para Estores Elétricos: Guia 2025"
+title: "Como Escolher o Motor Certo para Estores Elétricos: Guia Completo"
 description: "Guia completo para escolher o motor de estore elétrico ideal: tipo de motor, protocolo, compatibilidade com domótica, silêncio e o que perguntar ao instalador."
 pubDate: 2026-04-07
+updatedDate: 2026-12-24
 keywords: "melhor motor estore elétrico, motor tubular estore, estore elétrico domótica, motor estore silencioso, escolher motor estore Lisboa"
 readingTime: 6
 ---

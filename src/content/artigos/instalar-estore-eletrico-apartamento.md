@@ -2,6 +2,7 @@
 title: "Instalar Estores Elétricos em Apartamento: Tudo o Que Precisa de Saber"
 description: "Guia completo para instalar estores elétricos em apartamento: autorização de condomínio, cablagem, tipos de motor e o que esperar da instalação. Lisboa e Grande Lisboa."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "instalar estore elétrico apartamento, estore elétrico condomínio, estore motorizado apartamento Lisboa, licença estore apartamento"
 readingTime: 6
 ---
@@ -71,7 +72,7 @@ Em muitos apartamentos com estores de rolo manuais, a motorização posterior é
 - Caixa de estore com dimensão suficiente para o motor (confirmar no local)
 - Mecanismo de enrolamento em bom estado
 
-Se estas condições estiverem satisfeitas, a motorização de um estore existente custa **120€ a 200€** — significativamente menos do que um estore novo completo.
+Se estas condições estiverem satisfeitas, a motorização de um estore existente custa **desde 280€**, e aproveita o estore que já tem.
 
 ## Posso usar o mesmo telecomando para todos os estores?
 
@@ -83,9 +84,9 @@ Com um hub de domótica, vai mais longe: controla todos os estores via app do te
 
 | Apartamento | Nº estores | Estimativa total |
 |---|---|---|
-| T1/T2 com cablagem existente | 3–4 | 500€ – 800€ |
-| T2/T3 sem cablagem | 5–6 | 900€ – 1.400€ |
-| T3/T4 com domótica | 7–8 | 1.500€ – 2.500€ |
+| T1/T2 com cablagem existente | 3–4 | desde 750€ |
+| T2/T3 sem cablagem | 5–6 | desde 1.450€ |
+| T3/T4 com domótica | 7–8 | desde 1.830€ |
 
 *Valores orientativos, sujeitos a avaliação no local. Incluem motor, instalação e mão de obra.*
 

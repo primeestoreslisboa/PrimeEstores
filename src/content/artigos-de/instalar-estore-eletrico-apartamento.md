@@ -2,6 +2,7 @@
 title: "Elektrische Rollos in einer Wohnung installieren: Alles was Sie wissen müssen"
 description: "Vollständiger Leitfaden zur Installation elektrischer Rollos in einer Wohnung: Genehmigung der Eigentümergemeinschaft, Verkabelung, Motortypen und was während der Installation passiert."
 pubDate: 2026-04-25
+updatedDate: 2026-12-24
 keywords: "elektrisches Rollo Wohnung installieren, elektrisches Rollo Eigentümergemeinschaft, motorisiertes Rollo Wohnung, Genehmigung Rollo Wohnung"
 readingTime: 6
 image: /og-image.jpg
@@ -72,7 +73,7 @@ In vielen Wohnungen mit manuellen Rollos ist eine nachträgliche Motorisierung m
 - Rollladenkasten mit ausreichender Dimension für den Motor (vor Ort zu bestätigen)
 - Wickelmechanismus in gutem Zustand
 
-Wenn diese Bedingungen erfüllt sind, kostet die Motorisierung eines vorhandenen Rollos **120€ bis 200€** — deutlich weniger als ein komplett neues Rollo.
+Wenn diese Bedingungen erfüllt sind, kostet die Motorisierung eines vorhandenen Rollos **ab 280€**, und Sie behalten Ihr Rollo.
 
 ## Kann ich die gleiche Fernbedienung für alle Rollos verwenden?
 
@@ -84,9 +85,9 @@ Mit einem Smart-Home-Hub gehen Sie weiter: Sie steuern alle Rollos über die Sma
 
 | Wohnung | Anzahl Rollos | Gesamtschätzung |
 |---|---|---|
-| T1/T2 mit vorhandenem Kabel | 3–4 | 500€ – 800€ |
-| T2/T3 ohne Verkabelung | 5–6 | 900€ – 1.400€ |
-| T3/T4 mit Smart Home | 7–8 | 1.500€ – 2.500€ |
+| T1/T2 mit vorhandenem Kabel | 3–4 | ab 750€ |
+| T2/T3 ohne Verkabelung | 5–6 | ab 1.450€ |
+| T3/T4 mit Smart Home | 7–8 | ab 1.830€ |
 
 *Richtwerte, abhängig von einer Vor-Ort-Bewertung. Beinhalten Motor, Installation und Arbeitskosten.*
 
