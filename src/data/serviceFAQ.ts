@@ -391,7 +391,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: 'Que trabalhos elétricos realizam em Lisboa?', a: 'Realizamos instalação de tomadas, interruptores, candeeiros, apliques, spots LED, fitas LED e pontos elétricos para estores motorizados, em habitações e empresas em toda a Grande Lisboa.' },
-        { q: 'Os técnicos são certificados para trabalhos elétricos?', a: 'Sim, os nossos técnicos são certificados para trabalhos de eletricidade em conformidade com as normas portuguesas de segurança elétrica (RTIEBT). Todos os trabalhos são documentados e seguros.' },
         { q: 'Podem fazer a instalação elétrica e o estore na mesma visita?', a: 'Sim, sempre que possível realizamos ambos os trabalhos na mesma deslocação, otimizando tempo e custos para o cliente.' },
         { q: 'Danificam as paredes durante a instalação?', a: 'Procuramos minimizar sempre os danos. Utilizamos calha de cabo ou abertura mínima de roços, deixando os acabamentos o mais intactos possível.' },
         { q: 'Qual a garantia nos trabalhos elétricos?', a: 'Todos os trabalhos elétricos têm garantia de 3 anos. Se surgir algum problema relacionado com a instalação dentro do prazo, resolvemos sem custos adicionais.' },
@@ -411,7 +410,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: 'What electrical work do you do in Lisbon?', a: 'We carry out installation of sockets, switches, ceiling lights, wall lights, LED spots, LED strips and electrical points for motorized blinds, in homes and businesses throughout Greater Lisbon.' },
-        { q: 'Are your technicians certified for electrical work?', a: 'Yes, our technicians are certified to carry out electrical work in compliance with Portuguese electrical safety standards (RTIEBT). All work is documented and safe.' },
         { q: 'Can you do the electrical installation and the blind in the same visit?', a: 'Yes, whenever possible we carry out both jobs in the same visit, saving time and reducing costs for the client.' },
         { q: 'Do you damage walls during installation?', a: 'We always try to minimise damage. We use surface cable trunking or minimal wall chasing, keeping finishes as intact as possible.' },
         { q: 'What warranty do you offer on electrical work?', a: 'All electrical work has a 3-year warranty. If any problem related to the installation arises within the warranty period, we resolve it at no additional cost.' },
@@ -431,7 +429,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: 'Quels travaux électriques réalisez-vous à Lisbonne ?', a: 'Nous réalisons l\'installation de prises, interrupteurs, luminaires, appliques, spots LED, rubans LED et points électriques pour stores motorisés, dans les logements et entreprises de tout le Grand Lisbonne.' },
-        { q: 'Vos techniciens sont-ils certifiés pour les travaux électriques ?', a: 'Oui, nos techniciens sont certifiés conformément aux normes portugaises de sécurité électrique (RTIEBT). Tous les travaux sont documentés et sécurisés.' },
         { q: 'Pouvez-vous faire l\'installation électrique et le store lors de la même visite ?', a: 'Oui, dans la mesure du possible nous réalisons les deux travaux lors de la même intervention, optimisant le temps et réduisant les coûts.' },
         { q: 'Endommagez-vous les murs lors de l\'installation ?', a: 'Nous cherchons toujours à minimiser les dégâts. Nous utilisons des goulottes apparentes ou une saignée minimale, conservant les finitions aussi intactes que possible.' },
         { q: 'Quelle garantie offrez-vous sur les travaux électriques ?', a: 'Tous les travaux électriques ont une garantie de 3 ans. Si un problème lié à l\'installation survient pendant la période de garantie, nous le résolvons sans frais supplémentaires.' },
@@ -451,7 +448,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: '¿Qué trabajos eléctricos realizan en Lisboa?', a: 'Realizamos instalación de enchufes, interruptores, lámparas, apliques, spots LED, tiras LED y puntos eléctricos para persianas motorizadas, en viviendas y empresas en toda el Gran Lisboa.' },
-        { q: '¿Sus técnicos están certificados para trabajos eléctricos?', a: 'Sí, nuestros técnicos están certificados conforme a las normas portuguesas de seguridad eléctrica (RTIEBT). Todos los trabajos están documentados y son seguros.' },
         { q: '¿Pueden hacer la instalación eléctrica y la persiana en la misma visita?', a: 'Sí, siempre que sea posible realizamos ambos trabajos en la misma visita, optimizando el tiempo y reduciendo los costes.' },
         { q: '¿Dañan las paredes durante la instalación?', a: 'Procuramos siempre minimizar los daños. Utilizamos canaletas de cable o rozas mínimas, dejando los acabados lo más intactos posible.' },
         { q: '¿Qué garantía ofrecen en los trabajos eléctricos?', a: 'Todos los trabajos eléctricos tienen garantía de 3 años. Si surge algún problema relacionado con la instalación dentro del período de garantía, lo resolvemos sin costes adicionales.' },
@@ -471,7 +467,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: 'Welche Elektroarbeiten führen Sie in Lissabon durch?', a: 'Wir installieren Steckdosen, Schalter, Deckenleuchten, Wandleuchten, LED-Spots, LED-Streifen und Strompunkte für motorisierte Jalousien in Wohnungen und Unternehmen in ganz Groß-Lissabon.' },
-        { q: 'Sind Ihre Techniker für Elektroarbeiten zertifiziert?', a: 'Ja, unsere Techniker sind gemäß den portugiesischen Elektrosicherheitsnormen (RTIEBT) zertifiziert. Alle Arbeiten sind dokumentiert und sicher.' },
         { q: 'Können Sie Elektroinstallation und Jalousie beim selben Besuch erledigen?', a: 'Ja, wann immer möglich führen wir beide Arbeiten beim selben Besuch durch, um Zeit und Kosten für den Kunden zu minimieren.' },
         { q: 'Beschädigen Sie Wände während der Installation?', a: 'Wir versuchen stets, Schäden zu minimieren. Wir verwenden Kabelkanäle oder minimale Wandschlitze, um Oberflächen so intakt wie möglich zu erhalten.' },
         { q: 'Welche Garantie bieten Sie auf Elektroarbeiten?', a: 'Alle Elektroarbeiten haben 3 Jahre Garantie. Tritt innerhalb der Garantiezeit ein installationsbedingtes Problem auf, beheben wir es ohne zusätzliche Kosten.' },
@@ -491,7 +486,6 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
       ],
       faq: [
         { q: 'Che lavori elettrici effettuate a Lisbona?', a: 'Realizziamo installazione di prese, interruttori, lampadari, applique, spot LED, strisce LED e punti elettrici per tende motorizzate, in abitazioni e aziende in tutta la Grande Lisbona.' },
-        { q: 'I vostri tecnici sono certificati per i lavori elettrici?', a: 'Sì, i nostri tecnici sono certificati in conformità con le norme portoghesi di sicurezza elettrica (RTIEBT). Tutti i lavori sono documentati e sicuri.' },
         { q: 'Potete fare l\'installazione elettrica e la tenda nella stessa visita?', a: 'Sì, quando possibile eseguiamo entrambi i lavori nella stessa visita, ottimizzando i tempi e riducendo i costi per il cliente.' },
         { q: 'Danneggiate i muri durante l\'installazione?', a: 'Cerchiamo sempre di minimizzare i danni. Utilizziamo canaline a vista o tracce minime, mantenendo le finiture il più intatte possibile.' },
         { q: 'Che garanzia offrite sui lavori elettrici?', a: 'Tutti i lavori elettrici hanno 3 anni di garanzia. Se sorge un problema legato all\'installazione entro il periodo di garanzia, lo risolviamo senza costi aggiuntivi.' },

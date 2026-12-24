@@ -16,7 +16,7 @@ export const zonaEn: Record<string, ZonaContentEn> = {
     description: 'Electric and manual blind specialists in Lisbon. Professional installation in every neighbourhood, urgent repairs and free quotes. Call us today.',
     keywords: 'blinds Lisbon, electric blinds Lisbon, blind repair Lisbon, blind installation Lisbon, motorized blinds Lisbon, roller blinds Lisbon',
     intro: 'Prime Estores is the reference company for electric and manual blind installation and repair in Lisbon. With years of experience in the capital, our team knows the specifics of every neighbourhood — from the centuries-old windows of Alfama to the modern balconies of Parque das Nações.',
-    detail: 'We serve every neighbourhood and parish of Lisbon, with fast response times and certified technicians. Whether installing a motorized blind, repairing a faulty one or motorizing an existing blind, we are available Monday to Saturday from 8am to 8pm.',
+    detail: 'We serve every neighbourhood and parish of Lisbon, with fast response times and experienced technicians. Whether installing a motorized blind, repairing a faulty one or motorizing an existing blind, we are available Monday to Saturday from 8am to 8pm.',
   },
   sintra: {
     title: 'Blind Installation & Repair in Sintra | Prime Estores',
@@ -34,7 +34,7 @@ export const zonaEn: Record<string, ZonaContentEn> = {
   },
   oeiras: {
     title: 'Blind Installation & Repair in Oeiras | Prime Estores',
-    description: 'Electric and manual blinds in Oeiras, Porto Salvo, Carnaxide and Algés. Professional installation with certified technicians. Free, no-obligation quote.',
+    description: 'Electric and manual blinds in Oeiras, Porto Salvo, Carnaxide and Algés. Professional installation with experienced technicians. Free, no-obligation quote.',
     keywords: 'blinds Oeiras, electric blinds Oeiras, blind repair Oeiras, blinds Carnaxide, blinds Algés, blind installation Oeiras',
     intro: 'Prime Estores covers the entire Oeiras municipality, from the riverside strip of Algés and Cruz Quebrada to the tech hubs of Porto Salvo and Barcarena. We are the preferred choice for electric blind installation in condominiums and villas in Oeiras.',
     detail: 'Oeiras concentrates many modern condominiums and tech companies that value smart shading solutions. We install blind systems compatible with home automation (Google Home, Alexa, Apple HomeKit), ideal for modern homes in the municipality.',
@@ -55,7 +55,7 @@ export const zonaEn: Record<string, ZonaContentEn> = {
   },
   amadora: {
     title: 'Blind Installation & Repair in Amadora | Prime Estores',
-    description: 'Electric and manual blinds in Amadora, Alfornelos, Damaia and Reboleira. Fast installation with certified technicians. Free quote from Prime Estores.',
+    description: 'Electric and manual blinds in Amadora, Alfornelos, Damaia and Reboleira. Fast installation with experienced technicians. Free quote from Prime Estores.',
     keywords: 'blinds Amadora, electric blinds Amadora, blind repair Amadora, blinds Damaia, blind installation Amadora',
     intro: 'Amadora is one of the densest municipalities in Greater Lisbon, and Prime Estores serves its entire area with electric and manual blind installation and repair. Our high frequency of jobs in this municipality ensures fast response times.',
     detail: 'With a population living mostly in apartments, Amadora has strong demand for roller blinds and compact electric blinds for balconies and windows. We have specific solutions for apartment blocks and condominiums, with competitive volume pricing.',

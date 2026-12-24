@@ -25,9 +25,9 @@ export const servicosMatrizEn: ServicoMatrizEn[] = [
     serviceHref: '/en/services/electric-blinds/',
     h1: z => `Electric Blinds in ${z}`,
     title: z => `Electric Blinds in ${z} — Installation & Repair`,
-    description: z => `Installation and repair of electric and motorized blinds in ${z}. Somfy and Nice motors, smart home, remote control. Certified technicians and free quote.`,
+    description: z => `Installation and repair of electric and motorized blinds in ${z}. Somfy and Nice motors, smart home, remote control. Experienced technicians and free quote.`,
     keywords: z => `electric blinds ${z}, motorized blinds ${z}, smart blinds ${z}, blind motor ${z}, electric blinds ${z} price, blind installation ${z}`,
-    intro: z => `Looking for electric blinds in ${z.nome}? Prime Estores installs and repairs motorized blinds with remote control, app and home automation (Google Home, Alexa) across ${z.nome}, with certified technicians and a free quote.`,
+    intro: z => `Looking for electric blinds in ${z.nome}? Prime Estores installs and repairs motorized blinds with remote control, app and home automation (Google Home, Alexa) across ${z.nome}, with experienced technicians and a free quote.`,
     detail: z => `${z.detail} We work with Somfy and Nice motors and tailor the solution to the type of window and the budget of each client in ${z.nome}.`,
   },
   {
@@ -61,9 +61,9 @@ export const servicosMatrizEn: ServicoMatrizEn[] = [
     serviceHref: '/en/services/electrical-work/',
     h1: z => `Electrician in ${z}`,
     title: z => `Electrician in ${z} — Electrical Work`,
-    description: z => `Electrician services in ${z}: sockets, switches, LED lighting and electrical points for motorized blinds. Certified technicians (RTIEBT). Free quote.`,
+    description: z => `Electrician services in ${z}: sockets, switches, LED lighting and electrical points for motorized blinds. Experienced technicians. Free quote.`,
     keywords: z => `electrician ${z}, electrical work ${z}, electrical points ${z}, electrician blinds ${z}, LED lighting ${z}, sockets switches ${z}`,
-    intro: z => `Need an electrician in ${z.nome}? We install sockets, switches, LED lighting and electrical points for motorized blinds in ${z.nome}, with technicians certified to Portuguese standards (RTIEBT).`,
+    intro: z => `Need an electrician in ${z.nome}? We install sockets, switches, LED lighting and electrical points for motorized blinds in ${z.nome}, with experienced technicians.`,
     detail: z => `Whenever possible we combine the electrical work with the blind installation in the same visit to ${z.nome}, saving time and costs. ${z.detail}`,
   },
   {

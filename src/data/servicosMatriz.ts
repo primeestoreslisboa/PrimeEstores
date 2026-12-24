@@ -36,9 +36,9 @@ export const servicosMatriz: ServicoMatriz[] = [
     serviceHref: '/servicos/estores-eletricos/',
     h1: z => `Estores Elétricos em ${z}`,
     title: z => `Estores Elétricos em ${z} — Instalação e Reparação`,
-    description: z => `Instalação e reparação de estores elétricos e motorizados em ${z}. Motores Somfy e Nice, domótica, telecomando. Técnicos certificados e orçamento gratuito.`,
+    description: z => `Instalação e reparação de estores elétricos e motorizados em ${z}. Motores Somfy e Nice, domótica, telecomando. Técnicos experientes e orçamento gratuito.`,
     keywords: z => `estores elétricos ${z}, instalação estores elétricos ${z}, estores motorizados ${z}, motor estore ${z}, estores elétricos ${z} preço, automatizar estores ${z}`,
-    intro: z => `Procura estores elétricos em ${z.nome}? A Prime Estores instala e repara estores motorizados com telecomando, app e domótica (Google Home, Alexa) em toda a zona de ${z.nome}, com técnicos certificados e orçamento gratuito.`,
+    intro: z => `Procura estores elétricos em ${z.nome}? A Prime Estores instala e repara estores motorizados com telecomando, app e domótica (Google Home, Alexa) em toda a zona de ${z.nome}, com técnicos experientes e orçamento gratuito.`,
     detail: z => `${z.detail} Trabalhamos com motores Somfy e Nice e adaptamos a solução ao tipo de janela e ao orçamento de cada cliente em ${z.nome}.`,
   },
   {
@@ -72,9 +72,9 @@ export const servicosMatriz: ServicoMatriz[] = [
     serviceHref: '/servicos/eletricidade/',
     h1: z => `Eletricista em ${z}`,
     title: z => `Eletricista em ${z} — Instalação Elétrica`,
-    description: z => `Serviços de eletricista em ${z}: tomadas, interruptores, iluminação LED e pontos elétricos para estores motorizados. Técnicos certificados (RTIEBT). Orçamento grátis.`,
+    description: z => `Serviços de eletricista em ${z}: tomadas, interruptores, iluminação LED e pontos elétricos para estores motorizados. Técnicos experientes. Orçamento grátis.`,
     keywords: z => `eletricista ${z}, instalação elétrica ${z}, pontos elétricos ${z}, eletricista estores ${z}, iluminação LED ${z}, tomadas interruptores ${z}`,
-    intro: z => `Precisa de um eletricista em ${z.nome}? Realizamos instalação de tomadas, interruptores, iluminação LED e pontos elétricos para estores motorizados em ${z.nome}, com técnicos certificados segundo as normas portuguesas (RTIEBT).`,
+    intro: z => `Precisa de um eletricista em ${z.nome}? Realizamos instalação de tomadas, interruptores, iluminação LED e pontos elétricos para estores motorizados em ${z.nome}, com técnicos experientes.`,
     detail: z => `Sempre que possível combinamos o trabalho elétrico com a instalação do estore na mesma visita a ${z.nome}, poupando tempo e custos. ${z.detail}`,
   },
   {
