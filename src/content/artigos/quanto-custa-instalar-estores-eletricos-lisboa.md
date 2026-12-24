@@ -65,7 +65,7 @@ Em Lisboa, existe uma grande disparidade de preços no mercado de instalação d
 
 **Uma instalação de qualidade (desde 250€/unidade)** inclui:
 - Motor de qualidade com garantia de peças assegurada
-- Garantia mínima de 1 ano no trabalho e no motor
+- Garantia mínima de 3 anos no trabalho e no motor
 - Instalação por técnicos com formação certificada
 
 ## Vale a pena motorizar estores existentes?

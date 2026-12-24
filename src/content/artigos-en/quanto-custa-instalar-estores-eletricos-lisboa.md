@@ -66,7 +66,7 @@ In Lisbon, there is a significant disparity in prices within the blind installat
 
 **A quality installation (from €250/unit)** includes:
 - Quality motor with a guaranteed spare-parts supply
-- Minimum 1-year warranty on both labour and motor
+- Minimum 3-year warranty on both labour and motor
 - Installation by technicians with certified training
 
 ## Is it worth motorising existing blinds?

@@ -276,7 +276,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Quais as avarias de estore mais comuns?', a: 'As avarias mais frequentes são: motor elétrico com falha, mola de enrolamento partida, fita partida ou gasta, telecomando sem resposta, estore preso ou travado, e sensores de fim de curso desregulados.' },
         { q: 'Fazem reparações urgentes ao domicílio?', a: 'Sim. Para situações urgentes tentamos deslocar-nos no próprio dia. Ligue para +351 923 348 323 — em muitos casos conseguimos agendar para o mesmo dia ou o seguinte.' },
         { q: 'Reparam todas as marcas de estores?', a: 'Sim, trabalhamos com todas as marcas presentes no mercado português — motores elétricos e mecanismos manuais de qualquer fabricante. Temos stock das peças mais comuns para intervenção rápida.' },
-        { q: 'Qual a garantia após a reparação?', a: 'Todos os trabalhos de reparação têm garantia de 1 ano nas peças e mão de obra. Se a avaria recorrer dentro do prazo de garantia, regressamos sem custos adicionais.' },
+        { q: 'Qual a garantia após a reparação?', a: 'Todos os trabalhos de reparação têm garantia de 3 anos nas peças e mão de obra. Se a avaria recorrer dentro do prazo de garantia, regressamos sem custos adicionais.' },
       ],
     },
     en: {
@@ -295,7 +295,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'What are the most common blind faults?', a: 'The most common faults are: electric motor failure, broken spring, worn or broken strap, unresponsive remote, blind stuck or jammed, and misaligned limit switches.' },
         { q: 'Do you do urgent home repair visits?', a: 'Yes. For urgent situations we try to visit the same day. Call +351 923 348 323 — in many cases we can schedule for the same or next day.' },
         { q: 'Do you repair all blind brands?', a: 'Yes, we work with all brands present in the Portuguese market — electric motors and manual mechanisms from any manufacturer. We stock the most common parts for fast intervention.' },
-        { q: 'What warranty do you offer after repair?', a: 'All repair work has a 1-year warranty on parts and labour. If the same fault recurs within the warranty period, we return at no additional cost.' },
+        { q: 'What warranty do you offer after repair?', a: 'All repair work has a 3-year warranty on parts and labour. If the same fault recurs within the warranty period, we return at no additional cost.' },
       ],
     },
     fr: {
@@ -314,7 +314,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Quelles sont les pannes de store les plus courantes ?', a: 'Les pannes les plus fréquentes sont : défaillance du moteur, ressort cassé, sangle cassée ou usée, télécommande sans réponse, store bloqué et fins de course mal réglés.' },
         { q: 'Faites-vous des réparations urgentes à domicile ?', a: 'Oui. Pour les urgences nous essayons de nous déplacer le jour même. Appelez le +351 923 348 323 — dans de nombreux cas nous pouvons planifier le jour même ou le lendemain.' },
         { q: 'Réparez-vous toutes les marques de stores ?', a: 'Oui, nous travaillons avec toutes les marques présentes sur le marché portugais — moteurs électriques et mécanismes manuels de tout fabricant. Nous avons en stock les pièces les plus courantes pour une intervention rapide.' },
-        { q: 'Quelle garantie offrez-vous après réparation ?', a: 'Tous les travaux de réparation ont une garantie d\'1 an sur les pièces et la main d\'œuvre. Si la même panne se reproduit pendant la garantie, nous revenons sans frais supplémentaires.' },
+        { q: 'Quelle garantie offrez-vous après réparation ?', a: 'Tous les travaux de réparation ont une garantie de 3 ans sur les pièces et la main d\'œuvre. Si la même panne se reproduit pendant la garantie, nous revenons sans frais supplémentaires.' },
       ],
     },
     es: {
@@ -333,7 +333,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: '¿Cuáles son las averías de persiana más comunes?', a: 'Las averías más frecuentes son: fallo del motor, muelle roto, cinta rota o gastada, mando sin respuesta, persiana bloqueada y finales de carrera desregulados.' },
         { q: '¿Hacen reparaciones urgentes a domicilio?', a: 'Sí. Para urgencias intentamos desplazarnos el mismo día. Llame al +351 923 348 323 — en muchos casos podemos programar para el mismo día o el siguiente.' },
         { q: '¿Reparan todas las marcas de persianas?', a: 'Sí, trabajamos con todas las marcas presentes en el mercado portugués — motores eléctricos y mecanismos manuales de cualquier fabricante. Tenemos stock de las piezas más comunes para una intervención rápida.' },
-        { q: '¿Qué garantía ofrecen tras la reparación?', a: 'Todos los trabajos de reparación tienen garantía de 1 año en piezas y mano de obra. Si la misma avería reaparece dentro del período de garantía, volvemos sin costes adicionales.' },
+        { q: '¿Qué garantía ofrecen tras la reparación?', a: 'Todos los trabajos de reparación tienen garantía de 3 años en piezas y mano de obra. Si la misma avería reaparece dentro del período de garantía, volvemos sin costes adicionales.' },
       ],
     },
     de: {
@@ -352,7 +352,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Was sind die häufigsten Jalousiendefekte?', a: 'Die häufigsten Defekte sind: Motorausfall, gebrochene Feder, gerissener oder abgenutzter Gurt, keine Fernbedienungsreaktion, blockierte Jalousie und falsch eingestellte Endanschläge.' },
         { q: 'Führen Sie dringende Hausbesuche durch?', a: 'Ja. Für dringende Fälle versuchen wir, noch am selben Tag zu kommen. Rufen Sie +351 923 348 323 an — häufig können wir noch am selben oder nächsten Tag einen Termin vereinbaren.' },
         { q: 'Reparieren Sie alle Jalousienmarken?', a: 'Ja, wir arbeiten mit allen auf dem portugiesischen Markt vertretenen Marken — Elektromotoren und Handmechanismen jedes Herstellers. Wir haben die gängigsten Ersatzteile für schnelle Eingriffe auf Lager.' },
-        { q: 'Welche Garantie bieten Sie nach der Reparatur?', a: 'Alle Reparaturarbeiten haben 1 Jahr Garantie auf Teile und Arbeitsleistung. Tritt derselbe Defekt innerhalb der Garantiezeit erneut auf, kommen wir ohne zusätzliche Kosten zurück.' },
+        { q: 'Welche Garantie bieten Sie nach der Reparatur?', a: 'Alle Reparaturarbeiten haben 3 Jahre Garantie auf Teile und Arbeitsleistung. Tritt derselbe Defekt innerhalb der Garantiezeit erneut auf, kommen wir ohne zusätzliche Kosten zurück.' },
       ],
     },
     it: {
@@ -371,7 +371,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Quali sono i guasti più comuni alle tende?', a: 'I guasti più frequenti sono: guasto al motore, molla rotta, cinghia rotta o consumata, telecomando senza risposta, tenda bloccata e fine-corsa disallineati.' },
         { q: 'Effettuate riparazioni urgenti a domicilio?', a: 'Sì. Per urgenze cerchiamo di intervenire lo stesso giorno. Chiamate il +351 923 348 323 — spesso riusciamo a fissare un appuntamento per lo stesso giorno o il giorno successivo.' },
         { q: 'Riparate tutte le marche di tende?', a: 'Sì, lavoriamo con tutti i marchi presenti nel mercato portoghese — motori elettrici e meccanismi manuali di qualsiasi produttore. Abbiamo in stock i ricambi più comuni per interventi rapidi.' },
-        { q: 'Che garanzia offrite dopo la riparazione?', a: 'Tutti i lavori di riparazione hanno 1 anno di garanzia su pezzi e manodopera. Se lo stesso guasto si ripresenta entro il periodo di garanzia, torniamo senza costi aggiuntivi.' },
+        { q: 'Che garanzia offrite dopo la riparazione?', a: 'Tutti i lavori di riparazione hanno 3 anni di garanzia su pezzi e manodopera. Se lo stesso guasto si ripresenta entro il periodo di garanzia, torniamo senza costi aggiuntivi.' },
       ],
     },
   },
@@ -394,7 +394,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Os técnicos são certificados para trabalhos elétricos?', a: 'Sim, os nossos técnicos são certificados para trabalhos de eletricidade em conformidade com as normas portuguesas de segurança elétrica (RTIEBT). Todos os trabalhos são documentados e seguros.' },
         { q: 'Podem fazer a instalação elétrica e o estore na mesma visita?', a: 'Sim, sempre que possível realizamos ambos os trabalhos na mesma deslocação, otimizando tempo e custos para o cliente.' },
         { q: 'Danificam as paredes durante a instalação?', a: 'Procuramos minimizar sempre os danos. Utilizamos calha de cabo ou abertura mínima de roços, deixando os acabamentos o mais intactos possível.' },
-        { q: 'Qual a garantia nos trabalhos elétricos?', a: 'Todos os trabalhos elétricos têm garantia de 1 ano. Se surgir algum problema relacionado com a instalação dentro do prazo, resolvemos sem custos adicionais.' },
+        { q: 'Qual a garantia nos trabalhos elétricos?', a: 'Todos os trabalhos elétricos têm garantia de 3 anos. Se surgir algum problema relacionado com a instalação dentro do prazo, resolvemos sem custos adicionais.' },
       ],
     },
     en: {
@@ -414,7 +414,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Are your technicians certified for electrical work?', a: 'Yes, our technicians are certified to carry out electrical work in compliance with Portuguese electrical safety standards (RTIEBT). All work is documented and safe.' },
         { q: 'Can you do the electrical installation and the blind in the same visit?', a: 'Yes, whenever possible we carry out both jobs in the same visit, saving time and reducing costs for the client.' },
         { q: 'Do you damage walls during installation?', a: 'We always try to minimise damage. We use surface cable trunking or minimal wall chasing, keeping finishes as intact as possible.' },
-        { q: 'What warranty do you offer on electrical work?', a: 'All electrical work has a 1-year warranty. If any problem related to the installation arises within the warranty period, we resolve it at no additional cost.' },
+        { q: 'What warranty do you offer on electrical work?', a: 'All electrical work has a 3-year warranty. If any problem related to the installation arises within the warranty period, we resolve it at no additional cost.' },
       ],
     },
     fr: {
@@ -434,7 +434,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Vos techniciens sont-ils certifiés pour les travaux électriques ?', a: 'Oui, nos techniciens sont certifiés conformément aux normes portugaises de sécurité électrique (RTIEBT). Tous les travaux sont documentés et sécurisés.' },
         { q: 'Pouvez-vous faire l\'installation électrique et le store lors de la même visite ?', a: 'Oui, dans la mesure du possible nous réalisons les deux travaux lors de la même intervention, optimisant le temps et réduisant les coûts.' },
         { q: 'Endommagez-vous les murs lors de l\'installation ?', a: 'Nous cherchons toujours à minimiser les dégâts. Nous utilisons des goulottes apparentes ou une saignée minimale, conservant les finitions aussi intactes que possible.' },
-        { q: 'Quelle garantie offrez-vous sur les travaux électriques ?', a: 'Tous les travaux électriques ont une garantie d\'1 an. Si un problème lié à l\'installation survient pendant la période de garantie, nous le résolvons sans frais supplémentaires.' },
+        { q: 'Quelle garantie offrez-vous sur les travaux électriques ?', a: 'Tous les travaux électriques ont une garantie de 3 ans. Si un problème lié à l\'installation survient pendant la période de garantie, nous le résolvons sans frais supplémentaires.' },
       ],
     },
     es: {
@@ -454,7 +454,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: '¿Sus técnicos están certificados para trabajos eléctricos?', a: 'Sí, nuestros técnicos están certificados conforme a las normas portuguesas de seguridad eléctrica (RTIEBT). Todos los trabajos están documentados y son seguros.' },
         { q: '¿Pueden hacer la instalación eléctrica y la persiana en la misma visita?', a: 'Sí, siempre que sea posible realizamos ambos trabajos en la misma visita, optimizando el tiempo y reduciendo los costes.' },
         { q: '¿Dañan las paredes durante la instalación?', a: 'Procuramos siempre minimizar los daños. Utilizamos canaletas de cable o rozas mínimas, dejando los acabados lo más intactos posible.' },
-        { q: '¿Qué garantía ofrecen en los trabajos eléctricos?', a: 'Todos los trabajos eléctricos tienen garantía de 1 año. Si surge algún problema relacionado con la instalación dentro del período de garantía, lo resolvemos sin costes adicionales.' },
+        { q: '¿Qué garantía ofrecen en los trabajos eléctricos?', a: 'Todos los trabajos eléctricos tienen garantía de 3 años. Si surge algún problema relacionado con la instalación dentro del período de garantía, lo resolvemos sin costes adicionales.' },
       ],
     },
     de: {
@@ -474,7 +474,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'Sind Ihre Techniker für Elektroarbeiten zertifiziert?', a: 'Ja, unsere Techniker sind gemäß den portugiesischen Elektrosicherheitsnormen (RTIEBT) zertifiziert. Alle Arbeiten sind dokumentiert und sicher.' },
         { q: 'Können Sie Elektroinstallation und Jalousie beim selben Besuch erledigen?', a: 'Ja, wann immer möglich führen wir beide Arbeiten beim selben Besuch durch, um Zeit und Kosten für den Kunden zu minimieren.' },
         { q: 'Beschädigen Sie Wände während der Installation?', a: 'Wir versuchen stets, Schäden zu minimieren. Wir verwenden Kabelkanäle oder minimale Wandschlitze, um Oberflächen so intakt wie möglich zu erhalten.' },
-        { q: 'Welche Garantie bieten Sie auf Elektroarbeiten?', a: 'Alle Elektroarbeiten haben 1 Jahr Garantie. Tritt innerhalb der Garantiezeit ein installationsbedingtes Problem auf, beheben wir es ohne zusätzliche Kosten.' },
+        { q: 'Welche Garantie bieten Sie auf Elektroarbeiten?', a: 'Alle Elektroarbeiten haben 3 Jahre Garantie. Tritt innerhalb der Garantiezeit ein installationsbedingtes Problem auf, beheben wir es ohne zusätzliche Kosten.' },
       ],
     },
     it: {
@@ -494,7 +494,7 @@ export const serviceData: Record<ServiceType, Record<Lang, ServiceData>> = {
         { q: 'I vostri tecnici sono certificati per i lavori elettrici?', a: 'Sì, i nostri tecnici sono certificati in conformità con le norme portoghesi di sicurezza elettrica (RTIEBT). Tutti i lavori sono documentati e sicuri.' },
         { q: 'Potete fare l\'installazione elettrica e la tenda nella stessa visita?', a: 'Sì, quando possibile eseguiamo entrambi i lavori nella stessa visita, ottimizzando i tempi e riducendo i costi per il cliente.' },
         { q: 'Danneggiate i muri durante l\'installazione?', a: 'Cerchiamo sempre di minimizzare i danni. Utilizziamo canaline a vista o tracce minime, mantenendo le finiture il più intatte possibile.' },
-        { q: 'Che garanzia offrite sui lavori elettrici?', a: 'Tutti i lavori elettrici hanno 1 anno di garanzia. Se sorge un problema legato all\'installazione entro il periodo di garanzia, lo risolviamo senza costi aggiuntivi.' },
+        { q: 'Che garanzia offrite sui lavori elettrici?', a: 'Tutti i lavori elettrici hanno 3 anni di garanzia. Se sorge un problema legato all\'installazione entro il periodo di garanzia, lo risolviamo senza costi aggiuntivi.' },
       ],
     },
   },
