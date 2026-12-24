@@ -88,7 +88,7 @@ Para idosos, pessoas com artrite ou qualquer limitação de mobilidade nos membr
 
 ## Vale a pena motorizar estores manuais existentes?
 
-Sim, em muitos casos. Se o estore manual está em bom estado, a motorização posterior é possível e custa **desde 280€ por unidade**, mantendo o estore que já tem.
+Sim, em muitos casos. Se o estore manual está em bom estado, a [motorização do estore](/servicos/motorizacao-estores/) é possível e custa **desde 280€ por unidade**, mantendo o estore que já tem.
 
 Os requisitos para motorização:
 - Eixo com diâmetro mínimo de 40mm

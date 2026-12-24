@@ -1,0 +1,158 @@
+---
+import ServiceLanding from './ServiceLanding.astro';
+import type { ServiceContent } from './ServiceLanding.astro';
+
+export interface Props {
+  lang?: 'pt' | 'en';
+}
+
+const { lang = 'pt' } = Astro.props;
+
+const precos = {
+  pt: [
+    { label: 'Motorização de estore existente', value: 'desde 280€' },
+    { label: 'Cabo elétrico novo, se for preciso', value: 'desde 40€' },
+    { label: 'Comando adicional', value: 'desde 30€' },
+    { label: 'Ligação à casa inteligente', value: 'desde 80€' },
+  ],
+  en: [
+    { label: 'Motorising an existing blind', value: 'from €280' },
+    { label: 'New electrical cable, if needed', value: 'from €40' },
+    { label: 'Additional remote', value: 'from €30' },
+    { label: 'Smart home connection', value: 'from €80' },
+  ],
+};
+
+const content: Record<'pt' | 'en', ServiceContent> = {
+  pt: {
+    title: 'Motorização de Estores em Lisboa | Sem Trocar o Estore',
+    description: 'Transforme o seu estore manual em elétrico desde 280€, sem trocar o estore. Motorização em Lisboa, Cascais e Oeiras, com garantia de 3 anos. Peça orçamento.',
+    keywords: 'motorização de estores, motorizar estores, motorizar estore manual, transformar estore manual em elétrico, motor para persianas Lisboa',
+    serviceDescription: 'Motorização de estores manuais existentes em Lisboa e Grande Lisboa, desde 280€, com avaliação gratuita e garantia de 3 anos.',
+    whatsapp: 'Olá! Gostaria de motorizar os meus estores manuais. Envio foto do estore e da caixa, o número de estores e a minha localidade:',
+    homeHref: '/',
+    home: 'Início',
+    h1: 'Motorização de Estores em Lisboa',
+    sub: 'Deixe de puxar a fita. Pomos um motor no estore que já tem e passa a abri-lo e a fechá-lo com um comando, um interruptor ou o telemóvel.',
+    ligar: 'Ligar +351 923 348 323',
+    foto: 'Enviar foto por WhatsApp',
+    provas: ['Motorização desde 280€', 'Avaliação gratuita', 'Garantia de 3 anos'],
+    probH2: 'O seu estore pode ser motorizado?',
+    probIntro: 'Muitos estores manuais podem levar motor. Estes são os pontos que verificamos na visita, antes de lhe dar um preço.',
+    problemas: [
+      { titulo: 'Espaço na caixa', texto: 'O motor fica dentro do tubo onde o estore enrola. Confirmamos se a caixa e o tubo têm espaço.' },
+      { titulo: 'Diâmetro do tubo', texto: 'Os motores mais comuns precisam de um tubo com pelo menos 40 mm. Se for mais fino, vemos se pode ser trocado.' },
+      { titulo: 'Estado do estore', texto: 'As lâminas e as calhas têm de estar em bom estado. Um motor não resolve um estore danificado.' },
+      { titulo: 'Tamanho e peso', texto: 'Um estore de varanda pede mais força do que um de quarto. Escolhemos o motor em função do peso.' },
+      { titulo: 'Eletricidade perto da janela', texto: 'Se já houver, é mais simples. Se não, passamos um cabo ou usamos um motor com bateria.' },
+      { titulo: 'Estores com fita ou corrente', texto: 'Tanto uns como outros podem ser motorizados. A fita deixa de ser precisa.' },
+      { titulo: 'O motor que tinha avariou', texto: 'Se o estore já era elétrico, o que precisa é de um motor novo.', href: '/servicos/troca-motor-estores/', ancora: 'Trocar o motor do estore' },
+      { titulo: 'O estore está muito gasto', texto: 'Nesse caso compensa mais instalar um estore elétrico novo.', href: '/servicos/estores-eletricos/', ancora: 'Ver estores elétricos novos' },
+    ],
+    precoH2: 'Preços da motorização',
+    colServico: 'Serviço',
+    colPreco: 'Preço',
+    variaH3: 'O que faz variar o preço',
+    varia: ['O tamanho e o peso do estore', 'O tipo de motor: com fio, com bateria ou ligado ao telemóvel', 'Haver ou não eletricidade junto à janela', 'O número de estores a motorizar na mesma visita'],
+    notaPreco: { antes: 'A avaliação e o orçamento são gratuitos. Está na dúvida entre motores? Leia', href: '/artigos/como-escolher-motor-estore-eletrico/', ancora: 'como escolher o motor certo para o estore', depois: '.' },
+    comoH2: 'Como funciona a motorização',
+    passos: [
+      { titulo: 'Envie uma foto', texto: 'Uma foto do estore e da caixa pelo WhatsApp ajuda a perceber se dá para motorizar.' },
+      { titulo: 'Avaliação gratuita', texto: 'Vamos ao local, medimos e confirmamos se o seu estore é compatível.' },
+      { titulo: 'Orçamento', texto: 'Recebe o preço com o motor, o comando e o cabo, se for preciso. Decide sem compromisso.' },
+      { titulo: 'Instalação do motor', texto: 'Retiramos a fita ou a corrente, pomos o motor e ligamo-lo à corrente.' },
+      { titulo: 'Afinação e garantia', texto: 'Definimos onde o estore para em cima e em baixo e testamos consigo. Tem garantia de 3 anos.' },
+    ],
+    tiposH2: 'Estores e persianas que motorizamos',
+    tipos: 'Motorizamos estores de rolo e persianas exteriores de enrolar, com motores Somfy, Nice e de outras marcas. Escolhe entre comando, interruptor de parede ou controlo pelo telemóvel e por voz.',
+    novo: { antes: 'O estore precisa de arranjo antes de levar motor? Tratamos também da', href1: '/servicos/reparacao-estores/', ancora1: 'reparação de estores', ou: 'e da ligação à', href2: '/servicos/casa-inteligente/', ancora2: 'casa inteligente' },
+    zonasH2: 'Onde motorizamos estores',
+    zonas: [
+      { nome: 'Lisboa', href: '/zonas/lisboa/', ancora: 'Serviços de estores em Lisboa', texto: 'Do centro histórico ao Parque das Nações, em apartamentos, lojas e escritórios.' },
+      { nome: 'Cascais', href: '/zonas/cascais/', ancora: 'Serviços de estores em Cascais', texto: 'Da vila ao Estoril, Parede, Carcavelos e São Domingos de Rana.' },
+      { nome: 'Oeiras', href: '/zonas/oeiras/', ancora: 'Serviços de estores em Oeiras', texto: 'De Algés a Paço de Arcos, Carnaxide e Linda-a-Velha.' },
+    ],
+    outras: { antes: 'Está noutro concelho? Veja', href: '/zonas-que-servimos/', ancora: 'todas as zonas onde trabalhamos' },
+    faqH2: 'Perguntas frequentes',
+    faq: [
+      { q: 'Quanto custa motorizar um estore?', a: 'Motorizar um estore que já tem custa desde 280€ por unidade. Pode acrescer o cabo elétrico, desde 40€, se não houver eletricidade perto da janela. A avaliação e o orçamento são gratuitos.' },
+      { q: 'Qualquer estore manual pode ser motorizado?', a: 'Não todos, mas muitos podem. O estore tem de estar em bom estado e ter espaço para o motor dentro do tubo, que em geral precisa de pelo menos 40 mm de diâmetro. Confirmamos na visita.' },
+      { q: 'Compensa motorizar ou instalar um estore novo?', a: 'Motorizar, desde 280€, faz sentido se o estore está bom e o quer manter. Um estore elétrico novo custa desde 250€ e é a melhor opção se o atual estiver gasto ou não tiver espaço para o motor.' },
+      { q: 'É preciso partir paredes?', a: 'Se houver eletricidade junto à janela, em geral não. Se não houver, podemos passar o cabo numa calha à vista ou usar um motor com bateria. Só é preciso abrir a parede se quiser o cabo escondido.' },
+      { q: 'O que acontece à fita do estore?', a: 'Deixa de ser precisa. Retiramos a fita e passa a usar o comando, o interruptor ou o telemóvel.' },
+      { q: 'E se faltar a luz?', a: 'Um motor ligado à corrente só volta a funcionar quando a luz voltar. Se isso o preocupa, pergunte-nos pelos motores com bateria.' },
+      { q: 'Que garantia tem a motorização?', a: 'O motor e a instalação têm garantia de 3 anos.' },
+    ],
+    ctaH2: 'Saiba se o seu estore pode ser motorizado',
+    cta: 'Envie uma foto do estore e da caixa pelo WhatsApp, ou ligue. Se preferir, preencha o formulário e respondemos no mesmo dia.',
+    ligarAgora: 'Ligar agora',
+    horario: 'Segunda a sábado, das 8h às 20h.',
+  },
+  en: {
+    title: 'Blind Motorisation in Lisbon | Keep Your Blinds',
+    description: 'Turn your manual blinds and shutters electric from €280, without replacing them. Motorisation in Lisbon, Cascais and Oeiras with a 3-year warranty.',
+    keywords: 'blind motorisation Lisbon, motorise blinds, make manual blinds electric, shutter motor Lisbon',
+    serviceDescription: 'Motorisation of existing manual blinds and shutters in Lisbon and Greater Lisbon, from €280, with a free assessment and a 3-year warranty.',
+    whatsapp: 'Hello! I would like to motorise my manual blinds. Here is a photo of the blind and its box, the number of blinds and my location:',
+    homeHref: '/en/',
+    home: 'Home',
+    h1: 'Blind Motorisation in Lisbon',
+    sub: 'Stop pulling the strap. We fit a motor to the blind you already have, so you can open and close it with a remote, a switch or your phone.',
+    ligar: 'Call +351 923 348 323',
+    foto: 'Send a photo on WhatsApp',
+    provas: ['Motorisation from €280', 'Free assessment', '3-year warranty'],
+    probH2: 'Can your blind be motorised?',
+    probIntro: 'Many manual blinds can take a motor. These are the points we check during the visit, before giving you a price.',
+    problemas: [
+      { titulo: 'Space in the box', texto: 'The motor sits inside the tube the blind rolls onto. We check that the box and the tube have room for it.' },
+      { titulo: 'Tube diameter', texto: 'The most common motors need a tube of at least 40 mm. If yours is thinner, we see whether it can be changed.' },
+      { titulo: 'Condition of the blind', texto: 'The slats and guide rails must be in good condition. A motor will not fix a damaged blind.' },
+      { titulo: 'Size and weight', texto: 'A balcony shutter needs more power than a bedroom one. We choose the motor to match the weight.' },
+      { titulo: 'Electricity near the window', texto: 'If it is already there, the job is simpler. If not, we run a cable or use a battery motor.' },
+      { titulo: 'Strap or chain blinds', texto: 'Both types can be motorised. You will no longer need the strap.' },
+      { titulo: 'Your old motor failed', texto: 'If the blind was already electric, what you need is a new motor.', href: '/en/services/blind-motor-replacement/', ancora: 'Replace the blind motor' },
+      { titulo: 'The blind is very worn', texto: 'In that case, a new electric blind is the better choice.', href: '/en/services/electric-blinds/', ancora: 'See new electric blinds' },
+    ],
+    precoH2: 'Motorisation prices',
+    colServico: 'Service',
+    colPreco: 'Price',
+    variaH3: 'What affects the price',
+    varia: ['The size and weight of the blind', 'The type of motor: wired, battery or phone-controlled', 'Whether there is electricity near the window', 'The number of blinds motorised in the same visit'],
+    notaPreco: { antes: 'The assessment and the quote are free. Not sure about the brand of motor? Read our', href: '/en/articles/somfy-vs-nice-qual-motor-escolher/', ancora: 'comparison of Somfy and Nice motors', depois: '.' },
+    comoH2: 'How motorisation works',
+    passos: [
+      { titulo: 'Send a photo', texto: 'A photo of the blind and its box on WhatsApp helps us see whether it can be motorised.' },
+      { titulo: 'Free assessment', texto: 'We come to you, measure up and confirm that your blind is compatible.' },
+      { titulo: 'Quote', texto: 'You get a price for the motor, the remote and the cable, if needed. You decide with no obligation.' },
+      { titulo: 'Fitting the motor', texto: 'We remove the strap or chain, fit the motor and connect it to the power supply.' },
+      { titulo: 'Set-up and warranty', texto: 'We set where the blind stops at the top and bottom and test it with you. You get a 3-year warranty.' },
+    ],
+    tiposH2: 'Blinds and shutters we motorise',
+    tipos: 'We motorise roller blinds and exterior roller shutters, with Somfy, Nice and other motors. Choose between a remote, a wall switch, or phone and voice control.',
+    novo: { antes: 'Does the blind need fixing before it gets a motor? We also handle', href1: '/en/services/blind-repair/', ancora1: 'blind repair', ou: 'and', href2: '/en/services/smart-home/', ancora2: 'smart home connections' },
+    zonasH2: 'Where we motorise blinds',
+    zonas: [
+      { nome: 'Lisbon', href: '/en/coverage-areas/lisboa/', ancora: 'Blind services in Lisbon', texto: 'From the historic centre to Parque das Nações, in flats, shops and offices.' },
+      { nome: 'Cascais', href: '/en/coverage-areas/cascais/', ancora: 'Blind services in Cascais', texto: 'From the town centre to Estoril, Parede, Carcavelos and São Domingos de Rana.' },
+      { nome: 'Oeiras', href: '/en/coverage-areas/oeiras/', ancora: 'Blind services in Oeiras', texto: 'From Algés to Paço de Arcos, Carnaxide and Linda-a-Velha.' },
+    ],
+    outras: { antes: 'Somewhere else in Greater Lisbon? See', href: '/en/coverage-areas/', ancora: 'all the areas we cover' },
+    faqH2: 'Frequently asked questions',
+    faq: [
+      { q: 'How much does it cost to motorise a blind?', a: 'Motorising a blind you already have starts from €280 per unit. A new cable, from €40, may be needed if there is no electricity near the window. The assessment and the quote are free.' },
+      { q: 'Can any manual blind be motorised?', a: 'Not all, but many can. The blind must be in good condition and have room for the motor inside the tube, which usually needs to be at least 40 mm in diameter. We confirm this during the visit.' },
+      { q: 'Should I motorise my blind or install a new one?', a: 'Motorising, from €280, makes sense if the blind is in good condition and you want to keep it. A new electric blind starts from €250 and is the better option if yours is worn or has no room for a motor.' },
+      { q: 'Will you need to open up the walls?', a: 'If there is electricity near the window, usually not. If there is not, we can run the cable in visible trunking or use a battery motor. We only need to open the wall if you want the cable hidden.' },
+      { q: 'What happens to the strap?', a: 'You no longer need it. We remove the strap and you use the remote, the switch or your phone instead.' },
+      { q: 'What if there is a power cut?', a: 'A mains-powered motor only works again once the power is back. If that worries you, ask us about battery motors.' },
+      { q: 'What warranty does the motorisation have?', a: 'The motor and the installation have a 3-year warranty.' },
+    ],
+    ctaH2: 'Find out if your blind can be motorised',
+    cta: 'Send a photo of the blind and its box on WhatsApp, or call us. If you prefer, fill in the form and we will reply the same day.',
+    ligarAgora: 'Call now',
+    horario: 'Monday to Saturday, 8am to 8pm.',
+  },
+};
+---
+
+<ServiceLanding lang={lang} content={content[lang]} precos={precos[lang]} priceFrom={280} current="electric" />

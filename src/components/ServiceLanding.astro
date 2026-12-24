@@ -1,0 +1,195 @@
+---
+// Estrutura comum das páginas de serviço (reparação, estores elétricos, motorização).
+// Cada página fornece os seus textos; o desenho muda-se só aqui.
+import Layout from '../layouts/Layout.astro';
+import ContactForm from './ContactForm.astro';
+import RelatedServices from './RelatedServices.astro';
+
+interface Cartao { titulo: string; texto: string; href?: string; ancora?: string }
+interface Frase { antes: string; href: string; ancora: string }
+
+export interface ServiceContent {
+  title: string; description: string; keywords: string; serviceDescription: string;
+  whatsapp: string; homeHref: string; home: string;
+  h1: string; sub: string; ligar: string; foto: string; provas: string[];
+  probH2: string; probIntro: string; problemas: Cartao[];
+  precoH2: string; colServico: string; colPreco: string; variaH3: string; varia: string[];
+  notaPreco: Frase & { depois: string };
+  comoH2: string; passos: Cartao[];
+  tiposH2: string; tipos: string;
+  novo: { antes: string; href1: string; ancora1: string; ou: string; href2: string; ancora2: string };
+  zonasH2: string; zonas: { nome: string; href: string; ancora: string; texto: string }[]; outras: Frase;
+  faqH2: string; faq: { q: string; a: string }[];
+  ctaH2: string; cta: string; ligarAgora: string; horario: string;
+}
+
+export interface Props {
+  lang: 'pt' | 'en';
+  content: ServiceContent;
+  precos: { label: string; value: string }[];
+  priceFrom: number;
+  current: 'repair' | 'electric';
+}
+
+const { lang, content: c, precos, priceFrom, current } = Astro.props;
+const whatsappUrl = `https://api.whatsapp.com/send?phone=351923348323&text=${encodeURIComponent(c.whatsapp)}`;
+const link = 'text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline';
+---
+
+<Layout
+  title={c.title}
+  description={c.description}
+  keywords={c.keywords}
+  schemaType="Service"
+  serviceName={c.h1}
+  serviceDescription={c.serviceDescription}
+  servicePriceFrom={priceFrom}
+  faqs={c.faq.map(f => ({ question: f.q, answer: f.a }))}
+  lang={lang}
+>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-[#1A1A1A] to-[#8B1A1A] text-white py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex items-center gap-2 text-sm text-white/80">
+          <li><a href={c.homeHref} class="hover:text-white transition-colors">{c.home}</a></li>
+          <li aria-hidden="true"><span>/</span></li>
+          <li><span class="text-white">{c.h1}</span></li>
+        </ol>
+      </nav>
+      <div class="max-w-3xl">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight mb-4">{c.h1}</h1>
+        <p class="text-lg sm:text-xl text-white/90 leading-relaxed mb-6">{c.sub}</p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2 mb-8 text-sm font-semibold">
+          {c.provas.map(p => (
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              {p}
+            </li>
+          ))}
+        </ul>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="tel:+351923348323" class="inline-flex items-center justify-center bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">{c.ligar}</a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center border-2 border-white text-white font-bold px-6 py-3.5 rounded-lg hover:bg-white/10 transition-colors">{c.foto}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problemas -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-3">{c.probH2}</h2>
+      <p class="text-gray-600 leading-relaxed mb-8 max-w-3xl">{c.probIntro}</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {c.problemas.map(p => (
+          <div class="p-5 bg-[#F5F5F5] rounded-xl">
+            <h3 class="font-bold text-[#1A1A1A] mb-2">{p.titulo}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{p.texto}</p>
+            {p.href && <a href={p.href} class={`${link} text-sm inline-block mt-3`}>{p.ancora}</a>}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Preços -->
+  <section class="py-14 lg:py-20 bg-[#F5F5F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <div>
+        <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.precoH2}</h2>
+        <table class="w-full bg-white rounded-xl shadow-sm overflow-hidden text-sm">
+          <thead class="bg-[#1A1A1A] text-white text-left">
+            <tr><th scope="col" class="px-5 py-3 font-semibold">{c.colServico}</th><th scope="col" class="px-5 py-3 font-semibold text-right">{c.colPreco}</th></tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            {precos.map(p => (
+              <tr><th scope="row" class="px-5 py-4 text-left font-normal text-gray-700">{p.label}</th><td class="px-5 py-4 text-right font-bold text-[#8B1A1A] whitespace-nowrap">{p.value}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="lg:pt-14">
+        <h3 class="font-bold text-lg text-[#1A1A1A] mb-3">{c.variaH3}</h3>
+        <ul class="list-disc pl-5 space-y-2 text-gray-600 leading-relaxed mb-5">
+          {c.varia.map(v => <li>{v}</li>)}
+        </ul>
+        <p class="text-gray-600 leading-relaxed">{c.notaPreco.antes} <a href={c.notaPreco.href} class={link}>{c.notaPreco.ancora}</a>{c.notaPreco.depois}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-8">{c.comoH2}</h2>
+      <ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        {c.passos.map((p, i) => (
+          <li>
+            <div class="w-10 h-10 bg-[#8B1A1A] text-white rounded-full flex items-center justify-center font-black text-sm mb-3" aria-hidden="true">{i + 1}</div>
+            <h3 class="font-bold text-[#1A1A1A] mb-1">{p.titulo}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{p.texto}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Marcas, tipos e zonas -->
+  <section class="py-14 lg:py-20 bg-[#F5F5F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-3">{c.tiposH2}</h2>
+      <p class="text-gray-600 leading-relaxed mb-3 max-w-3xl">{c.tipos}</p>
+      <p class="text-gray-600 leading-relaxed mb-12 max-w-3xl">{c.novo.antes} <a href={c.novo.href1} class={link}>{c.novo.ancora1}</a> {c.novo.ou} <a href={c.novo.href2} class={link}>{c.novo.ancora2}</a>.</p>
+
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.zonasH2}</h2>
+      <div class="grid md:grid-cols-3 gap-4 mb-5">
+        {c.zonas.map(z => (
+          <div class="p-5 bg-white rounded-xl shadow-sm">
+            <h3 class="font-bold text-[#1A1A1A] mb-1">{z.nome}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-3">{z.texto}</p>
+            <a href={z.href} class={`${link} text-sm`}>{z.ancora}</a>
+          </div>
+        ))}
+      </div>
+      <p class="text-gray-600">{c.outras.antes} <a href={c.outras.href} class={link}>{c.outras.ancora}</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.faqH2}</h2>
+      <div class="space-y-3">
+        {c.faq.map(item => (
+          <details class="group bg-[#F5F5F5] rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between gap-3 px-5 py-4 cursor-pointer font-semibold text-[#1A1A1A] leading-snug list-none select-none">
+              <span>{item.q}</span>
+              <svg class="w-5 h-5 text-[#8B1A1A] flex-shrink-0 transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <p class="px-5 pb-5 text-gray-600 leading-relaxed">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="py-14 lg:py-20 bg-[#1A1A1A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <div class="text-white">
+        <h2 class="text-2xl lg:text-3xl font-black mb-4">{c.ctaH2}</h2>
+        <p class="text-white/80 leading-relaxed mb-6">{c.cta}</p>
+        <div class="flex flex-col sm:flex-row gap-3 mb-6">
+          <a href="tel:+351923348323" class="inline-flex items-center justify-center bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">{c.ligarAgora}</a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center border-2 border-white text-white font-bold px-6 py-3.5 rounded-lg hover:bg-white/10 transition-colors">{c.foto}</a>
+        </div>
+        <p class="text-white/80 text-sm">{c.horario}</p>
+      </div>
+      <ContactForm showTitle={true} lang={lang} />
+    </div>
+  </section>
+
+  <RelatedServices current={current} lang={lang} />
+</Layout>

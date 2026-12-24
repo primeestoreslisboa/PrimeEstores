@@ -36,7 +36,7 @@ interface C {
   h1: string; subtitle: string; callNow: string; ctaQuote: string;
   urgentBold: string; urgentText: string;
   introH2: string; introP1: string; introP2: string;
-  motoriza: { h2: string; p: string };
+  motoriza: { h2: string; p: string; href?: string; ancora?: string };
   signsH2: string; signs: string[];
   processH2: string; process: { step: string; title: string; desc: string }[];
   localH2: string; localP: string; chipPrefix: string; zonesLink: string;
@@ -51,8 +51,8 @@ const content: Record<Lang, C> = {
   pt: {
     metaTitle: 'Troca de Motor de Estore em Lisboa | Prime Estores',
     metaDesc: 'Motor do estore queimado ou sem resposta? Fazemos a troca e substituição do motor de estores elétricos em Lisboa e Grande Lisboa, ao domicílio e no mesmo dia. Orçamento grátis.',
-    keywords: 'troca de motor de estore, substituir motor estore, motor estore avariado, motor estore queimado, reparar motor estore Lisboa, mudar motor persiana, instalação de motor estore, motorizar estore manual, motorização de estore, transformar estore manual em elétrico',
-    motoriza: { h2: 'Instalação de motor: transforme o seu estore manual em elétrico', p: 'Também instalamos motor em estores manuais já existentes — não precisa de trocar o estore. Motorizamos o seu estore de fita ou corrente e passa a controlá-lo por telecomando ou interruptor, com programação dos fins de curso. Peça um orçamento gratuito para motorização em toda a Grande Lisboa.' },
+    keywords: 'troca de motor de estore, substituir motor estore, motor estore avariado, motor estore queimado, reparar motor estore Lisboa, mudar motor persiana',
+    motoriza: { h2: 'O seu estore ainda é manual?', p: 'Se o que quer é pôr um motor num estore de fita ou corrente, não precisa de trocar o estore.', href: '/servicos/motorizacao-estores/', ancora: 'Ver motorização de estores' },
     badge: 'Reparação de Estores', bcHome: 'Início', bcRepair: 'Reparação', bcLeaf: 'Troca de Motor',
     h1: 'Troca de Motor de Estore em Lisboa e Grande Lisboa',
     subtitle: 'O motor do seu estore elétrico queimou, faz barulho ou deixou de responder? Substituímos o motor ao domicílio, com rapidez, em toda a Grande Lisboa.',
@@ -88,8 +88,8 @@ const content: Record<Lang, C> = {
   en: {
     metaTitle: 'Blind Motor Replacement in Lisbon | Prime Estores',
     metaDesc: 'Burnt-out or unresponsive blind motor? We replace the motor of electric blinds in Lisbon and Greater Lisbon, at your home and same day. Free quote.',
-    keywords: 'blind motor replacement, replace blind motor, faulty blind motor, burnt blind motor, electric blind motor repair Lisbon, blind motor installation, motorize manual blind, blind motorization, turn manual blind electric',
-    motoriza: { h2: 'Motor installation: turn your manual blind electric', p: 'We also install a motor on existing manual blinds — no need to replace the blind. We motorize your strap or chain blind so you can control it by remote or switch, with travel-limit programming. Request a free quote for motorization across Greater Lisbon.' },
+    keywords: 'blind motor replacement, replace blind motor, faulty blind motor, burnt blind motor, electric blind motor repair Lisbon',
+    motoriza: { h2: 'Is your blind still manual?', p: 'If you want to add a motor to a strap or chain blind, you do not need to replace the blind.', href: '/en/services/blind-motorisation/', ancora: 'See blind motorisation' },
     badge: 'Blind Repair', bcHome: 'Home', bcRepair: 'Repair', bcLeaf: 'Motor Replacement',
     h1: 'Blind Motor Replacement in Lisbon and Greater Lisbon',
     subtitle: 'Has your electric blind motor burnt out, started humming or stopped responding? We replace the motor at your home, fast, across all of Greater Lisbon.',
@@ -420,6 +420,7 @@ const faqSchema = {
           <div class="bg-[#F5F5F5] border-l-4 border-[#8B1A1A] rounded-r-xl p-5 mb-6">
             <h2 class="text-xl font-black text-[#1A1A1A] mb-2">{c.motoriza.h2}</h2>
             <p class="text-gray-600 leading-relaxed">{c.motoriza.p}</p>
+            {c.motoriza.href && <a href={c.motoriza.href} class="inline-block mt-3 text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline">{c.motoriza.ancora}</a>}
           </div>
 
           <h2 class="text-2xl font-black text-[#1A1A1A] mb-4 mt-8">{c.signsH2}</h2>

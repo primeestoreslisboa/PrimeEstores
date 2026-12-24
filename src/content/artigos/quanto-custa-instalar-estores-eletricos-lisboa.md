@@ -70,7 +70,7 @@ Em Lisboa, existe uma grande disparidade de preços no mercado de instalação d
 
 ## Vale a pena motorizar estores existentes?
 
-Sim, desde que o estore existente esteja em bom estado. A motorização de um estore manual existente custa **desde 280€ por unidade**, e mantém o estore que já tem.
+Sim, desde que o estore existente esteja em bom estado. A [motorização de um estore manual](/servicos/motorizacao-estores/) existente custa **desde 280€ por unidade**, e mantém o estore que já tem.
 
 No entanto, nem todos os estores são compatíveis com motorização posterior. Os factores que determinam a viabilidade são:
 - O eixo do estore tem de ter pelo menos 40mm de diâmetro

@@ -77,7 +77,7 @@ Manual blinds also provide shading and insulation, but their effectiveness depen
 
 ## Is it worth motorising existing manual blinds?
 
-If your existing blinds are in good condition, retrofitting a motor is often worthwhile. It costs **from €280 per unit**, you keep your current blind, and the result is identical to a factory-motorised blind.
+If your existing blinds are in good condition, [retrofitting a motor](/en/services/blind-motorisation/) is often worthwhile. It costs **from €280 per unit**, you keep your current blind, and the result is identical to a factory-motorised blind.
 
 The key compatibility requirements are:
 - The winding axle must be at least 40 mm in diameter

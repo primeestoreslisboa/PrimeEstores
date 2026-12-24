@@ -177,6 +177,13 @@ const services = [
       ))}
     </div>
 
+    {(lang === 'pt' || lang === 'en') && (
+      <p class="text-center text-gray-600 mt-8">
+        {lang === 'pt' ? 'Quer manter os estores que já tem? Veja a' : 'Want to keep the blinds you already have? See'}{' '}
+        <a href={lang === 'pt' ? '/servicos/motorizacao-estores/' : '/en/services/blind-motorisation/'} class="text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline">{lang === 'pt' ? 'motorização de estores' : 'blind motorisation'}</a>.
+      </p>
+    )}
+
     <!-- Bottom CTA -->
     <div class="text-center mt-10">
       <a

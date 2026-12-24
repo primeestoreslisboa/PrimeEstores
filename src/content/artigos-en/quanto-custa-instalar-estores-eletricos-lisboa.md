@@ -71,7 +71,7 @@ In Lisbon, there is a significant disparity in prices within the blind installat
 
 ## Is it worth motorising existing blinds?
 
-Yes, provided the existing blind is in good condition. Motorising an existing manual blind costs **from €280 per unit**, and you keep the blind you already have.
+Yes, provided the existing blind is in good condition. [Motorising an existing manual blind](/en/services/blind-motorisation/) costs **from €280 per unit**, and you keep the blind you already have.
 
 However, not all blinds are compatible with retrofitted motorisation. The factors that determine feasibility are:
 - The blind's axle must have a diameter of at least 40 mm

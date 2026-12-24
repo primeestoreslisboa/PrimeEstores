@@ -72,7 +72,7 @@ Em muitos apartamentos com estores de rolo manuais, a motorização posterior é
 - Caixa de estore com dimensão suficiente para o motor (confirmar no local)
 - Mecanismo de enrolamento em bom estado
 
-Se estas condições estiverem satisfeitas, a motorização de um estore existente custa **desde 280€**, e aproveita o estore que já tem.
+Se estas condições estiverem satisfeitas, a [motorização de um estore existente](/servicos/motorizacao-estores/) custa **desde 280€**, e aproveita o estore que já tem.
 
 ## Posso usar o mesmo telecomando para todos os estores?
 

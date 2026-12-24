@@ -286,6 +286,11 @@ const socialLinks = [
           <li>
             <a href={links.electric} class="text-gray-300 hover:text-white transition-colors text-sm">{t('nav.services.electric')}</a>
           </li>
+          {(lang === 'pt' || lang === 'en') && (
+            <li>
+              <a href={lang === 'pt' ? '/servicos/motorizacao-estores/' : '/en/services/blind-motorisation/'} class="text-gray-300 hover:text-white transition-colors text-sm">{lang === 'pt' ? 'Motorização de Estores' : 'Blind Motorisation'}</a>
+            </li>
+          )}
           <li>
             <a href={links.manual} class="text-gray-300 hover:text-white transition-colors text-sm">{t('nav.services.manual')}</a>
           </li>
