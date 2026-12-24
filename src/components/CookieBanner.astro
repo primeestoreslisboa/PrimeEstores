@@ -19,49 +19,49 @@ const privacyLink =
 
 const texts = {
   pt: {
-    message: 'Utilizamos cookies para melhorar a sua experiência e apresentar anúncios relevantes. Ao continuar a navegar, aceita o uso de cookies.',
+    message: 'Utilizamos cookies para melhorar a sua experiência e apresentar anúncios relevantes.',
     privacyPolicy: 'Consulte a nossa Política de Privacidade',
     accept: 'Aceitar',
     reject: 'Rejeitar',
   },
   en: {
-    message: 'We use cookies to improve your experience and show relevant ads. By continuing to browse, you agree to the use of cookies.',
+    message: 'We use cookies to improve your experience and show relevant ads.',
     privacyPolicy: 'Read our Privacy Policy',
     accept: 'Accept',
     reject: 'Reject',
   },
   fr: {
-    message: 'Nous utilisons des cookies pour améliorer votre expérience et afficher des annonces pertinentes. En continuant à naviguer, vous acceptez l\'utilisation des cookies.',
+    message: 'Nous utilisons des cookies pour améliorer votre expérience et afficher des annonces pertinentes.',
     privacyPolicy: 'Consultez notre Politique de confidentialité',
     accept: 'Accepter',
     reject: 'Refuser',
   },
   es: {
-    message: 'Utilizamos cookies para mejorar su experiencia y mostrar anuncios relevantes. Al continuar navegando, acepta el uso de cookies.',
+    message: 'Utilizamos cookies para mejorar su experiencia y mostrar anuncios relevantes.',
     privacyPolicy: 'Consulte nuestra Política de privacidad',
     accept: 'Aceptar',
     reject: 'Rechazar',
   },
   de: {
-    message: 'Wir verwenden Cookies, um Ihre Erfahrung zu verbessern und relevante Werbung anzuzeigen. Wenn Sie weiter surfen, stimmen Sie der Verwendung von Cookies zu.',
+    message: 'Wir verwenden Cookies, um Ihre Erfahrung zu verbessern und relevante Werbung anzuzeigen.',
     privacyPolicy: 'Lesen Sie unsere Datenschutzerklärung',
     accept: 'Akzeptieren',
     reject: 'Ablehnen',
   },
   it: {
-    message: 'Utilizziamo cookie per migliorare la tua esperienza e mostrare annunci pertinenti. Continuando a navigare, accetti l\'utilizzo dei cookie.',
+    message: 'Utilizziamo cookie per migliorare la tua esperienza e mostrare annunci pertinenti.',
     privacyPolicy: 'Consulta la nostra Informativa sulla privacy',
     accept: 'Accetta',
     reject: 'Rifiuta',
   },
   ru: {
-    message: 'Мы используем файлы cookie, чтобы улучшить ваш опыт и показывать релевантную рекламу. Продолжая просмотр, вы соглашаетесь на использование cookie.',
+    message: 'Мы используем файлы cookie, чтобы улучшить ваш опыт и показывать релевантную рекламу.',
     privacyPolicy: 'Ознакомьтесь с нашей Политикой конфиденциальности',
     accept: 'Принять',
     reject: 'Отклонить',
   },
   uk: {
-    message: 'Ми використовуємо файли cookie, щоб покращити ваш досвід і показувати релевантну рекламу. Продовжуючи перегляд, ви погоджуєтеся на використання cookie.',
+    message: 'Ми використовуємо файли cookie, щоб покращити ваш досвід і показувати релевантну рекламу.',
     privacyPolicy: 'Ознайомтеся з нашою Політикою конфіденційності',
     accept: 'Прийняти',
     reject: 'Відхилити',
@@ -116,6 +116,7 @@ const t = texts[lang] ?? texts.pt;
 
   acceptBtn?.addEventListener('click', () => {
     localStorage.setItem(COOKIE_KEY, 'accepted');
+    (window as any).peStartAnalytics?.();
     hideBanner();
   });
 

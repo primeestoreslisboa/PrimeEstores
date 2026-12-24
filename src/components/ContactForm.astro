@@ -315,6 +315,7 @@ const t = useTranslations(lang);
         const result = await response.json();
 
         if (result.success) {
+          (window as any).peTrack?.('pedido_email');
           successMsg?.classList.remove('hidden');
           form.reset();
         } else {

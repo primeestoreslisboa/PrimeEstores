@@ -389,6 +389,7 @@ const dtLocale = localeMap[lang] ?? 'pt-PT';
         if (!res.ok || !data?.ok) throw new Error('booking_error');
 
         showFeedback('ok', m.success);
+        (window as any).peTrack?.('marcacao_online');
         form.reset();
         currentSelected = '';
         if (selectedInput) selectedInput.value = '';

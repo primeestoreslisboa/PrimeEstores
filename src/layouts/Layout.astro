@@ -104,20 +104,52 @@ const selfCanonical = canonicalURL ?? Astro.url.href;
       faqs={faqs}
       lang={lang}
     />
-    <!-- Google tag (gtag.js) — loaded after page is interactive to avoid blocking LCP -->
+    <!-- Google Analytics: só carrega depois de o visitante aceitar os cookies.
+         Fora do site publicado (localhost, previews) nunca envia dados. -->
     <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-N8X7F9QBXQ');
-      window.addEventListener('load', function() {
-        setTimeout(function() {
+      (function() {
+        var GA_ID = 'G-N8X7F9QBXQ';
+        var started = false;
+        window.dataLayer = window.dataLayer || [];
+        window.gtag = function() { window.dataLayer.push(arguments); };
+
+        function hasConsent() {
+          try { return localStorage.getItem('cookie_consent') === 'accepted'; } catch (e) { return false; }
+        }
+
+        window.peStartAnalytics = function() {
+          if (started || !hasConsent()) return;
+          started = true;
+          window.gtag('js', new Date());
+          window.gtag('config', GA_ID);
+          if (location.hostname !== 'primeestores.pt') return;
           var s = document.createElement('script');
-          s.src = 'https://www.googletagmanager.com/gtag/js?id=G-N8X7F9QBXQ';
+          s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
           s.async = true;
           document.head.appendChild(s);
-        }, 3000);
-      });
+        };
+
+        // Regista um contacto. Nunca enviar dados pessoais do cliente aqui.
+        window.peTrack = function(name) {
+          if (!hasConsent()) return;
+          window.peStartAnalytics();
+          window.gtag('event', name, {
+            page_path: location.pathname,
+            idioma: document.documentElement.lang
+          });
+        };
+
+        document.addEventListener('click', function(e) {
+          var a = e.target instanceof Element && e.target.closest('a[href]');
+          if (!a) return;
+          var href = a.getAttribute('href');
+          if (href.indexOf('tel:') === 0) window.peTrack('clique_telefone');
+          else if (/^https:\/\/(api\.whatsapp\.com|wa\.me)\//.test(href)) window.peTrack('clique_whatsapp');
+        });
+
+        // Espera 3 s após o load para não atrasar o LCP
+        window.addEventListener('load', function() { setTimeout(window.peStartAnalytics, 3000); });
+      })();
     </script>
     <style is:inline>
       /* Critical CSS */
