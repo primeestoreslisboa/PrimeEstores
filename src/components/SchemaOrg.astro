@@ -55,18 +55,13 @@ const localBusinessSchema = {
   url: baseUrl,
   telephone: '+351923348323',
   email: 'info@primeestores.pt',
-  logo: `${baseUrl}/favicon.ico`,
+  logo: `${baseUrl}/favicon.svg`,
   image: `${baseUrl}/og-image.jpg`,
   address: {
     '@type': 'PostalAddress',
     addressLocality: 'Lisboa',
     addressRegion: 'Lisboa',
     addressCountry: 'PT',
-  },
-  geo: {
-    '@type': 'GeoCoordinates',
-    latitude: 38.7223,
-    longitude: -9.1393,
   },
   areaServed: [
     { '@type': 'City', name: 'Lisboa' },
@@ -94,9 +89,9 @@ const localBusinessSchema = {
   ],
   sameAs: [
     'https://maps.app.goo.gl/S1VBk8sWEF97HV2a6',
-    'https://www.instagram.com/primeestores',
-    'https://www.facebook.com/primeestores',
-    'https://www.linkedin.com/company/primeestores',
+    'https://www.instagram.com/primeestores_',
+    'https://www.facebook.com/people/Prime-Estores/61589036301666',
+    'https://www.linkedin.com/company/prime-estores',
   ],
 };
 
@@ -107,6 +102,7 @@ const serviceSchema = serviceName ? {
   description: serviceDescription,
   provider: {
     '@type': 'LocalBusiness',
+    '@id': `${baseUrl}/#business`,
     name: 'Prime Estores',
     telephone: '+351923348323',
     url: 'https://primeestores.pt',

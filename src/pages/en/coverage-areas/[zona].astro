@@ -1,6 +1,8 @@
 ---
 import Layout from '../../../layouts/Layout.astro';
 import { zonas } from '../../../data/zonaData';
+import { zonaPrioritaria, slugsPrioritarios } from '../../../data/zonasPrioritarias';
+import ZonaPrioritaria from '../../../components/ZonaPrioritaria.astro';
 import { zonaEn } from '../../../data/zonasEn';
 import { servicosMatrizEn } from '../../../data/servicosMatrizEn';
 
@@ -12,10 +14,15 @@ export function getStaticPaths() {
 interface ZonaProp { nome: string; slug: string; bairros: string[]; geo: { lat: number; lng: number }; }
 const { zona } = Astro.props as { zona: ZonaProp };
 const en = zonaEn[zona.slug];
+const nome = zona.slug === 'lisboa' ? 'Lisbon' : zona.nome;
 
 // More distant municipalities where a travel fee applies
 const feeZones = ['setubal', 'loures', 'vila-franca-de-xira', 'mafra', 'sesimbra', 'palmela'];
 const hasFee = feeZones.includes(zona.slug);
+
+// Lisboa, Cascais e Oeiras têm conteúdo próprio; os outros concelhos usam o texto base.
+const local = zonaPrioritaria(zona.slug, 'en');
+const outras = zonas.filter(z => slugsPrioritarios.includes(z.slug) && z.slug !== zona.slug);
 
 const baseUrl = 'https://primeestores.pt';
 const pageUrl = `${baseUrl}/en/coverage-areas/${zona.slug}/`;
@@ -27,50 +34,24 @@ const icons: Record<string, string> = {
   'electrical-work': `<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>`,
 };
 
-const schemaLocalBusiness = {
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  '@id': `${baseUrl}/#business`,
-  name: 'Prime Estores',
-  url: baseUrl,
-  telephone: '+351923348323',
-  email: 'info@primeestores.pt',
-  image: `${baseUrl}/og-image.jpg`,
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Lisbon',
-    addressRegion: 'Lisbon',
-    addressCountry: 'PT',
-  },
-  areaServed: { '@type': 'City', name: zona.nome },
-  geo: { '@type': 'GeoCoordinates', latitude: zona.geo.lat, longitude: zona.geo.lng },
-  priceRange: '€€',
-  openingHoursSpecification: [{
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-    opens: '08:00',
-    closes: '20:00',
-  }],
-};
-
 const schemaBreadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
     { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/en/` },
     { '@type': 'ListItem', position: 2, name: 'Coverage Areas', item: `${baseUrl}/en/coverage-areas/` },
-    { '@type': 'ListItem', position: 3, name: zona.nome, item: pageUrl },
+    { '@type': 'ListItem', position: 3, name: nome, item: pageUrl },
   ],
 };
 ---
 
-<script type="application/ld+json" set:html={JSON.stringify(schemaLocalBusiness)} />
 <script type="application/ld+json" set:html={JSON.stringify(schemaBreadcrumb)} />
 
 <Layout
   lang="en"
-  title={`Blinds in ${zona.nome} — Installation & Repair | Prime Estores`}
-  description={en.description}
+  title={`Blinds in ${nome} — Installation & Repair | Prime Estores`}
+  description={local?.description ?? en.description}
+  faqs={local?.faq}
   keywords={en.keywords}
   canonicalURL={pageUrl}
 >
@@ -84,15 +65,15 @@ const schemaBreadcrumb = {
           <li aria-hidden="true"><span>/</span></li>
           <li><a href="/en/coverage-areas/" class="hover:text-white transition-colors">Coverage Areas</a></li>
           <li aria-hidden="true"><span>/</span></li>
-          <li><span class="text-white">{zona.nome}</span></li>
+          <li><span class="text-white">{nome}</span></li>
         </ol>
       </nav>
       <div class="max-w-3xl">
         <span class="inline-block bg-white/10 border border-white/20 text-white text-xs font-semibold uppercase tracking-widest px-3 py-1 rounded-full mb-4">Service Area</span>
         <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight mb-4">
-          Blinds in {zona.nome}<br class="hidden sm:block" /> — Installation & Repair
+          Blinds in {nome}<br class="hidden sm:block" /> — Installation & Repair
         </h1>
-        <p class="text-xl text-white/80 leading-relaxed mb-8">{en.intro}</p>
+        <p class="text-xl text-white/80 leading-relaxed mb-8">{local?.intro ?? en.intro}</p>
         <div class="flex flex-col sm:flex-row gap-3">
           <a href="/en/quote/" class="inline-flex items-center justify-center gap-2 bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">
             Get a Free Quote
@@ -111,13 +92,15 @@ const schemaBreadcrumb = {
       <div class="grid lg:grid-cols-3 gap-12">
 
         <div class="lg:col-span-2 space-y-8">
+          {local ? <ZonaPrioritaria lang="en" nome={nome} conteudo={local} /> : (
           <div>
-            <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-4">Blind services in {zona.nome}</h2>
+            <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-4">Blind services in {nome}</h2>
             <p class="text-gray-600 leading-relaxed">{en.detail}</p>
           </div>
+          )}
 
           <div>
-            <h2 class="text-xl font-black text-[#1A1A1A] mb-4">Areas and localities covered in {zona.nome}</h2>
+            <h2 class="text-xl font-black text-[#1A1A1A] mb-4">Areas and localities covered in {nome}</h2>
             <div class="flex flex-wrap gap-2">
               {zona.bairros.map(b => (
                 <span class="bg-[#F5F5F5] text-gray-700 text-sm font-medium px-3 py-1.5 rounded-full border border-gray-200">{b}</span>
@@ -126,13 +109,13 @@ const schemaBreadcrumb = {
           </div>
 
           <div>
-            <h2 class="text-xl font-black text-[#1A1A1A] mb-4">Why choose Prime Estores in {zona.nome}?</h2>
+            <h2 class="text-xl font-black text-[#1A1A1A] mb-4">Why choose Prime Estores in {nome}?</h2>
             <div class="grid sm:grid-cols-2 gap-4">
               {[
-                { title: 'Fast response', desc: `Technicians available in ${zona.nome} Mon–Sat, 8am–8pm.` },
+                { title: 'Fast response', desc: `Technicians available in ${nome} Mon–Sat, 8am–8pm.` },
                 { title: 'Free quote', desc: hasFee ? 'The quote is free with no obligation. In this municipality a travel fee may apply.' : 'We travel to assess the work at no cost.' },
-                { title: 'Certified technicians', desc: 'Experienced installers with certified technical training in electric blind systems and home automation.' },
-                { title: '3-year warranty', desc: 'All installation work has a minimum 3-year warranty.' },
+                { title: 'Price before we start', desc: 'You get the quote first and we only go ahead if you approve it.' },
+                { title: '3-year warranty', desc: 'All our work has a 3-year warranty.' },
               ].map(item => (
                 <div class="flex gap-3 p-4 bg-[#F5F5F5] rounded-xl">
                   <svg class="w-5 h-5 text-[#8B1A1A] flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
@@ -150,13 +133,18 @@ const schemaBreadcrumb = {
 
         <div class="space-y-6">
           <div class="bg-[#8B1A1A] rounded-2xl p-6 text-white">
-            <h3 class="font-black text-lg mb-2">Get a quote in {zona.nome}</h3>
+            <h3 class="font-black text-lg mb-2">Get a quote in {nome}</h3>
             <p class="text-red-100 text-sm mb-5 leading-relaxed">Contact us now for a free, no-obligation quote.</p>
             <a href="/en/quote/" class="block w-full text-center bg-white text-[#8B1A1A] font-bold px-4 py-3 rounded-lg hover:bg-gray-100 transition-colors mb-3">Quote form</a>
             <a href="tel:+351923348323" class="block w-full text-center border-2 border-white text-white font-bold px-4 py-3 rounded-lg hover:bg-white/10 transition-colors text-sm">+351 923 348 323</a>
           </div>
           <div class="bg-white rounded-2xl p-6 border border-gray-100">
             <h3 class="font-bold text-[#1A1A1A] mb-3 text-sm uppercase tracking-wide">Other areas</h3>
+            <ul class="space-y-2 mb-3 text-sm">
+              {outras.map(z => (
+                <li><a href={`/en/coverage-areas/${z.slug}/`} class="text-gray-700 underline underline-offset-2 hover:text-[#8B1A1A]">Blinds in {(z.slug === 'lisboa' ? 'Lisbon' : z.nome)}</a></li>
+              ))}
+            </ul>
             <a href="/en/coverage-areas/" class="text-[#8B1A1A] text-sm font-semibold hover:underline">See all areas →</a>
           </div>
         </div>
@@ -168,7 +156,7 @@ const schemaBreadcrumb = {
   <!-- Services -->
   <section class="py-16 bg-[#F5F5F5]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-8 text-center">Our services in {zona.nome}</h2>
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-8 text-center">Our services in {nome}</h2>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {servicosMatrizEn.map(s => (
           <a
@@ -181,21 +169,21 @@ const schemaBreadcrumb = {
               </svg>
             </div>
             <div class="font-bold text-[#1A1A1A] mb-2 group-hover:text-[#8B1A1A] transition-colors">{s.nome}</div>
-            <p class="text-gray-500 text-sm leading-relaxed flex-1">{s.description(zona.nome)}</p>
-            <span class="mt-4 text-[#8B1A1A] text-sm font-semibold group-hover:underline">{s.nome} in {zona.nome} →</span>
+            <p class="text-gray-500 text-sm leading-relaxed flex-1">{s.description(nome)}</p>
+            <span class="mt-4 text-[#8B1A1A] text-sm font-semibold group-hover:underline">{s.nome} in {nome} →</span>
           </a>
         ))}
       </div>
-      <p class="text-center text-gray-600 mt-8">Have manual blinds in {zona.nome} and want to use a remote? See <a href="/en/services/blind-motorisation/" class="text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline">blind motorisation</a>.</p>
+      <p class="text-center text-gray-600 mt-8">Have manual blinds in {nome} and want to use a remote? See <a href="/en/services/blind-motorisation/" class="text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline">blind motorisation</a>.</p>
     </div>
   </section>
 
   <!-- CTA -->
   <section class="py-16 bg-[#1A1A1A] text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="text-2xl lg:text-3xl font-black mb-4">Need blinds in {zona.nome}?</h2>
+      <h2 class="text-2xl lg:text-3xl font-black mb-4">Need blinds in {nome}?</h2>
       <p class="text-gray-400 text-lg mb-8 max-w-2xl mx-auto">
-        Contact us today for a free quote. We travel to {zona.nome} and surrounding areas Monday to Saturday from 8am to 8pm.
+        Contact us today for a free quote. We travel to {nome} and surrounding areas Monday to Saturday from 8am to 8pm.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
         <a href="/en/quote/" class="inline-flex items-center justify-center gap-2 bg-[#8B1A1A] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#7a1717] transition-colors">

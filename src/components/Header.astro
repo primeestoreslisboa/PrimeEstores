@@ -12,6 +12,18 @@ const { lang = 'pt', currentPath: propPath } = Astro.props;
 const t = useTranslations(lang);
 const currentPath = propPath || Astro.url.pathname;
 
+// Etiquetas para leitores de ecrã, na língua da página.
+const aria = {
+  pt: { home: 'Prime Estores - Página inicial', nav: 'Navegação principal', call: 'Ligar para a Prime Estores', menu: 'Abrir menu', mobile: 'Navegação móvel' },
+  en: { home: 'Prime Estores - Home', nav: 'Main navigation', call: 'Call Prime Estores', menu: 'Open menu', mobile: 'Mobile navigation' },
+  fr: { home: 'Prime Estores - Accueil', nav: 'Navigation principale', call: 'Appeler Prime Estores', menu: 'Ouvrir le menu', mobile: 'Navigation mobile' },
+  es: { home: 'Prime Estores - Inicio', nav: 'Navegación principal', call: 'Llamar a Prime Estores', menu: 'Abrir menú', mobile: 'Navegación móvil' },
+  de: { home: 'Prime Estores - Startseite', nav: 'Hauptnavigation', call: 'Prime Estores anrufen', menu: 'Menü öffnen', mobile: 'Mobile Navigation' },
+  it: { home: 'Prime Estores - Pagina iniziale', nav: 'Navigazione principale', call: 'Chiama Prime Estores', menu: 'Apri il menu', mobile: 'Navigazione mobile' },
+  ru: { home: 'Prime Estores - Главная', nav: 'Основная навигация', call: 'Позвонить в Prime Estores', menu: 'Открыть меню', mobile: 'Мобильная навигация' },
+  uk: { home: 'Prime Estores - Головна', nav: 'Основна навігація', call: 'Зателефонувати до Prime Estores', menu: 'Відкрити меню', mobile: 'Мобільна навігація' },
+}[lang];
+
 // Build nav links based on lang
 const langPrefix = lang === 'pt' ? '' : `/${lang}`;
 
@@ -152,7 +164,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
     <div class="flex items-center justify-between h-16 lg:h-20">
 
       <!-- Logo -->
-      <a href={lang === 'pt' ? '/' : `/${lang}/`} class="flex flex-col leading-tight group" aria-label="Prime Estores - Página inicial">
+      <a href={lang === 'pt' ? '/' : `/${lang}/`} class="flex flex-col leading-tight group" aria-label={aria.home}>
         <div class="flex items-baseline gap-1 whitespace-nowrap">
           <span class="text-lg sm:text-2xl font-black text-[#8B1A1A] tracking-tight group-hover:text-[#A52020] transition-colors">PRIME</span>
           <span class="text-lg sm:text-2xl font-black text-[#1A1A1A] tracking-tight">ESTORES</span>
@@ -161,7 +173,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
       </a>
 
       <!-- Desktop Navigation -->
-      <nav class="hidden lg:flex items-center gap-1" aria-label="Navegação principal">
+      <nav class="hidden lg:flex items-center gap-1" aria-label={aria.nav}>
         {navLinks.map(link => (
           link.dropdown ? (
             <div class="relative group">
@@ -213,7 +225,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
         <a
           href="tel:+351923348323"
           class="flex items-center gap-2 bg-[#8B1A1A] text-white px-4 py-2 rounded-lg font-semibold text-sm hover:bg-[#A52020] transition-colors"
-          aria-label="Ligar para Prime Estores"
+          aria-label={aria.call}
         >
           <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
@@ -228,7 +240,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
         <a
           href="tel:+351923348323"
           class="flex items-center justify-center w-10 h-10 bg-[#8B1A1A] text-white rounded-lg hover:bg-[#A52020] transition-colors"
-          aria-label="Ligar para Prime Estores"
+          aria-label={aria.call}
         >
           <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
             <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
@@ -237,7 +249,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
         <button
           id="mobile-menu-btn"
           class="flex items-center justify-center w-10 h-10 text-[#1A1A1A] hover:text-[#8B1A1A] transition-colors"
-          aria-label="Abrir menu"
+          aria-label={aria.menu}
           aria-expanded="false"
           aria-controls="mobile-menu"
         >
@@ -255,7 +267,7 @@ navLinks.splice(3, 0, aboutLink[lang]);
 
   <!-- Mobile Menu -->
   <div id="mobile-menu" class="hidden lg:hidden border-t border-gray-100 bg-white">
-    <nav class="max-w-7xl mx-auto px-4 py-3 space-y-1" aria-label="Navegação mobile">
+    <nav class="max-w-7xl mx-auto px-4 py-3 space-y-1" aria-label={aria.mobile}>
       {navLinks.map(link => (
         link.dropdown ? (
           <>

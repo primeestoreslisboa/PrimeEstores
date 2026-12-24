@@ -1,5 +1,4 @@
 ﻿---
-import { ui } from '../i18n/ui';
 
 export interface Props {
   title: string;
@@ -21,11 +20,6 @@ const {
   ogType = 'website',
   noindex = false,
 } = Astro.props;
-
-// Keywords: use prop if provided, otherwise fall back to language-specific default
-const langUi = ui[lang as keyof typeof ui] ?? ui['pt'];
-const defaultKeywords = (langUi as Record<string, string>)['seo.keywords'] ?? (ui['pt'] as Record<string, string>)['seo.keywords'];
-const keywords = Astro.props.keywords ?? defaultKeywords;
 
 const siteName = 'Prime Estores';
 
@@ -56,7 +50,6 @@ const altLocales = Object.entries(langMeta)
 <title>{title}</title>
 <meta name="title" content={title} />
 <meta name="description" content={description} />
-{keywords && <meta name="keywords" content={keywords} />}
 <meta name="author" content={siteName} />
 <meta name="language" content={bcp47} />
 {noindex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow" />}

@@ -1,4 +1,5 @@
 ﻿---
+import { zonaBySlug } from '../data/zonaData';
 import { useTranslations } from '../i18n/utils';
 import type { Lang } from '../i18n/utils';
 
@@ -188,6 +189,12 @@ const rightsText =
   lang === 'uk' ? 'Усі права захищені.' :
   'Todos os direitos reservados.';
 
+// Só PT e EN têm páginas por concelho; nas outras línguas o link vai para a página geral.
+const zonasRodape = ['lisboa', 'sintra', 'cascais', 'oeiras', 'almada', 'setubal', 'amadora', 'loures', 'odivelas', 'mafra'].map(slug => ({
+  nome: zonaBySlug[slug].nome,
+  href: lang === 'pt' ? `/zonas/${slug}/` : lang === 'en' ? `/en/coverage-areas/${slug}/` : links.zones,
+}));
+
 // ── Social links — update these URLs ──────────────────────────────────────
 const socialLinks = [
   {
@@ -312,9 +319,9 @@ const socialLinks = [
           <a href={links.zones} class="hover:text-[#C0392B] transition-colors">{t('footer.zones')}</a>
         </h3>
         <ul class="space-y-2">
-          {['Lisboa', 'Sintra', 'Cascais', 'Oeiras', 'Almada', 'Setúbal', 'Amadora', 'Loures', 'Odivelas', 'Mafra'].map(zona => (
+          {zonasRodape.map(zona => (
             <li>
-              <a href={links.zones} class="text-gray-300 hover:text-white transition-colors text-sm">{zona}</a>
+              <a href={zona.href} class="text-gray-300 hover:text-white transition-colors text-sm">{zona.nome}</a>
             </li>
           ))}
         </ul>

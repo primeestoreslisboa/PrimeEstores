@@ -1,6 +1,8 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { zonas, zonaBySlug } from '../../data/zonaData';
+import { zonaPrioritaria, slugsPrioritarios } from '../../data/zonasPrioritarias';
+import ZonaPrioritaria from '../../components/ZonaPrioritaria.astro';
 import { zonaServicoHref } from '../../data/servicosMatriz';
 
 export function getStaticPaths() {
@@ -13,6 +15,10 @@ const zona = zonaBySlug[slug!];
 // Concelhos mais distantes onde se aplica taxa de deslocação
 const feeZones = ['setubal', 'loures', 'vila-franca-de-xira', 'mafra', 'sesimbra', 'palmela'];
 const hasFee = feeZones.includes(zona.slug);
+
+// Lisboa, Cascais e Oeiras têm conteúdo próprio; os outros concelhos usam o texto base.
+const local = zonaPrioritaria(zona.slug, 'pt');
+const outras = zonas.filter(z => slugsPrioritarios.includes(z.slug) && z.slug !== zona.slug);
 
 const servicos = [
   {
@@ -44,32 +50,6 @@ const servicos = [
 const baseUrl = 'https://primeestores.pt';
 const pageUrl = `${baseUrl}/zonas/${zona.slug}/`;
 
-const schemaLocalBusiness = {
-  '@context': 'https://schema.org',
-  '@type': 'LocalBusiness',
-  '@id': `${baseUrl}/#business`,
-  name: 'Prime Estores',
-  url: baseUrl,
-  telephone: '+351923348323',
-  email: 'info@primeestores.pt',
-  image: `${baseUrl}/og-image.jpg`,
-  address: {
-    '@type': 'PostalAddress',
-    addressLocality: 'Lisboa',
-    addressRegion: 'Lisboa',
-    addressCountry: 'PT',
-  },
-  areaServed: { '@type': 'City', name: zona.nome },
-  geo: { '@type': 'GeoCoordinates', latitude: zona.geo.lat, longitude: zona.geo.lng },
-  priceRange: '€€',
-  openingHoursSpecification: [{
-    '@type': 'OpeningHoursSpecification',
-    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-    opens: '08:00',
-    closes: '20:00',
-  }],
-};
-
 const schemaBreadcrumb = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
@@ -81,12 +61,12 @@ const schemaBreadcrumb = {
 };
 ---
 
-<script type="application/ld+json" set:html={JSON.stringify(schemaLocalBusiness)} />
 <script type="application/ld+json" set:html={JSON.stringify(schemaBreadcrumb)} />
 
 <Layout
   title={zona.title}
-  description={zona.description}
+  description={local?.description ?? zona.description}
+  faqs={local?.faq}
   keywords={zona.keywords}
   canonicalURL={pageUrl}
 >
@@ -109,7 +89,7 @@ const schemaBreadcrumb = {
           Estores em {zona.nome}<br class="hidden sm:block" /> — Instalação e Reparação
         </h1>
         <p class="text-xl text-white/80 leading-relaxed mb-8">
-          {zona.intro}
+          {local?.intro ?? zona.intro}
         </p>
         <div class="flex flex-col sm:flex-row gap-3">
           <a href="/orcamento/" class="inline-flex items-center justify-center gap-2 bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">
@@ -130,12 +110,14 @@ const schemaBreadcrumb = {
 
         <!-- Main -->
         <div class="lg:col-span-2 space-y-8">
+          {local ? <ZonaPrioritaria lang="pt" nome={zona.nome} conteudo={local} /> : (
           <div>
             <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-4">
               Serviços de estores em {zona.nome}
             </h2>
             <p class="text-gray-600 leading-relaxed">{zona.detail}</p>
           </div>
+          )}
 
           <!-- Neighborhoods -->
           <div>
@@ -160,8 +142,8 @@ const schemaBreadcrumb = {
               {[
                 { title: 'Resposta rápida', desc: `Técnicos disponíveis em ${zona.nome} de 2ª a sábado, 8h–20h.` },
                 { title: 'Orçamento gratuito', desc: hasFee ? 'O orçamento é gratuito e sem compromisso. Neste concelho pode aplicar-se uma taxa de deslocação.' : 'Deslocamo-nos para avaliar o trabalho sem qualquer custo.' },
-                { title: 'Técnicos certificados', desc: 'Instaladores experientes com formação técnica certificada em sistemas de estores elétricos e domótica.' },
-                { title: 'Garantia de 3 anos', desc: 'Todos os trabalhos de instalação têm garantia mínima de 3 anos.' },
+                { title: 'Preço antes de começar', desc: 'Recebe o orçamento primeiro e só avançamos se aprovar.' },
+                { title: 'Garantia de 3 anos', desc: 'Todos os trabalhos têm garantia de 3 anos.' },
               ].map(item => (
                 <div class="flex gap-3 p-4 bg-[#F5F5F5] rounded-xl">
                   <svg class="w-5 h-5 text-[#8B1A1A] flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
@@ -198,7 +180,6 @@ const schemaBreadcrumb = {
                 'Resposta no mesmo dia',
                 'Garantia de 3 anos',
                 'Orçamento 100% gratuito',
-                'Técnicos certificados',
                 'Seg – Sáb: 8h00 – 20h00',
               ].map(item => (
                 <div class="flex items-center gap-2">
@@ -213,6 +194,11 @@ const schemaBreadcrumb = {
           <!-- Other zones -->
           <div class="bg-white rounded-2xl p-6 border border-gray-100">
             <h3 class="font-bold text-[#1A1A1A] mb-3 text-sm uppercase tracking-wide">Outras zonas</h3>
+            <ul class="space-y-2 mb-3 text-sm">
+              {outras.map(z => (
+                <li><a href={`/zonas/${z.slug}/`} class="text-gray-700 underline underline-offset-2 hover:text-[#8B1A1A]">Estores em {z.nome}</a></li>
+              ))}
+            </ul>
             <a href="/zonas-que-servimos/" class="text-[#8B1A1A] text-sm font-semibold hover:underline">
               Ver todas as zonas →
             </a>
