@@ -3,6 +3,7 @@ export interface Props {
   type?: 'LocalBusiness' | 'Service' | 'FAQPage' | 'WebPage';
   serviceName?: string;
   serviceDescription?: string;
+  servicePriceFrom?: number;
   faqs?: Array<{ question: string; answer: string }>;
   pageUrl?: string;
   lang?: string;
@@ -12,6 +13,7 @@ const {
   type = 'LocalBusiness',
   serviceName,
   serviceDescription,
+  servicePriceFrom,
   faqs,
   pageUrl = Astro.url.href,
   lang = 'pt',
@@ -120,6 +122,18 @@ const serviceSchema = serviceName ? {
     name: 'Grande Lisboa',
   },
   url: pageUrl,
+  ...(servicePriceFrom ? {
+    offers: {
+      '@type': 'Offer',
+      priceCurrency: 'EUR',
+      priceSpecification: {
+        '@type': 'PriceSpecification',
+        minPrice: servicePriceFrom,
+        priceCurrency: 'EUR',
+      },
+      availability: 'https://schema.org/InStock',
+    },
+  } : {}),
 } : null;
 
 const faqSchema = faqs && faqs.length > 0 ? {

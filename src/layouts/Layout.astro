@@ -21,6 +21,7 @@ export interface Props {
   schemaType?: 'LocalBusiness' | 'Service' | 'FAQPage' | 'WebPage';
   serviceName?: string;
   serviceDescription?: string;
+  servicePriceFrom?: number;
   faqs?: Array<{ question: string; answer: string }>;
   lang?: Lang;
 }
@@ -36,6 +37,7 @@ const {
   schemaType = 'LocalBusiness',
   serviceName,
   serviceDescription,
+  servicePriceFrom,
   faqs,
   lang = 'pt',
 } = Astro.props;
@@ -101,6 +103,7 @@ const selfCanonical = canonicalURL ?? Astro.url.href;
       type={schemaType}
       serviceName={serviceName}
       serviceDescription={serviceDescription}
+      servicePriceFrom={servicePriceFrom}
       faqs={faqs}
       lang={lang}
     />
