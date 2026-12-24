@@ -44,7 +44,7 @@ Não existe uma única marca certa — o que existe são níveis de qualidade:
 | Nível | Características | Vida útil esperada |
 |---|---|---|
 | Entrada de gama | Sem garantia de peças, barulhento | 2 – 5 anos |
-| Gama média | Marca reconhecida, silencioso, garantia 2 anos | 8 – 12 anos |
+| Gama média | Marca reconhecida, silencioso, com garantia de peças | 8 – 12 anos |
 | Gama alta | Silencioso, bidirecional, compatível com domótica avançada | 15 – 20 anos |
 
 **O nosso conselho:** nunca poupe no motor. É a peça que trabalha todos os dias durante décadas. Um motor de qualidade tem garantia de peças assegurada; um motor barato, quando avaria, não tem peças disponíveis.
@@ -97,7 +97,7 @@ Escolha motor com bateria para os vãos de difícil acesso; motor tubular com ca
 Antes de confirmar qualquer orçamento:
 
 1. **Qual a marca e modelo exacto do motor?** — nunca aceite "motor de qualidade" sem especificação
-2. **Qual a garantia do motor e do trabalho?** — mínimo aceitável: 2 anos no motor, 1 ano no trabalho
+2. **Qual a garantia do motor e do trabalho?** — peça pelo menos 3 anos, no motor e na mão de obra
 3. **É bidirecional?** — importante se planeia domótica
 4. **Que protocolo usa?** — e é compatível com o seu sistema (Google Home, Alexa, Apple Home)?
 5. **Inclui telecomando?** — ou é necessário comprar separado?

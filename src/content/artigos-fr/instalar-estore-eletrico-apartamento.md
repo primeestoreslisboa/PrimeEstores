@@ -46,7 +46,7 @@ Le câble passe à l'intérieur des murs, invisible. Nécessite l'ouverture de s
 ### Moteur tubulaire
 Le plus utilisé en appartement. Il se loge dans le tube du store, complètement invisible. Fonctionne en mode silencieux, ce qui est important dans les immeubles aux murs minces.
 
-**Caractéristiques à exiger :** moteur silencieux de gamme moyenne ou supérieure, avec garantie minimale de 2 ans et pièces disponibles
+**Caractéristiques à exiger :** moteur silencieux de gamme moyenne ou supérieure, avec garantie minimale de 3 ans et pièces disponibles
 
 ### Moteur à batterie solaire
 Version du moteur à batterie qui inclut un petit panneau solaire pour la recharge automatique. Idéal pour les fenêtres bien exposées au soleil. Élimine complètement le câblage et la nécessité de recharge manuelle.

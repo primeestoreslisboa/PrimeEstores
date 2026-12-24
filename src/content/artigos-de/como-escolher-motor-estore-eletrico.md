@@ -45,7 +45,7 @@ Es gibt keine einzige richtige Marke — es gibt Qualitätsniveaus:
 | Niveau | Eigenschaften | Erwartete Lebensdauer |
 |---|---|---|
 | Einstieg | Keine Ersatzteilgarantie, laut | 2 – 5 Jahre |
-| Mittelklasse | Bekannte Marke, leise, 2 Jahre Garantie | 8 – 12 Jahre |
+| Mittelklasse | Bekannte Marke, leise, mit Ersatzteilgarantie | 8 – 12 Jahre |
 | Oberklasse | Leise, bidirektional, kompatibel mit erweiterter Domotik | 15 – 20 Jahre |
 
 **Unser Rat:** Sparen Sie nie beim Motor. Er ist das Bauteil, das täglich über Jahrzehnte arbeitet. Ein Qualitätsmotor hat gesicherte Ersatzteilgarantie; ein günstiger Motor hat bei einer Panne keine verfügbaren Ersatzteile.
@@ -98,7 +98,7 @@ Wählen Sie Akkumotoren für schwer zugängliche Fenster; Rohrmotoren mit Kabelk
 Bevor Sie ein Angebot bestätigen:
 
 1. **Welche genaue Marke und welches Modell des Motors?** — akzeptieren Sie nie "Qualitätsmotor" ohne Spezifikation
-2. **Welche Garantie hat der Motor und die Arbeit?** — Mindestakzeptabel: 2 Jahre auf den Motor, 1 Jahr auf die Arbeit
+2. **Welche Garantie hat der Motor und die Arbeit?** — verlangen Sie mindestens 3 Jahre, auf Motor und Arbeit
 3. **Ist er bidirektional?** — wichtig, wenn Sie Smart Home planen
 4. **Welches Protokoll verwendet er?** — und ist es kompatibel mit Ihrem System (Google Home, Alexa, Apple Home)?
 5. **Ist eine Fernbedienung enthalten?** — oder muss sie separat gekauft werden?

@@ -45,7 +45,7 @@ Il n'existe pas une seule marque correcte — il existe des niveaux de qualité 
 | Niveau | Caractéristiques | Durée de vie estimée |
 |---|---|---|
 | Entrée de gamme | Sans garantie de pièces, bruyant | 2 – 5 ans |
-| Gamme moyenne | Marque reconnue, silencieux, garantie 2 ans | 8 – 12 ans |
+| Gamme moyenne | Marque reconnue, silencieux, avec garantie de pièces | 8 – 12 ans |
 | Haut de gamme | Silencieux, bidirectionnel, compatible domotique avancée | 15 – 20 ans |
 
 **Notre conseil :** ne jamais économiser sur le moteur. C'est la pièce qui travaille tous les jours pendant des décennies. Un moteur de qualité a une garantie de pièces assurée ; un moteur bon marché, lorsqu'il tombe en panne, n'a pas de pièces disponibles.
@@ -98,7 +98,7 @@ Choisissez un moteur à batterie pour les baies difficiles d'accès ; moteur tub
 Avant de confirmer tout devis :
 
 1. **Quelle est la marque et le modèle exact du moteur ?** — n'acceptez jamais "moteur de qualité" sans spécification
-2. **Quelle est la garantie du moteur et des travaux ?** — minimum acceptable : 2 ans sur le moteur, 1 an sur les travaux
+2. **Quelle est la garantie du moteur et des travaux ?** — demandez au moins 3 ans, sur le moteur et la main-d’œuvre
 3. **Est-il bidirectionnel ?** — important si vous prévoyez la domotique
 4. **Quel protocole utilise-t-il ?** — et est-il compatible avec votre système (Google Home, Alexa, Apple Home) ?
 5. **Inclut-il une télécommande ?** — ou faut-il en acheter une séparément ?

@@ -38,7 +38,7 @@ A technical fabric that filters sunlight without blocking the view to the outsid
 
 ### Tubular motors
 - **Entry-level:** brands without a spare-parts guarantee, noisy, uncertain service life
-- **Mid-range:** good value for money, quiet, 2-year warranty
+- **Mid-range:** good value for money, quiet, with a spare-parts guarantee
 - **High-end:** very quiet, bidirectional, compatible with advanced smart home systems
 
 ### Radio protocol

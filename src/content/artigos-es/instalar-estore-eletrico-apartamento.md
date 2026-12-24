@@ -46,7 +46,7 @@ Elimina completamente la necesidad de cableado. El motor tiene una batería reca
 ### Motor tubular
 El más usado en apartamentos. Se aloja dentro del tubo de la persiana, completamente invisible. Funciona en modo silencioso, importante en edificios con paredes delgadas.
 
-**Características a exigir:** motor silencioso de gama media o superior, con garantía mínima de 2 años y piezas disponibles
+**Características a exigir:** motor silencioso de gama media o superior, con garantía mínima de 3 años y piezas disponibles
 
 ### Motor con batería solar
 Versión del motor con batería que incluye un pequeño panel solar para recarga automática. Ideal para ventanas con buena exposición solar. Elimina completamente el cableado y la necesidad de recarga manual.

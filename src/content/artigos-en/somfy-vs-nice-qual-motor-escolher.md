@@ -19,7 +19,7 @@ Tubular motors come in three broad quality tiers:
 | Tier | Characteristics | Typical lifespan |
 |---|---|---|
 | Entry-level | Noisy, limited spare parts, basic warranty | 3–5 years |
-| Mid-range | Quiet, reliable, 2-year warranty | 8–12 years |
+| Mid-range | Quiet, reliable, with warranty | 8–12 years |
 | High-end | Very quiet, bidirectional, advanced smart home | 15–20 years |
 
 ### Worm-gear motors

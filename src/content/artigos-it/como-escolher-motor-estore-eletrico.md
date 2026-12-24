@@ -45,7 +45,7 @@ Non esiste un'unica marca giusta — esistono livelli di qualità:
 | Livello | Caratteristiche | Durata attesa |
 |---|---|---|
 | Fascia bassa | Senza garanzia ricambi, rumoroso | 2 – 5 anni |
-| Fascia media | Marca riconosciuta, silenzioso, garanzia 2 anni | 8 – 12 anni |
+| Fascia media | Marca riconosciuta, silenzioso, con garanzia ricambi | 8 – 12 anni |
 | Fascia alta | Silenzioso, bidirezionale, compatibile con domotica avanzata | 15 – 20 anni |
 
 **Il nostro consiglio:** non risparmiare mai sul motore. È il componente che lavora ogni giorno per decenni. Un motore di qualità ha la garanzia dei ricambi assicurata; un motore economico, quando si guasta, non ha ricambi disponibili.
@@ -98,7 +98,7 @@ Scegliere motore a batteria per i vani di difficile accesso; motore tubolare con
 Prima di confermare qualsiasi preventivo:
 
 1. **Quale marca e modello esatto di motore?** — non accettare mai "motore di qualità" senza specificazione
-2. **Qual è la garanzia del motore e del lavoro?** — minimo accettabile: 2 anni sul motore, 1 anno sul lavoro
+2. **Qual è la garanzia del motore e del lavoro?** — chiedere almeno 3 anni, sul motore e sulla manodopera
 3. **È bidirezionale?** — importante se si prevede la domotica
 4. **Che protocollo usa?** — ed è compatibile con il vostro sistema (Google Home, Alexa, Apple Home)?
 5. **Include il telecomando?** — o è necessario acquistarlo separatamente?

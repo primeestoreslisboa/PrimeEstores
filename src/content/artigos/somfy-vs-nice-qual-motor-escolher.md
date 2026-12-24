@@ -17,7 +17,7 @@ A diferença não está apenas no preço — está na fiabilidade, no silêncio 
 | Nível | Características | Vida útil |
 |---|---|---|
 | Entrada de gama | Barulhento, sem garantia de peças | 2 – 5 anos |
-| Gama média | Silencioso, garantia 2 anos, peças disponíveis | 8 – 12 anos |
+| Gama média | Silencioso, com garantia, peças disponíveis | 8 – 12 anos |
 | Gama alta | Muito silencioso, bidirecional, domótica avançada | 15 – 20 anos |
 
 **Regra de ouro:** nunca poupe no motor. É a peça que trabalha todos os dias durante décadas. Um motor de qualidade custa mais no início, mas raramente avaria; um motor barato avaria ao fim de 2–3 anos e muitas vezes não tem peças disponíveis.

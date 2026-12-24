@@ -125,7 +125,7 @@ Permite el paso de la luz difusa, creando un efecto de tamiz suave. Aporta priva
 Antes de comprometerse con una instalación, hay una serie de preguntas que le ayudarán a evaluar si el instalador y la solución propuesta son los adecuados:
 
 1. **¿Qué marca y modelo de motor instalan?** Un instalador de confianza no tendrá problema en especificarlo.
-2. **¿Cuál es la garantía del motor y qué cubre?** Exija garantía mínima de 5 años para gama media.
+2. **¿Cuál es la garantía del motor y qué cubre?** Pida al menos 3 años, en el motor y en la mano de obra.
 3. **¿El motor es unidireccional o bidireccional?** Relevante si tiene o prevé tener domótica.
 4. **¿Qué protocolo de radio utiliza el motor?** Importante para la compatibilidad futura.
 5. **¿Cómo se gestiona el cableado?** Pregunte si se hacen rozas o se usan canaletas.

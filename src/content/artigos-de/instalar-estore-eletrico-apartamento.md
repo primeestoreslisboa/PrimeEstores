@@ -46,7 +46,7 @@ Eliminiert vollständig die Notwendigkeit einer Verkabelung. Der Motor hat einen
 ### Rohrmotor
 Der am häufigsten in Wohnungen verwendete. Er sitzt im Rollo-Rohr, vollständig unsichtbar. Funktioniert im Leisemodus, was in Gebäuden mit dünnen Wänden wichtig ist.
 
-**Zu fordernde Eigenschaften:** leiser Motor der mittleren oder höheren Klasse, mit mindestens 2 Jahren Garantie und verfügbaren Ersatzteilen
+**Zu fordernde Eigenschaften:** leiser Motor der mittleren oder höheren Klasse, mit mindestens 3 Jahren Garantie und verfügbaren Ersatzteilen
 
 ### Solar-Akkumotor
 Version des Akkumotors mit einem kleinen Solarpanel zur automatischen Aufladung. Ideal für Fenster mit guter Sonneneinstrahlung. Eliminiert vollständig die Verkabelung und die Notwendigkeit manueller Aufladung.

@@ -45,7 +45,7 @@ Elimina completamente a necessidade de cablagem. O motor tem uma bateria recarre
 ### Motor tubular
 O mais usado em apartamentos. Fica dentro do tubo do estore, completamente invisível. Funciona em modo silencioso, importante em edifícios com paredes finas.
 
-**Características a exigir:** motor silencioso de gama média ou superior, com garantia mínima de 2 anos e peças disponíveis
+**Características a exigir:** motor silencioso de gama média ou superior, com garantia mínima de 3 anos e peças disponíveis
 
 ### Motor com bateria solar
 Versão do motor com bateria que inclui um pequeno painel solar para recarga automática. Ideal para janelas com boa exposição solar. Elimina completamente a cablagem e a necessidade de recarga manual.

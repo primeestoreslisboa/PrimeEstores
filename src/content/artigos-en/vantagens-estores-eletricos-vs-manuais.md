@@ -45,7 +45,7 @@ Electric blinds cost significantly more to install. However, the cord and chain 
 
 A quality manual blind mechanism will last many years but is subject to wear in the cord, chain, and clutch components. These are relatively cheap to replace but do require attention.
 
-A quality electric motor, correctly sized and installed, typically carries a 2-year warranty and a service life of 10–20 years. The motor is a sealed unit — there are very few components accessible to wear in normal use.
+A quality electric motor, correctly sized and installed, typically has a service life of 10–20 years. The motor is a sealed unit — there are very few components accessible to wear in normal use.
 
 **Verdict:** electric blinds, properly installed, tend to outlast the wearable components of equivalent manual systems.
 

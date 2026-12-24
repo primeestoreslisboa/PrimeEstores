@@ -39,7 +39,7 @@ Tecido técnico que filtra a luz solar sem bloquear a visão para o exterior. Id
 O tipo mais comum para estores de rolo e venezianas. O motor fica dentro do tubo do estore e é invisível quando instalado.
 
 - **Entrada de gama:** marcas sem garantia de peças, ruidosos, vida útil incerta
-- **Gama média:** boa relação qualidade/preço, silenciosos, garantia 2 anos
+- **Gama média:** boa relação qualidade/preço, silenciosos, com garantia de peças
 - **Gama alta:** muito silenciosos, bidirectionais, compatíveis com domótica avançada
 
 ### Protocolo de rádio: unidirecional vs. bidirecional
@@ -73,7 +73,7 @@ Para quartos de crianças ou pessoas com perturbações do sono, recomendamos se
 Antes de confirmar um orçamento, pergunte sempre:
 
 1. **Qual a marca e modelo exacto do motor?** — não aceite "motor de qualidade" sem especificação
-2. **Qual a garantia do trabalho e do motor?** — mínimo aceitável: 1 ano
+2. **Qual a garantia do trabalho e do motor?** — peça pelo menos 3 anos, no motor e na mão de obra
 3. **É necessária cablagem nova?** — e está incluída no orçamento?
 4. **O motor é compatível com o meu sistema de domótica?**
 5. **Inclui telecomando individual?** — ou é necessário comprar à parte?

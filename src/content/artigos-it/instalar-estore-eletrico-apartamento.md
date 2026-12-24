@@ -46,7 +46,7 @@ Elimina completamente la necessità di cablaggio. Il motore ha una batteria rica
 ### Motore tubolare
 Il più usato in appartamento. Si alloggia all'interno del tubo della tenda, completamente invisibile. Funziona in modalità silenziosa, importante negli edifici con pareti sottili.
 
-**Caratteristiche da richiedere:** motore silenzioso di fascia media o superiore, con garanzia minima di 2 anni e ricambi disponibili
+**Caratteristiche da richiedere:** motore silenzioso di fascia media o superiore, con garanzia minima di 3 anni e ricambi disponibili
 
 ### Motore a batteria solare
 Versione del motore a batteria che include un piccolo pannello solare per la ricarica automatica. Ideale per finestre con buona esposizione solare. Elimina completamente il cablaggio e la necessità di ricarica manuale.
