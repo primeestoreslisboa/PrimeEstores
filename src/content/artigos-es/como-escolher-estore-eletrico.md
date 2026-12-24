@@ -153,7 +153,7 @@ Más allá del tipo de motor y tejido, hay aspectos técnicos de la instalación
 
 Elegir el estore eléctrico adecuado requiere considerar el tipo de espacio, las necesidades de oscurecimiento, la compatibilidad domótica deseada y el presupuesto disponible. No existe una solución universal: la combinación correcta de tipo de estore, motor y tejido depende de cada situación concreta.
 
-Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.
+Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Cómo elegir el estore eléctrico adecuado: guía completa"
 description: "Guía completa para elegir el estore eléctrico ideal: tipos de estore, calidades de motor, tejidos, compatibilidad con domótica y preguntas clave que debe hacer al instalador."
@@ -309,7 +309,7 @@ Más allá del tipo de motor y tejido, hay aspectos técnicos de la instalación
 
 Elegir el estore eléctrico adecuado requiere considerar el tipo de espacio, las necesidades de oscurecimiento, la compatibilidad domótica deseada y el presupuesto disponible. No existe una solución universal: la combinación correcta de tipo de estore, motor y tejido depende de cada situación concreta.
 
-Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.
+Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -461,4 +461,4 @@ Más allá del tipo de motor y tejido, hay aspectos técnicos de la instalación
 
 Elegir el estore eléctrico adecuado requiere considerar el tipo de espacio, las necesidades de oscurecimiento, la compatibilidad domótica deseada y el presupuesto disponible. No existe una solución universal: la combinación correcta de tipo de estore, motor y tejido depende de cada situación concreta.
 
-Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.
+Si tiene dudas sobre cuál es la mejor opción para su vivienda u oficina en Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Le realizamos una visita técnica sin compromiso y le asesoramos sobre la solución más adecuada para cada espacio.

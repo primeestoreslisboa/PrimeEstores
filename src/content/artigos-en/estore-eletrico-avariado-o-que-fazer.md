@@ -92,7 +92,7 @@ Contact a professional if:
 - Avoid running the motor beyond its travel limits repeatedly (this is what limit switches prevent)
 - After a power cut, check and reset the limit switches if the blind behaves unexpectedly
 
-[Request a repair visit in Lisbon →](/en/quote)
+[Request a repair visit in Lisbon →](/en/quote/)
 
 ## Conclusion
 

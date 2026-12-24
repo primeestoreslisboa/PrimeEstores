@@ -91,7 +91,7 @@ Chiama sempre un professionista qualificato se:
 
 In molti casi una diagnosi professionale — che spesso è gratuita o a costo contenuto — è il modo più rapido per capire se conviene riparare o sostituire.
 
-[Richiedi un sopralluogo tecnico gratuito](/it/preventivo)
+[Richiedi un sopralluogo tecnico gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Tenda elettrica guasta: cosa fare prima di chiamare un tecnico"
 description: "Guida diagnostica passo per passo per risolvere i problemi più comuni delle tende elettriche: alimentazione, telecomando, fine-corsa, protezione termica e ostacoli meccanici."
@@ -185,7 +185,7 @@ Chiama sempre un professionista qualificato se:
 
 In molti casi una diagnosi professionale — che spesso è gratuita o a costo contenuto — è il modo più rapido per capire se conviene riparare o sostituire.
 
-[Richiedi un sopralluogo tecnico gratuito](/it/preventivo)
+[Richiedi un sopralluogo tecnico gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -275,4 +275,4 @@ Chiama sempre un professionista qualificato se:
 
 In molti casi una diagnosi professionale — che spesso è gratuita o a costo contenuto — è il modo più rapido per capire se conviene riparare o sostituire.
 
-[Richiedi un sopralluogo tecnico gratuito](/it/preventivo)
+[Richiedi un sopralluogo tecnico gratuito](/it/preventivo/)

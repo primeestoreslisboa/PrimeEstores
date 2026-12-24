@@ -125,7 +125,7 @@ Bevor Sie einen Auftrag vergeben, klären Sie folgende Punkte:
 
 Eine durchdachte Entscheidung zahlt sich langfristig aus. Lassen Sie sich vor Ort beraten und fordern Sie ein unverbindliches Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Wie wählt man die richtige elektrische Jalousie? Ein vollständiger Ratgeber"
 description: "Von Jalousieart und Motortyp über Protokoll und Smart-Home-Kompatibilität bis hin zur Stoffwahl: Alles, was Sie vor dem Kauf elektrischer Jalousien wissen müssen."
@@ -253,7 +253,7 @@ Bevor Sie einen Auftrag vergeben, klären Sie folgende Punkte:
 
 Eine durchdachte Entscheidung zahlt sich langfristig aus. Lassen Sie sich vor Ort beraten und fordern Sie ein unverbindliches Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -377,4 +377,4 @@ Bevor Sie einen Auftrag vergeben, klären Sie folgende Punkte:
 
 Eine durchdachte Entscheidung zahlt sich langfristig aus. Lassen Sie sich vor Ort beraten und fordern Sie ein unverbindliches Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)

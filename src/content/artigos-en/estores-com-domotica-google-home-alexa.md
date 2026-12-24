@@ -110,4 +110,4 @@ HomeKit requires hardware that is certified for HomeKit (look for the "Works wit
 
 Electric blinds integrated with Google Home, Alexa, or Apple HomeKit are one of the most practical and satisfying smart home upgrades. The key is choosing bidirectional motors and a compatible hub from the outset. Once set up correctly, the system is reliable, genuinely useful, and adds real value to daily life.
 
-[Request a quote for smart home-ready blinds →](/en/quote)
+[Request a quote for smart home-ready blinds →](/en/quote/)

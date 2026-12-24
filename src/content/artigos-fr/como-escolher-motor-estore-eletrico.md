@@ -116,4 +116,4 @@ Le choix du bon moteur résulte de la combinaison de vos besoins (silence, domot
 
 Prime Estores propose une évaluation et un devis gratuits et vous conseille la solution la plus adaptée à votre espace, sans aucun engagement.
 
-[Demander une évaluation et un devis gratuits →](/fr/devis)
+[Demander une évaluation et un devis gratuits →](/fr/devis/)

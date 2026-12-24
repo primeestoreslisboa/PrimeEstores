@@ -103,4 +103,4 @@ Con queste semplici pratiche, un buon motore di tenda può facilmente superare i
 
 Volete programmare una revisione tecnica o avete dubbi sullo stato delle vostre tende? Prime Estores effettua visite tecniche in tutta la Grande Lisbona.
 
-[Programmare revisione tecnica →](/it/preventivo)
+[Programmare revisione tecnica →](/it/preventivo/)

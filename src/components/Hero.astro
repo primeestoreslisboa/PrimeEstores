@@ -18,14 +18,14 @@ const t = useTranslations(lang);
 const title = Astro.props.title || t('hero.title');
 const subtitle = Astro.props.subtitle || t('hero.subtitle');
 
-const quoteHref = lang === 'pt' ? '/orcamento' :
-  lang === 'en' ? '/en/quote' :
-  lang === 'fr' ? '/fr/devis' :
-  lang === 'es' ? '/es/presupuesto' :
-  lang === 'de' ? '/de/angebot' :
+const quoteHref = lang === 'pt' ? '/orcamento/' :
+  lang === 'en' ? '/en/quote/' :
+  lang === 'fr' ? '/fr/devis/' :
+  lang === 'es' ? '/es/presupuesto/' :
+  lang === 'de' ? '/de/angebot/' :
   lang === 'ru' ? '/ru/quote/' :
   lang === 'uk' ? '/uk/quote/' :
-  '/it/preventivo';
+  '/it/preventivo/';
 ---
 
 <section

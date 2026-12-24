@@ -102,4 +102,4 @@ Com estas práticas simples, um bom motor de estore pode facilmente superar os 1
 
 Precisa de marcar uma revisão técnica ou tem dúvidas sobre o estado dos seus estores? A Prime Estores realiza visitas técnicas em toda a Grande Lisboa.
 
-[Marcar revisão técnica →](/orcamento)
+[Marcar revisão técnica →](/orcamento/)

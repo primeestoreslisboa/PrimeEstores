@@ -103,4 +103,4 @@ Mit diesen einfachen Maßnahmen kann ein guter Rollomotor leicht 15 Jahre Lebens
 
 Möchten Sie eine technische Inspektion planen oder haben Fragen zum Zustand Ihrer Rollos? Prime Estores führt technische Besuche in ganz Groß-Lissabon durch.
 
-[Technische Inspektion planen →](/de/angebot)
+[Technische Inspektion planen →](/de/angebot/)

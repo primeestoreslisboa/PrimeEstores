@@ -110,4 +110,4 @@ Não. Os estores continuam a funcionar por telecomando. A ligação à internet 
 **Posso adicionar domótica a estores já instalados?**  
 Em alguns casos sim — se o motor existente tiver protocolo de rádio compatível, basta adicionar um hub. Noutros casos é necessário substituir o motor.
 
-[Solicitar orçamento para estores com domótica →](/orcamento)
+[Solicitar orçamento para estores com domótica →](/orcamento/)

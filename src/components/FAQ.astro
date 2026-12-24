@@ -24,13 +24,13 @@ const defaultFaqs: FAQItem[] = [
 
 const { faqs = defaultFaqs } = Astro.props;
 
-const contactHref = lang === 'pt' ? '/contacto' :
-  lang === 'en' ? '/en/contact' :
-  lang === 'fr' ? '/fr/contact' :
-  lang === 'es' ? '/es/contacto' :
+const contactHref = lang === 'pt' ? '/contacto/' :
+  lang === 'en' ? '/en/contact/' :
+  lang === 'fr' ? '/fr/contact/' :
+  lang === 'es' ? '/es/contacto/' :
   lang === 'ru' ? '/ru/contact/' :
   lang === 'uk' ? '/uk/contact/' :
-  '/de/kontakt';
+  '/de/kontakt/';
 ---
 
 <section class="py-16 lg:py-24 bg-[#F5F5F5]" aria-labelledby="faq-heading">

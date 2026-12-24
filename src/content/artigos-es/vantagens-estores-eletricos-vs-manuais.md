@@ -103,4 +103,4 @@ Para casas nuevas o renovaciones completas, **recomendamos siempre persianas el�
 
 Para intervenciones puntuales o presupuestos más limitados, las **persianas manuales de calidad** son una solución completamente válida — siempre que se invierta en una marca e instalación de calidad.
 
-[Hablar con un especialista para su situación →](/es/presupuesto)
+[Hablar con un especialista para su situación →](/es/presupuesto/)

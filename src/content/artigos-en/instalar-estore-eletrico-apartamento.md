@@ -105,7 +105,7 @@ Cable runs typically require small holes in plasterboard or masonry. A good inst
 
 These are estimates. An accurate price requires a site visit.
 
-[Request a free site visit and quote →](/en/quote)
+[Request a free site visit and quote →](/en/quote/)
 
 ## Conclusion
 

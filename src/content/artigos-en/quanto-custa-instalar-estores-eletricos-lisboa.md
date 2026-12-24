@@ -81,7 +81,7 @@ There is no way to give an exact price without visiting the site. There are too 
 
 Prime Estores offers free visits anywhere in Greater Lisbon for assessment and a no-obligation quote. The quote is provided in writing, with a full breakdown of all materials and labour.
 
-[Request a free quote →](/en/quote)
+[Request a free quote →](/en/quote/)
 
 ## Conclusion
 

@@ -88,7 +88,7 @@ Un tecnico può valutare la compatibilità in pochi minuti durante un sopralluog
 
 Le tende elettriche rappresentano un investimento iniziale maggiore, ma offrono vantaggi concreti in termini di comfort, sicurezza ed efficienza che si ripagano nel tempo. Le tende manuali rimangono una soluzione valida in contesti specifici. La scelta migliore dipende da te — e noi siamo qui per aiutarti a trovarla.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Tende elettriche vs tende manuali: quale scegliere?"
 description: "Confronto completo tra tende elettriche e tende manuali: comfort, costi, efficienza energetica, sicurezza e accessibilità. Scopri quando conviene motorizzare e quando le tende manuali sono sufficienti."
@@ -179,7 +179,7 @@ Un tecnico può valutare la compatibilità in pochi minuti durante un sopralluog
 
 Le tende elettriche rappresentano un investimento iniziale maggiore, ma offrono vantaggi concreti in termini di comfort, sicurezza ed efficienza che si ripagano nel tempo. Le tende manuali rimangono una soluzione valida in contesti specifici. La scelta migliore dipende da te — e noi siamo qui per aiutarti a trovarla.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -266,4 +266,4 @@ Un tecnico può valutare la compatibilità in pochi minuti durante un sopralluog
 
 Le tende elettriche rappresentano un investimento iniziale maggiore, ma offrono vantaggi concreti in termini di comfort, sicurezza ed efficienza che si ripagano nel tempo. Le tende manuali rimangono una soluzione valida in contesti specifici. La scelta migliore dipende da te — e noi siamo qui per aiutarti a trovarla.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)

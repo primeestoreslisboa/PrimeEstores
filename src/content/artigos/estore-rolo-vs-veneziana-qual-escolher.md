@@ -106,4 +106,4 @@ Não existe uma resposta universal. A escolha entre estore de rolo e veneziana d
 
 A Prime Estores fornece e instala os dois tipos — manuais e elétricos — com uma vasta gama de tecidos, cores e acabamentos. Contacte-nos para uma visita gratuita onde avaliamos as suas necessidades e recomendamos a solução ideal para cada vão.
 
-[Solicitar visita gratuita →](/orcamento)
+[Solicitar visita gratuita →](/orcamento/)

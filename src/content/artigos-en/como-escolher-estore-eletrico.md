@@ -80,4 +80,4 @@ For advanced smart home integration (Google Home, Apple Home, Alexa), opt for a 
 
 Do not cut corners on the motor. It is the component that will work every day for 10 to 20 years. A quality motor with a guaranteed spare-parts supply is always a better investment than the cheapest option that fails within 2 years.
 
-[Request a free site visit and quote →](/en/quote)
+[Request a free site visit and quote →](/en/quote/)

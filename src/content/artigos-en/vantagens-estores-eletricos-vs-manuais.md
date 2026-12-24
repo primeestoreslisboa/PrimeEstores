@@ -93,4 +93,4 @@ For anything else — hard-to-reach openings, multiple windows, smart home integ
 
 The decision is not really about electric versus manual. It is about what you will actually use, every day.
 
-[Request a free assessment →](/en/quote)
+[Request a free assessment →](/en/quote/)

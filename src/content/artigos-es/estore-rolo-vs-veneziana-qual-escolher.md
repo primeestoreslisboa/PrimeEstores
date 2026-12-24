@@ -107,4 +107,4 @@ No existe una respuesta universal. La elección entre persiana de rodillo y vene
 
 Prime Estores suministra e instala ambos tipos — manuales y eléctricos — con una amplia gama de tejidos, colores y acabados. Contáctenos para una visita gratuita en la que evaluamos sus necesidades y recomendamos la solución ideal para cada vano.
 
-[Solicitar visita gratuita →](/es/presupuesto)
+[Solicitar visita gratuita →](/es/presupuesto/)

@@ -96,4 +96,4 @@ Die Installation elektrischer Rollos in Wohnungen ist vollkommen machbar — die
 
 Der Schlüssel ist eine Vor-Ort-Bewertung vor der Entscheidung für eine Lösung: die Art der Verkabelung, die Möglichkeit der Motorisierung vorhandener Rollos und der am besten geeignete Motortyp variieren von Wohnung zu Wohnung.
 
-[Kostenlose Bewertung für Ihre Wohnung anfordern →](/de/angebot)
+[Kostenlose Bewertung für Ihre Wohnung anfordern →](/de/angebot/)

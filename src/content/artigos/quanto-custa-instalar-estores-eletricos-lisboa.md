@@ -80,7 +80,7 @@ Não existe forma de dar um preço exacto sem ver o local. As variáveis são de
 
 A Prime Estores desloca-se gratuitamente a qualquer local na Grande Lisboa para avaliação e orçamento sem compromisso. O orçamento é entregue por escrito, com discriminação de todos os materiais e mão de obra.
 
-[Pedir orçamento gratuito →](/orcamento)
+[Pedir orçamento gratuito →](/orcamento/)
 
 ## Conclusão
 

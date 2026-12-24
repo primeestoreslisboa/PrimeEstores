@@ -90,4 +90,4 @@ A decisão de reparar ou substituir depende da idade e marca do motor:
 
 A Prime Estores faz diagnósticos presenciais gratuitos em toda a Grande Lisboa. Dizemos-lhe honestamente se vale a pena reparar ou se a substituição é mais vantajosa.
 
-[Pedir diagnóstico gratuito →](/orcamento)
+[Pedir diagnóstico gratuito →](/orcamento/)

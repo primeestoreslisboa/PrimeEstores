@@ -116,4 +116,4 @@ Die Wahl des richtigen Motors ergibt sich aus der Kombination Ihrer Anforderunge
 
 Prime Estores bietet eine kostenlose Bewertung und Beratung zur am besten geeigneten Lösung für Ihren Raum, ohne jede Verpflichtung.
 
-[Kostenloses Angebot anfordern →](/de/angebot)
+[Kostenloses Angebot anfordern →](/de/angebot/)

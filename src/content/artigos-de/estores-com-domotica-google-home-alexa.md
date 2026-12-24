@@ -127,7 +127,7 @@ Nur begrenzt. Es empfiehlt sich, bei einem Protokoll und möglichst einem Herste
 
 Lassen Sie sich von unseren Experten beraten und erhalten Sie ein maßgeschneidertes Angebot für Ihre Wohnung oder Ihr Büro.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Elektrische Jalousien mit Smart Home: Google Home, Alexa & Apple HomeKit"
 description: "Wie Sie elektrische Jalousien in Google Home, Amazon Alexa oder Apple HomeKit einbinden, welche Komponenten nötig sind und was die Komplettlösung kostet."
@@ -257,7 +257,7 @@ Nur begrenzt. Es empfiehlt sich, bei einem Protokoll und möglichst einem Herste
 
 Lassen Sie sich von unseren Experten beraten und erhalten Sie ein maßgeschneidertes Angebot für Ihre Wohnung oder Ihr Büro.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -383,4 +383,4 @@ Nur begrenzt. Es empfiehlt sich, bei einem Protokoll und möglichst einem Herste
 
 Lassen Sie sich von unseren Experten beraten und erhalten Sie ein maßgeschneidertes Angebot für Ihre Wohnung oder Ihr Büro.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)

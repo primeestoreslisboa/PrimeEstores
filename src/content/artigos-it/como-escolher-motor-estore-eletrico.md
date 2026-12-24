@@ -116,4 +116,4 @@ La scelta del motore giusto deriva dalla combinazione tra le proprie esigenze (s
 
 Prime Estores offre una valutazione e un preventivo gratuiti e consiglia la soluzione più adatta al vostro spazio, senza alcun impegno.
 
-[Richiedere valutazione e preventivo gratuiti →](/it/preventivo)
+[Richiedere valutazione e preventivo gratuiti →](/it/preventivo/)

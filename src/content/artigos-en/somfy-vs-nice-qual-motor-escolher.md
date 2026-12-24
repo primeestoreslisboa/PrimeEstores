@@ -98,4 +98,4 @@ The motor is not the place to economise. A mid-range or high-end motor from a re
 
 Invest once, invest well.
 
-[Request a free quote →](/en/quote)
+[Request a free quote →](/en/quote/)

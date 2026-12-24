@@ -98,7 +98,7 @@ Lassen Sie vorab prüfen, ob Ihre bestehenden Jalousien für eine Motorisierung 
 
 Die genauen Kosten für Ihr Projekt lassen sich nur mit einer Besichtigung vor Ort zuverlässig ermitteln. Wir erstellen Ihnen gerne ein kostenloses, unverbindliches Angebot – für Privatwohnungen und gewerbliche Objekte im gesamten Großraum Lissabon.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Kosten für die Installation elektrischer Jalousien in Lissabon 2025"
 description: "Aktuelle Preisübersicht für elektrische Jalousien in Lissabon: Motoren, Verkabelung, Smart-Home-Extras und ein realistisches Budget für eine 4-Zimmer-Wohnung."
@@ -199,7 +199,7 @@ Lassen Sie vorab prüfen, ob Ihre bestehenden Jalousien für eine Motorisierung 
 
 Die genauen Kosten für Ihr Projekt lassen sich nur mit einer Besichtigung vor Ort zuverlässig ermitteln. Wir erstellen Ihnen gerne ein kostenloses, unverbindliches Angebot – für Privatwohnungen und gewerbliche Objekte im gesamten Großraum Lissabon.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -296,4 +296,4 @@ Lassen Sie vorab prüfen, ob Ihre bestehenden Jalousien für eine Motorisierung 
 
 Die genauen Kosten für Ihr Projekt lassen sich nur mit einer Besichtigung vor Ort zuverlässig ermitteln. Wir erstellen Ihnen gerne ein kostenloses, unverbindliches Angebot – für Privatwohnungen und gewerbliche Objekte im gesamten Großraum Lissabon.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)

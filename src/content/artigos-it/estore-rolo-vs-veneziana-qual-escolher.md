@@ -107,4 +107,4 @@ Non esiste una risposta universale. La scelta tra tenda a rullo e veneziana deve
 
 Prime Estores fornisce e installa entrambi i tipi — manuali ed elettrici — con un'ampia gamma di tessuti, colori e finiture. Contattateci per una visita gratuita in cui valutiamo le vostre esigenze e raccomandiamo la soluzione ideale per ogni vano.
 
-[Richiedere una visita gratuita →](/it/preventivo)
+[Richiedere una visita gratuita →](/it/preventivo/)

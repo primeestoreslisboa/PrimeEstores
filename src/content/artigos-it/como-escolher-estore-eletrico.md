@@ -98,7 +98,7 @@ Prima di firmare un contratto, chiedete sempre:
 
 Hai ancora dubbi? Un sopralluogo gratuito è il modo più rapido per avere risposte concrete sulla tua situazione specifica.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Come scegliere la tenda elettrica giusta: guida completa"
 description: "Guida completa per orientarsi tra tipi di tende elettriche, motori, protocolli radio, tessuti e compatibilità domotica. Tutto quello che devi sapere prima di acquistare."
@@ -199,7 +199,7 @@ Prima di firmare un contratto, chiedete sempre:
 
 Hai ancora dubbi? Un sopralluogo gratuito è il modo più rapido per avere risposte concrete sulla tua situazione specifica.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -296,4 +296,4 @@ Prima di firmare un contratto, chiedete sempre:
 
 Hai ancora dubbi? Un sopralluogo gratuito è il modo più rapido per avere risposte concrete sulla tua situazione specifica.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)

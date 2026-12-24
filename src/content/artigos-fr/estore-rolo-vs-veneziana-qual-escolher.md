@@ -107,4 +107,4 @@ Il n'y a pas de réponse universelle. Le choix entre store enrouleur et store v�
 
 Prime Estores fournit et installe les deux types — manuels et électriques — avec une large gamme de tissus, couleurs et finitions. Contactez-nous pour une visite gratuite où nous évaluons vos besoins et recommandons la solution idéale pour chaque baie.
 
-[Demander une visite gratuite →](/fr/devis)
+[Demander une visite gratuite →](/fr/devis/)

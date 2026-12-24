@@ -124,7 +124,7 @@ Para una instalación de calidad en Lisboa, con motores de garantía y mano de o
 
 Si tiene 4 ventanas estándar, un presupuesto de partida realista está entre **800 y 1.200 €**, dependiendo del cableado necesario y las opciones elegidas.
 
-¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto) y le visitamos sin compromiso en toda el área de Lisboa.
+¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto/) y le visitamos sin compromiso en toda el área de Lisboa.
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "¿Cuánto cuesta instalar estores eléctricos en Lisboa? Precios 2025"
 description: "Guía completa de precios para instalar estores eléctricos en Lisboa en 2025. Motores, cableado, domótica y presupuesto real para un apartamento de 4 ventanas."
@@ -251,7 +251,7 @@ Para una instalación de calidad en Lisboa, con motores de garantía y mano de o
 
 Si tiene 4 ventanas estándar, un presupuesto de partida realista está entre **800 y 1.200 €**, dependiendo del cableado necesario y las opciones elegidas.
 
-¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto) y le visitamos sin compromiso en toda el área de Lisboa.
+¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto/) y le visitamos sin compromiso en toda el área de Lisboa.
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -374,4 +374,4 @@ Para una instalación de calidad en Lisboa, con motores de garantía y mano de o
 
 Si tiene 4 ventanas estándar, un presupuesto de partida realista está entre **800 y 1.200 €**, dependiendo del cableado necesario y las opciones elegidas.
 
-¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto) y le visitamos sin compromiso en toda el área de Lisboa.
+¿Quiere saber exactamente cuánto costaría en su caso? [Solicite un presupuesto gratuito](/es/presupuesto/) y le visitamos sin compromiso en toda el área de Lisboa.

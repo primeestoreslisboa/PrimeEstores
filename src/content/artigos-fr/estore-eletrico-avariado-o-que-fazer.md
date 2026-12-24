@@ -134,7 +134,7 @@ Avant d'appeler un technicien, parcourez ces 5 étapes dans l'ordre. Vous résou
 
 Si le problème persiste, nous sommes disponibles pour un diagnostic sur place dans tout le Grand Lisbonne.
 
-**Demandez une intervention technique — [Cliquez ici](/fr/devis)**
+**Demandez une intervention technique — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Store électrique en panne : que faire ? Guide de diagnostic étape par étape"
 description: "Votre store électrique ne répond plus ? Suivez ce guide de diagnostic en 5 étapes avant d'appeler un technicien. Pannes courantes, solutions et conseils pratiques."
@@ -271,7 +271,7 @@ Avant d'appeler un technicien, parcourez ces 5 étapes dans l'ordre. Vous résou
 
 Si le problème persiste, nous sommes disponibles pour un diagnostic sur place dans tout le Grand Lisbonne.
 
-**Demandez une intervention technique — [Cliquez ici](/fr/devis)**
+**Demandez une intervention technique — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -404,4 +404,4 @@ Avant d'appeler un technicien, parcourez ces 5 étapes dans l'ordre. Vous résou
 
 Si le problème persiste, nous sommes disponibles pour un diagnostic sur place dans tout le Grand Lisbonne.
 
-**Demandez une intervention technique — [Cliquez ici](/fr/devis)**
+**Demandez une intervention technique — [Cliquez ici](/fr/devis/)**

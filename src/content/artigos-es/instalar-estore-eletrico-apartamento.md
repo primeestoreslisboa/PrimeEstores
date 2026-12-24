@@ -96,4 +96,4 @@ La instalación de persianas eléctricas en apartamentos es totalmente viable �
 
 La clave es hacer una evaluación en el lugar antes de decidir la solución: el tipo de cableado, la posibilidad de motorización de las persianas existentes y el tipo de motor más adecuado varían de apartamento en apartamento.
 
-[Solicitar evaluación gratuita para su apartamento →](/es/presupuesto)
+[Solicitar evaluación gratuita para su apartamento →](/es/presupuesto/)

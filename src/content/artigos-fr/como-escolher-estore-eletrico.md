@@ -136,7 +136,7 @@ Pour les stores extérieurs ou dans des pièces humides (salle de bain, cuisine)
 
 Un installateur professionnel vous guidera dans chacun de ces choix lors d'une visite technique gratuite.
 
-**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis)**
+**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Comment choisir le bon store électrique : guide complet"
 description: "Type de store, moteur, protocole radio, tissu, domotique — tout ce qu'il faut savoir avant d'acheter un store électrique. Guide pratique pour particuliers."
@@ -275,7 +275,7 @@ Pour les stores extérieurs ou dans des pièces humides (salle de bain, cuisine)
 
 Un installateur professionnel vous guidera dans chacun de ces choix lors d'une visite technique gratuite.
 
-**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis)**
+**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -410,4 +410,4 @@ Pour les stores extérieurs ou dans des pièces humides (salle de bain, cuisine)
 
 Un installateur professionnel vous guidera dans chacun de ces choix lors d'une visite technique gratuite.
 
-**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis)**
+**Obtenez votre devis personnalisé — [Cliquez ici](/fr/devis/)**

@@ -106,4 +106,4 @@ This is particularly worthwhile for exterior blinds and for motors that run mult
 
 Electric blind maintenance is neither time-consuming nor technically demanding. A few minutes twice a year, a replacement set of batteries, and occasional attention to guide rails and limit switches will keep your installation running quietly and reliably for its full service life. The investment in a quality motor is only worthwhile if it is given the small amount of care it deserves.
 
-[Contact us for a maintenance visit →](/en/quote)
+[Contact us for a maintenance visit →](/en/quote/)

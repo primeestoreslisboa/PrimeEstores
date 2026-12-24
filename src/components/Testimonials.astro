@@ -9,14 +9,14 @@ interface Props {
 const { lang = 'pt' } = Astro.props;
 const t = useTranslations(lang);
 
-const quoteHref = lang === 'pt' ? '/orcamento' :
-  lang === 'en' ? '/en/quote' :
-  lang === 'fr' ? '/fr/devis' :
-  lang === 'es' ? '/es/presupuesto' :
-  lang === 'de' ? '/de/angebot' :
+const quoteHref = lang === 'pt' ? '/orcamento/' :
+  lang === 'en' ? '/en/quote/' :
+  lang === 'fr' ? '/fr/devis/' :
+  lang === 'es' ? '/es/presupuesto/' :
+  lang === 'de' ? '/de/angebot/' :
   lang === 'ru' ? '/ru/quote/' :
   lang === 'uk' ? '/uk/quote/' :
-  '/it/preventivo';
+  '/it/preventivo/';
 
 const testimonials = [
   {

@@ -91,7 +91,7 @@ Ogni abitazione è diversa: il numero di tende, il tipo di cablaggio, l'orientam
 
 Offriamo sopralluoghi gratuiti in tutta l'area metropolitana di Lisbona, inclusi Cascais, Sintra, Almada, Setúbal e l'Arco Ribeirinho.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Quanto costa installare tende elettriche a Lisbona nel 2025"
 description: "Prezzi aggiornati per l'installazione di tende elettriche a Lisbona: tabelle dettagliate per tipo di motore, cablaggio, accessori e esempio di budget reale per un appartamento con 4 finestre."
@@ -185,7 +185,7 @@ Ogni abitazione è diversa: il numero di tende, il tipo di cablaggio, l'orientam
 
 Offriamo sopralluoghi gratuiti in tutta l'area metropolitana di Lisbona, inclusi Cascais, Sintra, Almada, Setúbal e l'Arco Ribeirinho.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -275,4 +275,4 @@ Ogni abitazione è diversa: il numero di tende, il tipo di cablaggio, l'orientam
 
 Offriamo sopralluoghi gratuiti in tutta l'area metropolitana di Lisbona, inclusi Cascais, Sintra, Almada, Setúbal e l'Arco Ribeirinho.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)

@@ -115,7 +115,7 @@ Folgende Situationen erfordern professionelle Hilfe:
 
 Wenn Sie sich nicht sicher sind oder das Problem weiterhin besteht, kontaktieren Sie uns. Wir bieten schnelle Diagnosen und Reparaturen im gesamten Großraum Lissabon an.
 
-[Techniker-Termin anfordern](/de/angebot)
+[Techniker-Termin anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Elektrische Jalousie defekt – Was tun? Schritt-für-Schritt-Fehlersuche"
 description: "Elektrische Jalousie reagiert nicht mehr? Diese Anleitung führt Sie durch fünf Prüfschritte, erklärt wann Sie einen Techniker rufen sollten und wann ein Austausch sinnvoll ist."
@@ -233,7 +233,7 @@ Folgende Situationen erfordern professionelle Hilfe:
 
 Wenn Sie sich nicht sicher sind oder das Problem weiterhin besteht, kontaktieren Sie uns. Wir bieten schnelle Diagnosen und Reparaturen im gesamten Großraum Lissabon an.
 
-[Techniker-Termin anfordern](/de/angebot)
+[Techniker-Termin anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -347,4 +347,4 @@ Folgende Situationen erfordern professionelle Hilfe:
 
 Wenn Sie sich nicht sicher sind oder das Problem weiterhin besteht, kontaktieren Sie uns. Wir bieten schnelle Diagnosen und Reparaturen im gesamten Großraum Lissabon an.
 
-[Techniker-Termin anfordern](/de/angebot)
+[Techniker-Termin anfordern](/de/angebot/)

@@ -114,7 +114,7 @@ Cuando el motor requiere intervención técnica, surge la pregunta de si es mejo
 
 Muchas averías de estores eléctricos tienen una solución sencilla que no requiere asistencia técnica: verificar la alimentación, cambiar las pilas del mando o esperar a que se restablezca la protección térmica. Para los casos más complejos, la intervención de un técnico especializado es la opción segura y eficaz.
 
-Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto) y le atenderemos en el menor tiempo posible.
+Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto/) y le atenderemos en el menor tiempo posible.
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Estore eléctrico averiado: qué hacer paso a paso"
 description: "Guía de diagnóstico para estores eléctricos averiados. Aprenda a identificar el problema y solucionarlo antes de llamar al técnico: alimentación, mando, límites, obstrucción y más."
@@ -231,7 +231,7 @@ Cuando el motor requiere intervención técnica, surge la pregunta de si es mejo
 
 Muchas averías de estores eléctricos tienen una solución sencilla que no requiere asistencia técnica: verificar la alimentación, cambiar las pilas del mando o esperar a que se restablezca la protección térmica. Para los casos más complejos, la intervención de un técnico especializado es la opción segura y eficaz.
 
-Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto) y le atenderemos en el menor tiempo posible.
+Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto/) y le atenderemos en el menor tiempo posible.
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -344,4 +344,4 @@ Cuando el motor requiere intervención técnica, surge la pregunta de si es mejo
 
 Muchas averías de estores eléctricos tienen una solución sencilla que no requiere asistencia técnica: verificar la alimentación, cambiar las pilas del mando o esperar a que se restablezca la protección térmica. Para los casos más complejos, la intervención de un técnico especializado es la opción segura y eficaz.
 
-Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto) y le atenderemos en el menor tiempo posible.
+Si necesita asistencia técnica para su estore en Lisboa o en el área metropolitana, [contacte con nosotros a través de nuestro formulario de presupuesto](/es/presupuesto/) y le atenderemos en el menor tiempo posible.

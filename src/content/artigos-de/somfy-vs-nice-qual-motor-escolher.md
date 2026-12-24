@@ -121,7 +121,7 @@ Ein Hochleistungsmotor ist in folgenden Situationen besonders sinnvoll:
 
 Die Wahl des richtigen Motors ist eine Entscheidung für viele Jahre. Nehmen Sie sich die Zeit für ein fundiertes Beratungsgespräch – und fordern Sie ein maßgeschneidertes Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Wie wählt man den richtigen Motor für elektrische Jalousien?"
 description: "Ein herstellerneutraler Leitfaden zur Motorwahl für Jalousien: Qualitätsstufen, Typen, Protokolle und die entscheidenden Kriterien für Ihre Situation."
@@ -245,7 +245,7 @@ Ein Hochleistungsmotor ist in folgenden Situationen besonders sinnvoll:
 
 Die Wahl des richtigen Motors ist eine Entscheidung für viele Jahre. Nehmen Sie sich die Zeit für ein fundiertes Beratungsgespräch – und fordern Sie ein maßgeschneidertes Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -365,4 +365,4 @@ Ein Hochleistungsmotor ist in folgenden Situationen besonders sinnvoll:
 
 Die Wahl des richtigen Motors ist eine Entscheidung für viele Jahre. Nehmen Sie sich die Zeit für ein fundiertes Beratungsgespräch – und fordern Sie ein maßgeschneidertes Angebot an.
 
-[Kostenloses Angebot anfordern](/de/angebot)
+[Kostenloses Angebot anfordern](/de/angebot/)

@@ -13,40 +13,40 @@ const langPrefix = lang === 'pt' ? '' : `/${lang}`;
 
 // Service page slugs by language
 const serviceSlug = {
-  electric: lang === 'pt' ? `${langPrefix}/servicos/estores-eletricos` :
-    lang === 'en' ? '/en/services/electric-blinds' :
-    lang === 'fr' ? '/fr/services/stores-electriques' :
-    lang === 'es' ? '/es/servicios/persianas-electricas' :
-    lang === 'de' ? '/de/dienstleistungen/elektrische-jalousien' :
+  electric: lang === 'pt' ? `${langPrefix}/servicos/estores-eletricos/` :
+    lang === 'en' ? '/en/services/electric-blinds/' :
+    lang === 'fr' ? '/fr/services/stores-electriques/' :
+    lang === 'es' ? '/es/servicios/persianas-electricas/' :
+    lang === 'de' ? '/de/dienstleistungen/elektrische-jalousien/' :
     lang === 'ru' ? '/ru/services/electric-blinds/' :
     lang === 'uk' ? '/uk/services/electric-blinds/' :
-    '/it/servizi/tende-elettriche',
-  manual: lang === 'pt' ? `${langPrefix}/servicos/estores-manuais` :
-    lang === 'en' ? '/en/services/manual-blinds' :
-    lang === 'fr' ? '/fr/services/stores-manuels' :
-    lang === 'es' ? '/es/servicios/persianas-manuales' :
-    lang === 'de' ? '/de/dienstleistungen/manuelle-jalousien' :
+    '/it/servizi/tende-elettriche/',
+  manual: lang === 'pt' ? `${langPrefix}/servicos/estores-manuais/` :
+    lang === 'en' ? '/en/services/manual-blinds/' :
+    lang === 'fr' ? '/fr/services/stores-manuels/' :
+    lang === 'es' ? '/es/servicios/persianas-manuales/' :
+    lang === 'de' ? '/de/dienstleistungen/manuelle-jalousien/' :
     lang === 'ru' ? '/ru/services/manual-blinds/' :
     lang === 'uk' ? '/uk/services/manual-blinds/' :
-    '/it/servizi/tende-manuali',
-  repair: lang === 'pt' ? `${langPrefix}/servicos/reparacao-estores` :
-    lang === 'en' ? '/en/services/blind-repair' :
-    lang === 'fr' ? '/fr/services/reparation-stores' :
-    lang === 'es' ? '/es/servicios/reparacion-persianas' :
-    lang === 'de' ? '/de/dienstleistungen/jalousien-reparatur' :
+    '/it/servizi/tende-manuali/',
+  repair: lang === 'pt' ? `${langPrefix}/servicos/reparacao-estores/` :
+    lang === 'en' ? '/en/services/blind-repair/' :
+    lang === 'fr' ? '/fr/services/reparation-stores/' :
+    lang === 'es' ? '/es/servicios/reparacion-persianas/' :
+    lang === 'de' ? '/de/dienstleistungen/jalousien-reparatur/' :
     lang === 'ru' ? '/ru/services/blind-repair/' :
     lang === 'uk' ? '/uk/services/blind-repair/' :
-    '/it/servizi/riparazione-tende',
+    '/it/servizi/riparazione-tende/',
 };
 
-const quoteHref = lang === 'pt' ? '/orcamento' :
-  lang === 'en' ? '/en/quote' :
-  lang === 'fr' ? '/fr/devis' :
-  lang === 'es' ? '/es/presupuesto' :
-  lang === 'de' ? '/de/angebot' :
+const quoteHref = lang === 'pt' ? '/orcamento/' :
+  lang === 'en' ? '/en/quote/' :
+  lang === 'fr' ? '/fr/devis/' :
+  lang === 'es' ? '/es/presupuesto/' :
+  lang === 'de' ? '/de/angebot/' :
   lang === 'ru' ? '/ru/quote/' :
   lang === 'uk' ? '/uk/quote/' :
-  '/it/preventivo';
+  '/it/preventivo/';
 
 const services = [
   {

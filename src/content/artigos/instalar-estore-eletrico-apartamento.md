@@ -95,4 +95,4 @@ A instalação de estores elétricos em apartamentos é completamente viável �
 
 A chave é fazer uma avaliação no local antes de decidir a solução: o tipo de cablagem, a possibilidade de motorização dos estores existentes e o tipo de motor mais adequado variam de apartamento para apartamento.
 
-[Pedir avaliação gratuita ao seu apartamento →](/orcamento)
+[Pedir avaliação gratuita ao seu apartamento →](/orcamento/)

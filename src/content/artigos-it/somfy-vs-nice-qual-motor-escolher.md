@@ -88,7 +88,7 @@ Prima di procedere, assicurati di chiedere:
 
 Una consulenza professionale prima dell'acquisto può farti risparmiare tempo, denaro e delusioni.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Come scegliere il motore giusto per le tende: guida alle fasce di qualità"
 description: "Guida pratica per orientarsi tra le fasce di qualità dei motori per tende motorizzate: base, medio e alta gamma. Tipi di motore, protocolli radio e consigli per fare la scelta giusta."
@@ -179,7 +179,7 @@ Prima di procedere, assicurati di chiedere:
 
 Una consulenza professionale prima dell'acquisto può farti risparmiare tempo, denaro e delusioni.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -266,4 +266,4 @@ Prima di procedere, assicurati di chiedere:
 
 Una consulenza professionale prima dell'acquisto può farti risparmiare tempo, denaro e delusioni.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)

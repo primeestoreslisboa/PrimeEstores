@@ -136,7 +136,7 @@ Un instalador profesional y de confianza responderá a todas estas preguntas con
 
 La elección correcta del motor depende de tres variables principales: el uso y la ubicación del estore, el nivel de integración domótica deseado y el presupuesto disponible. Para la mayoría de las instalaciones residenciales en Lisboa, la **gama media con protocolo bidireccional** es la combinación que mejor equilibra coste, fiabilidad y versatilidad.
 
-¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto) y nuestro equipo técnico le asesorará sin compromiso.
+¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto/) y nuestro equipo técnico le asesorará sin compromiso.
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Cómo elegir el motor correcto para sus estores eléctricos"
 description: "Guía práctica para elegir el motor de estore eléctrico adecuado según calidad, uso y presupuesto. Comparativa de gamas, protocolos de radio y compatibilidad domótica."
@@ -275,7 +275,7 @@ Un instalador profesional y de confianza responderá a todas estas preguntas con
 
 La elección correcta del motor depende de tres variables principales: el uso y la ubicación del estore, el nivel de integración domótica deseado y el presupuesto disponible. Para la mayoría de las instalaciones residenciales en Lisboa, la **gama media con protocolo bidireccional** es la combinación que mejor equilibra coste, fiabilidad y versatilidad.
 
-¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto) y nuestro equipo técnico le asesorará sin compromiso.
+¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto/) y nuestro equipo técnico le asesorará sin compromiso.
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -410,4 +410,4 @@ Un instalador profesional y de confianza responderá a todas estas preguntas con
 
 La elección correcta del motor depende de tres variables principales: el uso y la ubicación del estore, el nivel de integración domótica deseado y el presupuesto disponible. Para la mayoría de las instalaciones residenciales en Lisboa, la **gama media con protocolo bidireccional** es la combinación que mejor equilibra coste, fiabilidad y versatilidad.
 
-¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto) y nuestro equipo técnico le asesorará sin compromiso.
+¿Tiene dudas sobre qué motor se adapta mejor a su situación? [Solicite un presupuesto gratuito](/es/presupuesto/) y nuestro equipo técnico le asesorará sin compromiso.

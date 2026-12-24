@@ -152,7 +152,7 @@ La domotique pour les stores est une technologie mature et fiable en 2025. Avec 
 - **Privilégiez un hub dédié** pour une installation de 3 stores ou plus
 - **Choisissez des moteurs bidirectionnels** dès le départ pour ne pas avoir à les remplacer plus tard
 
-**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Stores électriques et domotique : Google Home, Alexa et HomeKit"
 description: "Comment intégrer vos stores électriques à Google Home, Amazon Alexa ou Apple HomeKit. Guide complet : hub, protocoles, automatisations et budget pour Lisbonne."
@@ -307,7 +307,7 @@ La domotique pour les stores est une technologie mature et fiable en 2025. Avec 
 - **Privilégiez un hub dédié** pour une installation de 3 stores ou plus
 - **Choisissez des moteurs bidirectionnels** dès le départ pour ne pas avoir à les remplacer plus tard
 
-**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -458,4 +458,4 @@ La domotique pour les stores est une technologie mature et fiable en 2025. Avec 
 - **Privilégiez un hub dédié** pour une installation de 3 stores ou plus
 - **Choisissez des moteurs bidirectionnels** dès le départ pour ne pas avoir à les remplacer plus tard
 
-**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis domotique personnalisé — [Cliquez ici](/fr/devis/)**

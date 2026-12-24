@@ -107,4 +107,4 @@ Es gibt keine universelle Antwort. Die Wahl zwischen Rollo und Jalousie sollte Z
 
 Prime Estores liefert und installiert beide Typen — manuell und elektrisch — mit einer breiten Palette an Stoffen, Farben und Ausführungen. Kontaktieren Sie uns für einen kostenlosen Besuch, bei dem wir Ihre Bedürfnisse bewerten und die ideale Lösung für jede Öffnung empfehlen.
 
-[Kostenlosen Besuch anfragen →](/de/angebot)
+[Kostenlosen Besuch anfragen →](/de/angebot/)

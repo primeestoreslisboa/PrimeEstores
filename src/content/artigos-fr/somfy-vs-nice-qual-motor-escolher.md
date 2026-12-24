@@ -120,7 +120,7 @@ Le choix du moteur conditionne l'ensemble de votre expérience avec vos stores �
 
 Avec les bons moteurs et une installation professionnelle, vos stores électriques vous serviront pendant 15 à 20 ans sans intervention majeure.
 
-**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Comment choisir le bon moteur pour votre store électrique"
 description: "Guide complet pour choisir un moteur de store électrique : gammes, protocoles radio, compatibilité domotique et questions à poser à votre installateur."
@@ -243,7 +243,7 @@ Le choix du moteur conditionne l'ensemble de votre expérience avec vos stores �
 
 Avec les bons moteurs et une installation professionnelle, vos stores électriques vous serviront pendant 15 à 20 ans sans intervention majeure.
 
-**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -362,4 +362,4 @@ Le choix du moteur conditionne l'ensemble de votre expérience avec vos stores �
 
 Avec les bons moteurs et une installation professionnelle, vos stores électriques vous serviront pendant 15 à 20 ans sans intervention majeure.
 
-**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et personnalisé — [Cliquez ici](/fr/devis/)**

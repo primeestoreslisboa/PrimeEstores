@@ -155,7 +155,7 @@ La mayoría de las plataformas (Google Home, Alexa, HomeKit) no cobran suscripci
 
 La integración de estores eléctricos en un sistema de hogar inteligente es una de las funcionalidades con mayor impacto en la comodidad diaria. Una vez configurado, el sistema trabaja de forma autónoma: protege la vivienda del calor en verano, aprovecha la luz natural y simplifica la rutina con escenas y automatizaciones.
 
-Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.
+Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Estores eléctricos con domótica: Google Home, Alexa y HomeKit"
 description: "Guía completa para integrar estores eléctricos en sistemas de hogar inteligente. Cómo conectarlos a Google Home, Amazon Alexa y Apple HomeKit, automatizaciones útiles y costes reales."
@@ -313,7 +313,7 @@ La mayoría de las plataformas (Google Home, Alexa, HomeKit) no cobran suscripci
 
 La integración de estores eléctricos en un sistema de hogar inteligente es una de las funcionalidades con mayor impacto en la comodidad diaria. Una vez configurado, el sistema trabaja de forma autónoma: protege la vivienda del calor en verano, aprovecha la luz natural y simplifica la rutina con escenas y automatizaciones.
 
-Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.
+Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -467,4 +467,4 @@ La mayoría de las plataformas (Google Home, Alexa, HomeKit) no cobran suscripci
 
 La integración de estores eléctricos en un sistema de hogar inteligente es una de las funcionalidades con mayor impacto en la comodidad diaria. Una vez configurado, el sistema trabaja de forma autónoma: protege la vivienda del calor en verano, aprovecha la luz natural y simplifica la rutina con escenas y automatizaciones.
 
-Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.
+Si quiere saber qué solución de domótica encaja mejor en su vivienda de Lisboa, [solicite un presupuesto gratuito](/es/presupuesto/). Evaluamos su instalación actual y le recomendamos la combinación de motor y sistema domótico más adecuada.

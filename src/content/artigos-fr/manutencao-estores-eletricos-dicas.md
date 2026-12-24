@@ -103,4 +103,4 @@ Avec ces pratiques simples, un bon moteur de store peut facilement dépasser les
 
 Vous souhaitez planifier une révision technique ou avez des questions sur l'état de vos stores ? Prime Estores effectue des visites techniques dans tout le Grand Lisbonne.
 
-[Planifier une révision technique →](/fr/devis)
+[Planifier une révision technique →](/fr/devis/)

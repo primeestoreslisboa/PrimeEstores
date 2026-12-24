@@ -96,4 +96,4 @@ L'installation de stores électriques en appartement est tout à fait réalisabl
 
 La clé est de faire une évaluation sur place avant de décider la solution : le type de câblage, la possibilité de motoriser les stores existants et le type de moteur le plus adapté varient d'un appartement à l'autre.
 
-[Demander une évaluation gratuite pour votre appartement →](/fr/devis)
+[Demander une évaluation gratuite pour votre appartement →](/fr/devis/)

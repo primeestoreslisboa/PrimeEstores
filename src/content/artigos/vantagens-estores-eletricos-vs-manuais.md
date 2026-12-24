@@ -102,4 +102,4 @@ Para casas novas ou renovações completas, **recomendamos sempre estores elétr
 
 Para intervenções pontuais ou orçamentos mais limitados, os **estores manuais de qualidade** são uma solução completamente válida — desde que se invista numa marca e instalação de qualidade.
 
-[Falar com um especialista para a sua situação →](/orcamento)
+[Falar com um especialista para a sua situação →](/orcamento/)

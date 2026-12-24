@@ -116,7 +116,7 @@ No. Dopo un'interruzione di corrente i motori e l'hub devono essere riavviati. A
 **Quanti dispositivi posso collegare allo stesso hub?**
 Dipende dall'hub scelto. La maggior parte supporta da 10 a 50+ dispositivi, più che sufficienti per un appartamento.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Tende elettriche e domotica: integrazione con Google Home, Alexa e HomeKit"
 description: "Guida completa all'integrazione delle tende motorizzate con Google Home, Amazon Alexa e Apple HomeKit. Componenti necessari, costi, automazioni utili e FAQ."
@@ -235,7 +235,7 @@ No. Dopo un'interruzione di corrente i motori e l'hub devono essere riavviati. A
 **Quanti dispositivi posso collegare allo stesso hub?**
 Dipende dall'hub scelto. La maggior parte supporta da 10 a 50+ dispositivi, più che sufficienti per un appartamento.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 7
 image: /og-image.jpg
@@ -350,4 +350,4 @@ No. Dopo un'interruzione di corrente i motori e l'hub devono essere riavviati. A
 **Quanti dispositivi posso collegare allo stesso hub?**
 Dipende dall'hub scelto. La maggior parte supporta da 10 a 50+ dispositivi, più che sufficienti per un appartamento.
 
-[Richiedi il tuo preventivo gratuito](/it/preventivo)
+[Richiedi il tuo preventivo gratuito](/it/preventivo/)

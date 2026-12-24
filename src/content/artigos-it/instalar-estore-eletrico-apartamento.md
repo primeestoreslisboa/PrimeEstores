@@ -96,4 +96,4 @@ L'installazione di tende elettriche in appartamento è assolutamente fattibile �
 
 La chiave è fare una valutazione in loco prima di decidere la soluzione: il tipo di cablaggio, la possibilità di motorizzazione delle tende esistenti e il tipo di motore più adatto variano da appartamento ad appartamento.
 
-[Richiedere una valutazione gratuita per il vostro appartamento →](/it/preventivo)
+[Richiedere una valutazione gratuita per il vostro appartamento →](/it/preventivo/)

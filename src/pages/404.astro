@@ -36,7 +36,7 @@ import Layout from '../layouts/Layout.astro';
           Voltar ao Início
         </a>
         <a
-          href="/orcamento"
+          href="/orcamento/"
           class="inline-flex items-center justify-center gap-2 border-2 border-[#8B1A1A] text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-[#8B1A1A] hover:text-white transition-colors"
         >
           Pedir Orçamento
@@ -48,12 +48,12 @@ import Layout from '../layouts/Layout.astro';
         <h2 class="font-bold text-[#1A1A1A] mb-4 text-sm uppercase tracking-wider">Páginas úteis</h2>
         <div class="grid grid-cols-2 sm:grid-cols-3 gap-3">
           {[
-            { href: '/servicos/estores-eletricos', label: 'Estores Elétricos' },
-            { href: '/servicos/estores-manuais', label: 'Estores Manuais' },
-            { href: '/servicos/reparacao-estores', label: 'Reparação' },
-            { href: '/zonas-que-servimos', label: 'Zonas' },
-            { href: '/contacto', label: 'Contacto' },
-            { href: '/orcamento', label: 'Orçamento' },
+            { href: '/servicos/estores-eletricos/', label: 'Estores Elétricos' },
+            { href: '/servicos/estores-manuais/', label: 'Estores Manuais' },
+            { href: '/servicos/reparacao-estores/', label: 'Reparação' },
+            { href: '/zonas-que-servimos/', label: 'Zonas' },
+            { href: '/contacto/', label: 'Contacto' },
+            { href: '/orcamento/', label: 'Orçamento' },
           ].map(link => (
             <a
               href={link.href}

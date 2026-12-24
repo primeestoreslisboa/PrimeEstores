@@ -119,7 +119,7 @@ Il n'existe pas de réponse universelle. Voici les principes à retenir :
 - **Un store manuel de qualité reste une option valable** pour les petites installations ou les pièces peu utilisées.
 - **La motorisation de l'existant** est souvent la meilleure façon d'accéder aux avantages du store électrique à moindre coût.
 
-**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Stores électriques vs stores manuels : comparatif complet"
 description: "Confort, coût, efficacité énergétique, sécurité — comparatif détaillé entre stores électriques et stores manuels pour vous aider à choisir. Avec tableaux et exemples."
@@ -241,7 +241,7 @@ Il n'existe pas de réponse universelle. Voici les principes à retenir :
 - **Un store manuel de qualité reste une option valable** pour les petites installations ou les pièces peu utilisées.
 - **La motorisation de l'existant** est souvent la meilleure façon d'accéder aux avantages du store électrique à moindre coût.
 
-**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -359,4 +359,4 @@ Il n'existe pas de réponse universelle. Voici les principes à retenir :
 - **Un store manuel de qualité reste une option valable** pour les petites installations ou les pièces peu utilisées.
 - **La motorisation de l'existant** est souvent la meilleure façon d'accéder aux avantages du store électrique à moindre coût.
 
-**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis)**
+**Demandez votre évaluation gratuite et recevez un devis personnalisé — [Cliquez ici](/fr/devis/)**

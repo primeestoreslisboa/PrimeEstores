@@ -103,4 +103,4 @@ Con estas prácticas sencillas, un buen motor de persiana puede superar fácilme
 
 ¿Necesita programar una revisión técnica o tiene dudas sobre el estado de sus persianas? Prime Estores realiza visitas técnicas en todo el Gran Lisboa.
 
-[Programar revisión técnica →](/es/presupuesto)
+[Programar revisión técnica →](/es/presupuesto/)

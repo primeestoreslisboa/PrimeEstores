@@ -105,4 +105,4 @@ Choose a **venetian blind** if you need precise directional light control and pr
 
 When in doubt, the roller blind with a solar screen fabric is the most versatile single choice for the majority of domestic spaces.
 
-[Request a free consultation and quote →](/en/quote)
+[Request a free consultation and quote →](/en/quote/)

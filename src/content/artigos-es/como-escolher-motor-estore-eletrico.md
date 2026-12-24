@@ -116,4 +116,4 @@ La elección del motor correcto resulta de la combinación entre sus necesidades
 
 Prime Estores realiza evaluación gratuita y asesora sobre la solución más adecuada a su espacio, sin ningún compromiso.
 
-[Solicitar evaluación y presupuesto gratuito →](/es/presupuesto)
+[Solicitar evaluación y presupuesto gratuito →](/es/presupuesto/)

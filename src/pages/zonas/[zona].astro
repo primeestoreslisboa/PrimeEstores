@@ -97,7 +97,7 @@ const schemaBreadcrumb = {
         <ol class="flex items-center gap-2 text-sm text-white/80">
           <li><a href="/" class="hover:text-white transition-colors">Início</a></li>
           <li aria-hidden="true"><span>/</span></li>
-          <li><a href="/zonas-que-servimos" class="hover:text-white transition-colors">Zonas</a></li>
+          <li><a href="/zonas-que-servimos/" class="hover:text-white transition-colors">Zonas</a></li>
           <li aria-hidden="true"><span>/</span></li>
           <li><span class="text-white">{zona.nome}</span></li>
         </ol>
@@ -111,7 +111,7 @@ const schemaBreadcrumb = {
           {zona.intro}
         </p>
         <div class="flex flex-col sm:flex-row gap-3">
-          <a href="/orcamento" class="inline-flex items-center justify-center gap-2 bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">
+          <a href="/orcamento/" class="inline-flex items-center justify-center gap-2 bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">
             Pedir Orçamento Grátis
           </a>
           <a href="tel:+351923348323" class="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold px-6 py-3.5 rounded-lg hover:bg-white/10 transition-colors">
@@ -183,7 +183,7 @@ const schemaBreadcrumb = {
           <div class="bg-[#8B1A1A] rounded-2xl p-6 text-white">
             <h3 class="font-black text-lg mb-2">Pedir orçamento em {zona.nome}</h3>
             <p class="text-red-100 text-sm mb-5 leading-relaxed">Contacte-nos agora para um orçamento gratuito e sem compromisso.</p>
-            <a href="/orcamento" class="block w-full text-center bg-white text-[#8B1A1A] font-bold px-4 py-3 rounded-lg hover:bg-gray-100 transition-colors mb-3">
+            <a href="/orcamento/" class="block w-full text-center bg-white text-[#8B1A1A] font-bold px-4 py-3 rounded-lg hover:bg-gray-100 transition-colors mb-3">
               Formulário de orçamento
             </a>
             <a href="tel:+351923348323" class="block w-full text-center border-2 border-white text-white font-bold px-4 py-3 rounded-lg hover:bg-white/10 transition-colors text-sm">
@@ -213,7 +213,7 @@ const schemaBreadcrumb = {
           <!-- Other zones -->
           <div class="bg-white rounded-2xl p-6 border border-gray-100">
             <h3 class="font-bold text-[#1A1A1A] mb-3 text-sm uppercase tracking-wide">Outras zonas</h3>
-            <a href="/zonas-que-servimos" class="text-[#8B1A1A] text-sm font-semibold hover:underline">
+            <a href="/zonas-que-servimos/" class="text-[#8B1A1A] text-sm font-semibold hover:underline">
               Ver todas as zonas →
             </a>
           </div>
@@ -232,7 +232,7 @@ const schemaBreadcrumb = {
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
         {servicos.map(s => (
           <a
-            href={`/zonas/${zona.slug}/${s.slug}`}
+            href={`/zonas/${zona.slug}/${s.slug}/`}
             class="group bg-white rounded-2xl p-6 shadow-sm border border-gray-100 hover:border-[#8B1A1A] hover:shadow-md transition-all flex flex-col"
           >
             <div class="w-10 h-10 bg-[#8B1A1A] rounded-xl flex items-center justify-center mb-4 flex-shrink-0">
@@ -259,7 +259,7 @@ const schemaBreadcrumb = {
         Contacte-nos hoje para um orçamento gratuito. Deslocamo-nos a {zona.nome} e arredores de segunda a sábado das 8h às 20h.
       </p>
       <div class="flex flex-col sm:flex-row gap-4 justify-center">
-        <a href="/orcamento" class="inline-flex items-center justify-center gap-2 bg-[#8B1A1A] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#7a1717] transition-colors">
+        <a href="/orcamento/" class="inline-flex items-center justify-center gap-2 bg-[#8B1A1A] text-white font-bold px-8 py-4 rounded-lg hover:bg-[#7a1717] transition-colors">
           Pedir Orçamento Grátis
         </a>
         <a href="tel:+351923348323" class="inline-flex items-center justify-center gap-2 border-2 border-white text-white font-bold px-8 py-4 rounded-lg hover:bg-white/10 transition-colors">

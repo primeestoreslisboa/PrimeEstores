@@ -133,7 +133,7 @@ Pour une installation de qualité à Lisbonne en 2025, prévoyez :
 
 Ne sacrifiez pas la qualité du moteur pour économiser à court terme. Un bon moteur dure 15 à 20 ans — un mauvais vous coûtera une nouvelle installation en 3 ans.
 
-**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis/)**
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Combien coûte l'installation de stores électriques à Lisbonne en 2025 ?"
 description: "Prix détaillés, tableaux tarifaires et exemples concrets pour l'installation de stores électriques à Lisbonne. Moteurs, câblage, domotique et devis gratuit."
@@ -269,7 +269,7 @@ Pour une installation de qualité à Lisbonne en 2025, prévoyez :
 
 Ne sacrifiez pas la qualité du moteur pour économiser à court terme. Un bon moteur dure 15 à 20 ans — un mauvais vous coûtera une nouvelle installation en 3 ans.
 
-**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis/)**
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 6
 image: /og-image.jpg
@@ -401,4 +401,4 @@ Pour une installation de qualité à Lisbonne en 2025, prévoyez :
 
 Ne sacrifiez pas la qualité du moteur pour économiser à court terme. Un bon moteur dure 15 à 20 ans — un mauvais vous coûtera une nouvelle installation en 3 ans.
 
-**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis)**
+**Demandez votre devis gratuit et sans engagement — [Cliquez ici](/fr/devis/)**

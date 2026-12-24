@@ -103,7 +103,7 @@ Elektrische Jalousien sind eine lohnende Investition für den langfristigen Wohn
 
 Das Beste aus beiden Welten? Nachrüsten: Behalten Sie Ihre vorhandenen Jalousien und motorisieren Sie sie dort, wo es am meisten Sinn ergibt.
 
-[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot)
+[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot/)
 .Value; $inner = [regex]::Matches($m, '"([^"]*)"') | ForEach-Object { ---
 title: "Elektrische vs. manuelle Jalousien: Ein ehrlicher Vergleich"
 description: "Elektrische und manuelle Jalousien im direkten Vergleich: Komfort, Kosten, Langlebigkeit, Energieeffizienz und wann sich die Motorisierung wirklich lohnt."
@@ -209,7 +209,7 @@ Elektrische Jalousien sind eine lohnende Investition für den langfristigen Wohn
 
 Das Beste aus beiden Welten? Nachrüsten: Behalten Sie Ihre vorhandenen Jalousien und motorisieren Sie sie dort, wo es am meisten Sinn ergibt.
 
-[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot)
+[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot/)
 .Groups[1].Value }; 'keywords: "' + ($inner -join ', ') + '"' 
 readingTime: 5
 image: /og-image.jpg
@@ -311,4 +311,4 @@ Elektrische Jalousien sind eine lohnende Investition für den langfristigen Wohn
 
 Das Beste aus beiden Welten? Nachrüsten: Behalten Sie Ihre vorhandenen Jalousien und motorisieren Sie sie dort, wo es am meisten Sinn ergibt.
 
-[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot)
+[Kostenloses Angebot für Ihre Wohnung anfordern](/de/angebot/)
