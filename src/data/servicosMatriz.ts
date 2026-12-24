@@ -16,6 +16,18 @@ export interface ServicoMatriz {
   detail: (z: ZonaData) => string;
 }
 
+// Páginas zona+serviço consolidadas na página de serviço (301 em public/netlify.toml).
+// Não são geradas; os links internos apontam diretamente para o destino.
+const consolidadas: Record<string, string> = {
+  'lisboa/reparacao-estores': '/servicos/reparacao-estores/',
+};
+
+export const isConsolidada = (zona: string, servico: string): boolean =>
+  `${zona}/${servico}` in consolidadas;
+
+export const zonaServicoHref = (zona: string, servico: string): string =>
+  consolidadas[`${zona}/${servico}`] ?? `/zonas/${zona}/${servico}/`;
+
 export const servicosMatriz: ServicoMatriz[] = [
   {
     slug: 'estores-eletricos',

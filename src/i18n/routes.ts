@@ -1,4 +1,5 @@
 import { zonas } from '../data/zonaData';
+import { isConsolidada, zonaServicoHref } from '../data/servicosMatriz';
 
 export type Lang = 'pt' | 'en' | 'fr' | 'es' | 'de' | 'it';
 
@@ -41,7 +42,8 @@ const zonaServiceSlugs: { pt: string; en: string }[] = [
 const zonaRouteMap: RouteGroup[] = zonas.flatMap(z => [
   { pt: `/zonas/${z.slug}/`, en: `/en/coverage-areas/${z.slug}/` },
   ...zonaServiceSlugs.map(s => ({
-    pt: `/zonas/${z.slug}/${s.pt}/`,
+    // Sem PT quando a página foi consolidada: hreflang não pode apontar para um 301.
+    ...(isConsolidada(z.slug, s.pt) ? {} : { pt: `/zonas/${z.slug}/${s.pt}/` }),
     en: `/en/coverage-areas/${z.slug}/${s.en}/`,
   })),
 ]);
@@ -76,6 +78,17 @@ export function getEquivalentPath(currentPath: string, targetLang: Lang): string
   const normalized = normalize(currentPath);
 
   const homeFallback = targetLang === 'pt' ? '/' : `/${targetLang}/`;
+
+  // Página EN cuja versão PT foi consolidada: o seletor leva à página de serviço PT.
+  if (targetLang === 'pt') {
+    for (const z of zonas) {
+      for (const s of zonaServiceSlugs) {
+        if (isConsolidada(z.slug, s.pt) && normalized === `/en/coverage-areas/${z.slug}/${s.en}`) {
+          return zonaServicoHref(z.slug, s.pt);
+        }
+      }
+    }
+  }
 
   for (const group of routeMap) {
     const hasMatch = (Object.values(group) as string[]).some(

@@ -52,6 +52,31 @@
   to = "/sitemap-index.xml"
   status = 200
 
+# 301 permanentes. Têm de ficar antes da regra "/*" no fim do ficheiro.
+[[redirects]]
+  from = "/zonas/lisboa/reparacao-estores/"
+  to = "/servicos/reparacao-estores/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artigos/instalar-estores-eletricos-guia-completo/"
+  to = "/artigos/instalar-estore-eletrico-apartamento/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/artigos/como-escolher-motor-estores-guia/"
+  to = "/artigos/como-escolher-motor-estore-eletrico/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/en/areas/lisbon/"
+  to = "/en/coverage-areas/lisboa/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/*"
   to = "/404.html"

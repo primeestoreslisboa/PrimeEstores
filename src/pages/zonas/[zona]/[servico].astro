@@ -3,7 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { zonas } from '../../../data/zonaData';
 import type { ZonaData } from '../../../data/zonaData';
 import { serviceData } from '../../../data/serviceFAQ';
-import { servicosMatriz } from '../../../data/servicosMatriz';
+import { servicosMatriz, isConsolidada, zonaServicoHref } from '../../../data/servicosMatriz';
 import type { ServicoMatriz } from '../../../data/servicosMatriz';
 
 // ---------------------------------------------------------------------------
@@ -15,7 +15,7 @@ import type { ServicoMatriz } from '../../../data/servicosMatriz';
 
 export function getStaticPaths() {
   return zonas.flatMap(zona =>
-    servicosMatriz.map(servico => ({
+    servicosMatriz.filter(servico => !isConsolidada(zona.slug, servico.slug)).map(servico => ({
       params: { zona: zona.slug, servico: servico.slug },
       props: { zona, servico },
     }))
@@ -179,7 +179,7 @@ const schemaFAQ = {
             <div class="grid sm:grid-cols-3 gap-4">
               {outros.map(s => (
                 <a
-                  href={`/zonas/${zona.slug}/${s.slug}/`}
+                  href={zonaServicoHref(zona.slug, s.slug)}
                   class="group bg-white rounded-xl p-4 border border-gray-200 hover:border-[#8B1A1A] hover:shadow-md transition-all"
                 >
                   <div class="font-bold text-[#1A1A1A] text-sm group-hover:text-[#8B1A1A] transition-colors">{s.nome}</div>
