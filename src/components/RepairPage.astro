@@ -1,0 +1,309 @@
+---
+import Layout from '../layouts/Layout.astro';
+import ContactForm from './ContactForm.astro';
+import RelatedServices from './RelatedServices.astro';
+import { serviceData } from '../data/serviceFAQ';
+
+export interface Props {
+  lang?: 'pt' | 'en';
+}
+
+const { lang = 'pt' } = Astro.props;
+
+interface Problema { titulo: string; texto: string; href?: string; ancora?: string }
+
+const content = {
+  pt: {
+    title: 'Reparação de Estores em Lisboa | Diagnóstico Grátis',
+    description: 'Reparação de estores em Lisboa, Cascais e Oeiras desde 80€. Diagnóstico gratuito, resposta no mesmo dia e garantia de 3 anos. Ligue 923 348 323.',
+    keywords: 'reparação estores Lisboa, reparação estores elétricos, reparação persianas, técnico estores Lisboa',
+    serviceDescription: 'Reparação de estores elétricos e manuais em Lisboa e Grande Lisboa, desde 80€, com diagnóstico gratuito e garantia de 3 anos.',
+    whatsapp: 'Olá! Tenho um estore avariado e gostaria de pedir uma reparação. Envio foto da avaria e a minha localidade:',
+    homeHref: '/',
+    home: 'Início',
+    h1: 'Reparação de Estores em Lisboa',
+    sub: 'Estore preso, fita partida ou motor parado? Vamos a sua casa, fazemos o diagnóstico gratuito e só reparamos depois de aprovar o preço.',
+    ligar: 'Ligar +351 923 348 323',
+    foto: 'Enviar foto por WhatsApp',
+    probH2: 'O que se passa com o seu estore?',
+    probIntro: 'Estas são as avarias que resolvemos em estores elétricos e manuais. Se a sua não estiver na lista, envie-nos uma foto.',
+    precoH2: 'Preços da reparação',
+    variaH3: 'O que faz variar o preço',
+    comoH2: 'Como funciona',
+    tiposH2: 'Estores e persianas que reparamos',
+    tipos: 'Reparamos estores elétricos e manuais, de rolo, venezianos e persianas exteriores de enrolar. Trabalhamos com motores Somfy, Nice e das restantes marcas à venda em Portugal.',
+    zonasH2: 'Onde reparamos estores',
+    faqH2: 'Perguntas frequentes',
+    ctaH2: 'Peça a reparação do seu estore',
+    cta: 'A forma mais rápida é ligar ou enviar uma foto pelo WhatsApp. Se preferir, preencha o formulário e respondemos no mesmo dia.',
+    ligarAgora: 'Ligar agora',
+    horario: 'Segunda a sábado, das 8h às 20h.',
+    provas: ['Reparação desde 80€', 'Resposta no mesmo dia', 'Garantia de 3 anos'],
+    problemas: [
+      { titulo: 'Estore preso ou encravado', texto: 'Lâminas fora do sítio, calhas danificadas ou fita mal enrolada na caixa. Não force: pode partir mais peças.' },
+      { titulo: 'Fita partida ou gasta', texto: 'O estore caiu e já não levanta, ou a fita está a desfiar. Trocamos a fita antes que ceda de vez.', href: '/servicos/troca-fita-estores/', ancora: 'Trocar a fita do estore' },
+      { titulo: 'Motor não responde', texto: 'Carrega no botão e nada acontece. Verificamos a alimentação, o comando e só depois o motor.', href: '/servicos/troca-motor-estores/', ancora: 'Trocar o motor do estore' },
+      { titulo: 'Persiana não sobe ou não desce', texto: 'Pode ser a mola, o eixo ou as peças que ligam a persiana ao rolo. Identificamos a causa no local.' },
+      { titulo: 'Telecomando sem resposta', texto: 'Se a troca de pilhas não resolveu, pode ter perdido a programação. Voltamos a emparelhar ou substituímos.' },
+      { titulo: 'Estore torto ou com ruído', texto: 'Sobe inclinado, raspa nas calhas ou faz barulho. Alinhamos e fixamos os suportes soltos.' },
+      { titulo: 'Para a meio ou não para no sítio', texto: 'Os limites de subida e descida do motor estão desregulados. Voltamos a afiná-los.' },
+      { titulo: 'Mola partida', texto: 'O estore ficou pesado ou não se mantém em cima. Substituímos a mola e testamos o equilíbrio.' },
+    ],
+    colServico: 'Reparação',
+    colPreco: 'Preço',
+    varia: ['O tamanho e o peso do estore', 'A peça a substituir e, nos elétricos, o tipo de motor', 'O acesso à caixa do estore', 'O número de estores a reparar na mesma visita'],
+    motor: { antes: 'O diagnóstico é gratuito e o preço final fica acordado antes de começarmos. Prefere deixar de usar a fita? Também fazemos a', href: '/servicos/troca-motor-estores/', ancora: 'motorização do estore que já tem', depois: ', desde 280€.' },
+    passos: [
+      { titulo: 'Envie uma foto ou ligue', texto: 'Diga-nos o que aconteceu e onde está. Uma foto do estore pelo WhatsApp ajuda-nos a levar as peças certas.' },
+      { titulo: 'Diagnóstico gratuito', texto: 'Vamos ao local, vemos a avaria e explicamos o que é preciso fazer.' },
+      { titulo: 'Orçamento antes de começar', texto: 'Recebe o preço antes da reparação. Só avançamos se aprovar.' },
+      { titulo: 'Reparação', texto: 'Sempre que temos a peça, o trabalho fica feito na mesma visita.' },
+      { titulo: 'Teste e garantia', texto: 'Testamos o estore consigo. A reparação fica com garantia de 3 anos.' },
+    ],
+    novo: { antes: 'Se o estore já não tiver arranjo, tratamos também da', href1: '/servicos/estores-eletricos/', ancora1: 'instalação de estores elétricos', ou: 'ou', href2: '/servicos/estores-manuais/', ancora2: 'manuais' },
+    zonas: [
+      { nome: 'Lisboa', href: '/zonas/lisboa/', ancora: 'Estores em Lisboa', texto: 'Do centro histórico ao Parque das Nações, em apartamentos, lojas e escritórios.' },
+      { nome: 'Cascais', href: '/zonas/cascais/reparacao-estores/', ancora: 'Reparação de estores em Cascais', texto: 'Da vila ao Estoril, Parede, Carcavelos e São Domingos de Rana.' },
+      { nome: 'Oeiras', href: '/zonas/oeiras/reparacao-estores/', ancora: 'Reparação de estores em Oeiras', texto: 'De Algés a Paço de Arcos, Carnaxide e Linda-a-Velha.' },
+    ],
+    outras: { antes: 'Está noutro concelho? Veja', href: '/zonas-que-servimos/', ancora: 'todas as zonas onde trabalhamos' },
+    faq: [
+      { q: 'Quanto custa reparar um estore em Lisboa?', a: 'A reparação de estores começa nos 80€. A troca de fita custa desde 100€ e a troca de motor desde 250€. O diagnóstico é gratuito e recebe sempre o orçamento antes de começarmos.' },
+      { q: 'Conseguem vir no mesmo dia?', a: 'Respondemos ao seu pedido no mesmo dia e, se for urgente, tentamos ir ao local nesse próprio dia. Ligue para +351 923 348 323, de segunda a sábado, das 8h às 20h.' },
+      { q: 'Compensa reparar ou é melhor trocar o estore?', a: 'Se a avaria for na fita, na mola, no comando ou no motor, normalmente compensa reparar. Se as lâminas ou a estrutura estiverem muito danificadas, dizemos-lhe e apresentamos as duas opções.' },
+      { q: 'Que marcas de estores reparam?', a: 'Reparamos estores elétricos e manuais de todas as marcas presentes no mercado português, incluindo motores Somfy e Nice.' },
+      { q: 'Cobram deslocação?', a: 'Na maior parte da Grande Lisboa, incluindo Lisboa, Cascais e Oeiras, não cobramos deslocação. Em Setúbal, Loures, Vila Franca de Xira, Mafra, Sesimbra e Palmela aplica-se uma taxa de deslocação, que indicamos antes da visita.' },
+      { q: 'Que garantia tem a reparação?', a: 'As reparações têm garantia de 3 anos nas peças e na mão de obra. Se a mesma avaria voltar dentro desse prazo, regressamos sem custos adicionais.' },
+      { q: 'Posso tentar arranjar o estore sozinho?', a: 'Pode trocar as pilhas do comando e verificar se há corrente no quadro. Não abra a caixa nem mexa no motor: há risco de choque elétrico e a mola pode soltar-se com força.' },
+    ],
+  },
+  en: {
+    title: 'Blind & Shutter Repair in Lisbon | Free Diagnosis',
+    description: 'Blind and shutter repair in Lisbon, Cascais and Oeiras from €80. Free diagnosis, same-day response and a 3-year warranty. Call +351 923 348 323.',
+    keywords: 'blind repair Lisbon, shutter repair Lisbon, electric blind repair, roller shutter repair Lisbon',
+    serviceDescription: 'Repair of electric and manual blinds and roller shutters in Lisbon and Greater Lisbon, from €80, with free diagnosis and a 3-year warranty.',
+    whatsapp: 'Hello! I have a broken blind and would like to request a repair. Here is a photo of the problem and my location:',
+    homeHref: '/en/',
+    home: 'Home',
+    h1: 'Blind Repair in Lisbon',
+    sub: 'Stuck blind, broken strap or dead motor? We come to your home, diagnose the problem for free and only start once you have approved the price.',
+    ligar: 'Call +351 923 348 323',
+    foto: 'Send a photo on WhatsApp',
+    probH2: 'What is wrong with your blind?',
+    probIntro: 'These are the faults we fix on electric and manual blinds and shutters. If yours is not on the list, send us a photo.',
+    precoH2: 'Repair prices',
+    variaH3: 'What affects the price',
+    comoH2: 'How it works',
+    tiposH2: 'Blinds and shutters we repair',
+    tipos: 'We repair electric and manual blinds, roller blinds, venetian blinds and exterior roller shutters. We work with Somfy and Nice motors and the other brands sold in Portugal.',
+    zonasH2: 'Where we repair blinds',
+    faqH2: 'Frequently asked questions',
+    ctaH2: 'Request your blind repair',
+    cta: 'The quickest way is to call or send a photo on WhatsApp. If you prefer, fill in the form and we will reply the same day.',
+    ligarAgora: 'Call now',
+    horario: 'Monday to Saturday, 8am to 8pm.',
+    provas: ['Repairs from €80', 'Same-day response', '3-year warranty'],
+    problemas: [
+      { titulo: 'Stuck or jammed blind', texto: 'Slats out of place, damaged guide rails or a strap tangled inside the box. Do not force it: you could break more parts.' },
+      { titulo: 'Broken or worn strap', texto: 'The blind has dropped and will not lift, or the strap is fraying. We replace it before it gives way completely.', href: '/en/services/blind-strap-replacement/', ancora: 'Replace the blind strap' },
+      { titulo: 'Motor not responding', texto: 'You press the button and nothing happens. We check the power supply and the control first, and only then the motor.', href: '/en/services/blind-motor-replacement/', ancora: 'Replace the blind motor' },
+      { titulo: 'Shutter will not go up or down', texto: 'It may be the spring, the axle or the parts that hold the shutter to the roller. We find the cause on site.' },
+      { titulo: 'Remote not working', texto: 'If new batteries did not help, it may have lost its programming. We pair it again or replace it.' },
+      { titulo: 'Crooked or noisy blind', texto: 'It rises at an angle, scrapes the rails or makes a noise. We realign it and secure any loose brackets.' },
+      { titulo: 'Stops halfway or in the wrong place', texto: 'The motor\'s upper and lower limits are out of adjustment. We set them again.' },
+      { titulo: 'Broken spring', texto: 'The blind feels heavy or will not stay up. We replace the spring and test the balance.' },
+    ],
+    colServico: 'Repair',
+    colPreco: 'Price',
+    varia: ['The size and weight of the blind', 'The part to be replaced and, on electric blinds, the type of motor', 'Access to the blind box', 'The number of blinds repaired in the same visit'],
+    motor: { antes: 'Diagnosis is free and we agree the final price before we start. Tired of using the strap? We can also', href: '/en/services/blind-motor-replacement/', ancora: 'motorise the blind you already have', depois: ', from €280.' },
+    passos: [
+      { titulo: 'Send a photo or call', texto: 'Tell us what happened and where you are. A photo of the blind on WhatsApp helps us bring the right parts.' },
+      { titulo: 'Free diagnosis', texto: 'We come to you, look at the fault and explain what needs to be done.' },
+      { titulo: 'Quote before we start', texto: 'You get the price before the repair. We only go ahead if you approve it.' },
+      { titulo: 'Repair', texto: 'Whenever we have the part, the work is done in the same visit.' },
+      { titulo: 'Test and warranty', texto: 'We test the blind with you. The repair comes with a 3-year warranty.' },
+    ],
+    novo: { antes: 'If your blind is beyond repair, we also install', href1: '/en/services/electric-blinds/', ancora1: 'electric blinds', ou: 'and', href2: '/en/services/manual-blinds/', ancora2: 'manual blinds' },
+    zonas: [
+      { nome: 'Lisbon', href: '/en/coverage-areas/lisboa/', ancora: 'Blinds in Lisbon', texto: 'From the historic centre to Parque das Nações, in flats, shops and offices.' },
+      { nome: 'Cascais', href: '/en/coverage-areas/cascais/blind-repair/', ancora: 'Blind repair in Cascais', texto: 'From the town centre to Estoril, Parede, Carcavelos and São Domingos de Rana.' },
+      { nome: 'Oeiras', href: '/en/coverage-areas/oeiras/blind-repair/', ancora: 'Blind repair in Oeiras', texto: 'From Algés to Paço de Arcos, Carnaxide and Linda-a-Velha.' },
+    ],
+    outras: { antes: 'Somewhere else in Greater Lisbon? See', href: '/en/coverage-areas/', ancora: 'all the areas we cover' },
+    faq: [
+      { q: 'How much does blind repair cost in Lisbon?', a: 'Blind repairs start from €80. Strap replacement starts from €100 and motor replacement from €250. Diagnosis is free and you always get the quote before we start.' },
+      { q: 'Can you come the same day?', a: 'We reply to your request the same day and, if it is urgent, we try to visit that same day. Call +351 923 348 323, Monday to Saturday, 8am to 8pm.' },
+      { q: 'Is it worth repairing, or should I replace the blind?', a: 'If the problem is the strap, spring, remote or motor, a repair is usually worth it. If the slats or the structure are badly damaged, we will tell you and set out both options.' },
+      { q: 'Which brands of blinds do you repair?', a: 'We repair electric and manual blinds of every brand on the Portuguese market, including Somfy and Nice motors.' },
+      { q: 'Do you charge a call-out fee?', a: 'Across most of Greater Lisbon, including Lisbon, Cascais and Oeiras, we do not charge for travel. In Setúbal, Loures, Vila Franca de Xira, Mafra, Sesimbra and Palmela a travel fee applies, and we tell you the amount before the visit.' },
+      { q: 'What warranty does the repair have?', a: 'Repairs have a 3-year warranty on parts and labour. If the same fault comes back within that period, we return at no extra cost.' },
+      { q: 'Can I try to fix the blind myself?', a: 'You can change the remote\'s batteries and check that the power is on at the fuse box. Do not open the blind box or touch the motor: there is a risk of electric shock, and the spring can release with force.' },
+    ],
+  },
+};
+
+const c = content[lang];
+const problemas: Problema[] = c.problemas;
+const { pricing } = serviceData.repair[lang];
+const whatsappUrl = `https://api.whatsapp.com/send?phone=351923348323&text=${encodeURIComponent(c.whatsapp)}`;
+const link = 'text-[#8B1A1A] font-semibold underline underline-offset-2 hover:no-underline';
+---
+
+<Layout
+  title={c.title}
+  description={c.description}
+  keywords={c.keywords}
+  schemaType="Service"
+  serviceName={c.h1}
+  serviceDescription={c.serviceDescription}
+  servicePriceFrom={80}
+  faqs={c.faq.map(f => ({ question: f.q, answer: f.a }))}
+  lang={lang}
+>
+
+  <!-- Hero -->
+  <section class="bg-gradient-to-br from-[#1A1A1A] to-[#8B1A1A] text-white py-14 lg:py-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <nav aria-label="Breadcrumb" class="mb-6">
+        <ol class="flex items-center gap-2 text-sm text-white/80">
+          <li><a href={c.homeHref} class="hover:text-white transition-colors">{c.home}</a></li>
+          <li aria-hidden="true"><span>/</span></li>
+          <li><span class="text-white">{c.h1}</span></li>
+        </ol>
+      </nav>
+      <div class="max-w-3xl">
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-black leading-tight mb-4">{c.h1}</h1>
+        <p class="text-lg sm:text-xl text-white/90 leading-relaxed mb-6">{c.sub}</p>
+        <ul class="flex flex-wrap gap-x-6 gap-y-2 mb-8 text-sm font-semibold">
+          {c.provas.map(p => (
+            <li class="flex items-center gap-2">
+              <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+              {p}
+            </li>
+          ))}
+        </ul>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="tel:+351923348323" class="inline-flex items-center justify-center bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">{c.ligar}</a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center border-2 border-white text-white font-bold px-6 py-3.5 rounded-lg hover:bg-white/10 transition-colors">{c.foto}</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problemas -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-3">{c.probH2}</h2>
+      <p class="text-gray-600 leading-relaxed mb-8 max-w-3xl">{c.probIntro}</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        {problemas.map(p => (
+          <div class="p-5 bg-[#F5F5F5] rounded-xl">
+            <h3 class="font-bold text-[#1A1A1A] mb-2">{p.titulo}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{p.texto}</p>
+            {p.href && <a href={p.href} class={`${link} text-sm inline-block mt-3`}>{p.ancora}</a>}
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Preços -->
+  <section class="py-14 lg:py-20 bg-[#F5F5F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <div>
+        <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.precoH2}</h2>
+        <table class="w-full bg-white rounded-xl shadow-sm overflow-hidden text-sm">
+          <thead class="bg-[#1A1A1A] text-white text-left">
+            <tr><th scope="col" class="px-5 py-3 font-semibold">{c.colServico}</th><th scope="col" class="px-5 py-3 font-semibold text-right">{c.colPreco}</th></tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            {pricing.map(p => (
+              <tr><th scope="row" class="px-5 py-4 text-left font-normal text-gray-700">{p.label}</th><td class="px-5 py-4 text-right font-bold text-[#8B1A1A] whitespace-nowrap">{p.value}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="lg:pt-14">
+        <h3 class="font-bold text-lg text-[#1A1A1A] mb-3">{c.variaH3}</h3>
+        <ul class="list-disc pl-5 space-y-2 text-gray-600 leading-relaxed mb-5">
+          {c.varia.map(v => <li>{v}</li>)}
+        </ul>
+        <p class="text-gray-600 leading-relaxed">{c.motor.antes} <a href={c.motor.href} class={link}>{c.motor.ancora}</a>{c.motor.depois}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como funciona -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-8">{c.comoH2}</h2>
+      <ol class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+        {c.passos.map((p, i) => (
+          <li>
+            <div class="w-10 h-10 bg-[#8B1A1A] text-white rounded-full flex items-center justify-center font-black text-sm mb-3" aria-hidden="true">{i + 1}</div>
+            <h3 class="font-bold text-[#1A1A1A] mb-1">{p.titulo}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed">{p.texto}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <!-- Marcas, tipos e zonas -->
+  <section class="py-14 lg:py-20 bg-[#F5F5F5]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-3">{c.tiposH2}</h2>
+      <p class="text-gray-600 leading-relaxed mb-3 max-w-3xl">{c.tipos}</p>
+      <p class="text-gray-600 leading-relaxed mb-12 max-w-3xl">{c.novo.antes} <a href={c.novo.href1} class={link}>{c.novo.ancora1}</a> {c.novo.ou} <a href={c.novo.href2} class={link}>{c.novo.ancora2}</a>.</p>
+
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.zonasH2}</h2>
+      <div class="grid md:grid-cols-3 gap-4 mb-5">
+        {c.zonas.map(z => (
+          <div class="p-5 bg-white rounded-xl shadow-sm">
+            <h3 class="font-bold text-[#1A1A1A] mb-1">{z.nome}</h3>
+            <p class="text-gray-600 text-sm leading-relaxed mb-3">{z.texto}</p>
+            <a href={z.href} class={`${link} text-sm`}>{z.ancora}</a>
+          </div>
+        ))}
+      </div>
+      <p class="text-gray-600">{c.outras.antes} <a href={c.outras.href} class={link}>{c.outras.ancora}</a>.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14 lg:py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+      <h2 class="text-2xl lg:text-3xl font-black text-[#1A1A1A] mb-6">{c.faqH2}</h2>
+      <div class="space-y-3">
+        {c.faq.map(item => (
+          <details class="group bg-[#F5F5F5] rounded-xl overflow-hidden">
+            <summary class="flex items-center justify-between gap-3 px-5 py-4 cursor-pointer font-semibold text-[#1A1A1A] leading-snug list-none select-none">
+              <span>{item.q}</span>
+              <svg class="w-5 h-5 text-[#8B1A1A] flex-shrink-0 transition-transform duration-200 group-open:rotate-180" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+            </summary>
+            <p class="px-5 pb-5 text-gray-600 leading-relaxed">{item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA final -->
+  <section class="py-14 lg:py-20 bg-[#1A1A1A]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16">
+      <div class="text-white">
+        <h2 class="text-2xl lg:text-3xl font-black mb-4">{c.ctaH2}</h2>
+        <p class="text-white/80 leading-relaxed mb-6">{c.cta}</p>
+        <div class="flex flex-col sm:flex-row gap-3 mb-6">
+          <a href="tel:+351923348323" class="inline-flex items-center justify-center bg-white text-[#8B1A1A] font-bold px-6 py-3.5 rounded-lg hover:bg-gray-100 transition-colors">{c.ligarAgora}</a>
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center border-2 border-white text-white font-bold px-6 py-3.5 rounded-lg hover:bg-white/10 transition-colors">{c.foto}</a>
+        </div>
+        <p class="text-white/80 text-sm">{c.horario}</p>
+      </div>
+      <ContactForm showTitle={true} lang={lang} />
+    </div>
+  </section>
+
+  <RelatedServices current="repair" lang={lang} />
+</Layout>
